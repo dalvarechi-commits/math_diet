@@ -116,7 +116,7 @@ def crear_grafo(adyacencia, alimentos=None, datos_usuario=None):
                     if peso > 0:
                        st.write("nodos con alimentos personalizados")
                        #calcular_peso(alimento, alimentos, objetivos
-                       peso_personalizado = menu.calcular_peso(vecino, alimentos, datos_usuario.get('objetivos'))
+                       peso_personalizado = menu.calcular_logit_alimento(vecino, alimentos, datos_usuario.get('objetivos'))
                        G.add_edge(nodo, vecino, weight=peso_personalizado)
     
     return G

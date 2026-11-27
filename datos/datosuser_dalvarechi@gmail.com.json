@@ -9,13 +9,11 @@
   "tmb": 1552.5,
   "GETD": 3105.0,
   "actividad_diaria": "Actividad a nivel profesional",
-  "objetivo": "mantener",
-  "calorias": 3105.0,
-  "gramos_proteina": 45.6,
+  "objetivo": "perder",
+  "calorias": 3415.5000000000005,
+  "gramos_proteina": 102.60000000000001,
   "preferencias": {
-    "alergias": [
-      "CAC"
-    ]
+    "alergias": []
   },
   "gustos": {
     "Pollo": 5,
@@ -82,6 +80,7 @@
     "S_Almuerzo": 3,
     "S_Merienda": 3,
     "D_Almuerzo": 3,
-    "D_Merienda": 3
+    "D_Merienda": 3,
+    "Cacahuetes": 3
   }
 }

@@ -117,7 +117,7 @@ def pedirObjetivoNutricional(defaults=None):
 
         enviado = st.form_submit_button("Enviar")
         if enviado:
-            # st.write(f"Objetivo seleccionado enviado: {objetivo}")
+            st.write(f"Objetivo seleccionado enviado: {objetivo}")
             st.session_state.objetivo = objetivo
             st.session_state.objetivo_completado = True
             

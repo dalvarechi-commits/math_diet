@@ -3,15 +3,13 @@
     "categoria": "Desayuno"
   },
   "L_Almuerzo": {
-    "categoria": "Almuerzo",
-    "valoracion_usuario": 3
+    "categoria": "Almuerzo"
   },
   "L_Comida": {
     "categoria": "Comida"
   },
   "L_Merienda": {
-    "categoria": "Merienda",
-    "valoracion_usuario": 3
+    "categoria": "Merienda"
   },
   "L_Cena": {
     "categoria": "Comida"
@@ -20,15 +18,13 @@
     "categoria": "Desayuno"
   },
   "M_Almuerzo": {
-    "categoria": "Almuerzo",
-    "valoracion_usuario": 3
+    "categoria": "Almuerzo"
   },
   "M_Comida": {
     "categoria": "Comida"
   },
   "M_Merienda": {
-    "categoria": "Merienda",
-    "valoracion_usuario": 3
+    "categoria": "Merienda"
   },
   "M_Cena": {
     "categoria": "Comida"
@@ -37,15 +33,13 @@
     "categoria": "Desayuno"
   },
   "X_Almuerzo": {
-    "categoria": "Almuerzo",
-    "valoracion_usuario": 3
+    "categoria": "Almuerzo"
   },
   "X_Comida": {
     "categoria": "Comida"
   },
   "X_Merienda": {
-    "categoria": "Merienda",
-    "valoracion_usuario": 3
+    "categoria": "Merienda"
   },
   "X_Cena": {
     "categoria": "Comida"
@@ -54,15 +48,13 @@
     "categoria": "Desayuno"
   },
   "J_Almuerzo": {
-    "categoria": "Almuerzo",
-    "valoracion_usuario": 3
+    "categoria": "Almuerzo"
   },
   "J_Comida": {
     "categoria": "Comida"
   },
   "J_Merienda": {
-    "categoria": "Merienda",
-    "valoracion_usuario": 3
+    "categoria": "Merienda"
   },
   "J_Cena": {
     "categoria": "Comida"
@@ -71,15 +63,13 @@
     "categoria": "Desayuno"
   },
   "V_Almuerzo": {
-    "categoria": "Almuerzo",
-    "valoracion_usuario": 3
+    "categoria": "Almuerzo"
   },
   "V_Comida": {
     "categoria": "Comida"
   },
   "V_Merienda": {
-    "categoria": "Merienda",
-    "valoracion_usuario": 3
+    "categoria": "Merienda"
   },
   "V_Cena": {
     "categoria": "Comida"
@@ -88,15 +78,13 @@
     "categoria": "Desayuno"
   },
   "S_Almuerzo": {
-    "categoria": "Almuerzo",
-    "valoracion_usuario": 3
+    "categoria": "Almuerzo"
   },
   "S_Comida": {
     "categoria": "Comida"
   },
   "S_Merienda": {
-    "categoria": "Merienda",
-    "valoracion_usuario": 3
+    "categoria": "Merienda"
   },
   "S_Cena": {
     "categoria": "Comida"
@@ -105,15 +93,13 @@
     "categoria": "Desayuno"
   },
   "D_Almuerzo": {
-    "categoria": "Almuerzo",
-    "valoracion_usuario": 3
+    "categoria": "Almuerzo"
   },
   "D_Comida": {
     "categoria": "Comida"
   },
   "D_Merienda": {
-    "categoria": "Merienda",
-    "valoracion_usuario": 3
+    "categoria": "Merienda"
   },
   "D_Cena": {
     "categoria": "Comida"
@@ -688,6 +674,21 @@
       "proteinas_g": 17.6,
       "hidratos_carbono_g": 15.7,
       "lipidos_totales_g": 49.2
+    }
+  },
+  "Cacahuetes": {
+    "id_bedca": "2351",
+    "nombre_bedca": "Cacahuete",
+    "categoria": "Frutos secos",
+    "valoracion_usuario": 3,
+    "alergenos": [
+      "CAC"
+    ],
+    "nutricion_por_100g": {
+      "energia_kcal": 571.0,
+      "proteinas_g": 24.0,
+      "hidratos_carbono_g": 7.9,
+      "lipidos_totales_g": 48.0
     }
   },
   "Anacardos": {

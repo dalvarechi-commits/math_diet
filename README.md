@@ -1,13 +1,11 @@
 # math_diet prueba cambio
-Lista de los 14 alérgenos alimentarios más comunes. (2025). Eufic.Org. https://www.eufic.org/es/vida-sana/articulo/lista-de-los-14-alergenos-alimentarios-mas-comunes/
-‌
-Lista de los 14 alérgenos alimentarios más comunes. (2025). Eufic.Org. https://www.eufic.org/es/vida-sana/articulo/lista-de-los-14-alergenos-alimentarios-mas-comunes/
+#Lista de los 14 alérgenos alimentarios más comunes. (2025). Eufic.Org. https://www.eufic.org/es/vida-sana/articulo/lista-de-los-14-alergenos-alimentarios-mas-comunes/
 ‌
 ‌
-Base de Datos BEDCA. (2026). Bedca.Net. https://www.bedca.net/bdpub/         (Para la memoria: Hemos modificado las categorías que proporciona Bedca para agrupar los alimentos en categorías que nos resultan más útiles para el grafo por simplificar el algoritmo, los hemos agrupado por el macronutriente principal)
+#Base de Datos BEDCA. (2026). Bedca.Net. https://www.bedca.net/bdpub/         (Para la memoria: Hemos modificado las categorías que proporciona Bedca para agrupar los alimentos en categorías que nos resultan más útiles para el grafo por simplificar el algoritmo, los hemos agrupado por el macronutriente principal)
 
 Documentacion sobre el tmb cn la actividad incluida
-Voss, L. (2022, November 30). How to Create a Nutrition Plan | Science-Based Guide. Nutritioned.org - State Requirements for Nutrition and Dietitians Fields. https://www.nutritioned.org/how-to-create-a-nutrition-plan/#:~:text=official%20dietary%20guideline.-,Understanding%20Your%20Individual%20Health%20Needs,intake%20or%20avoid%20certain%20foods 
+#Voss, L. (2022, November 30). How to Create a Nutrition Plan | Science-Based Guide. Nutritioned.org - State Requirements for Nutrition and Dietitians Fields. https://www.nutritioned.org/how-to-create-a-nutrition-plan/#:~:text=official%20dietary%20guideline.-,Understanding%20Your%20Individual%20Health%20Needs,intake%20or%20avoid%20certain%20foods 
 ‌
 Hagberg, A., Gov) -Los, Schult, D., & Swart, P. (2008). Exploring Network Structure, Dynamics, and Function using NetworkX. http://conference.scipy.org.s3-website-us-east-1.amazonaws.com/proceedings/scipy2008/paper_2/full_text.pdf
 ‌
@@ -15,11 +13,11 @@ Documentación de NetworkX
 Aric A. Hagberg, Daniel A. Schult and Pieter J. Swart, “Exploring network structure, dynamics, and function using NetworkX”, in Proceedings of the 7th Python in Science Conference (SciPy2008), Gäel Varoquaux, Travis Vaught, and Jarrod Millman (Eds), (Pasadena, CA USA), pp. 11–15, Aug 2008
 
 Obtención de todo lo relacionado con la dieta para subir de peso
-Estrategias dietético- nutricionales específicas para la ganancia y pérdida del peso corporal PID_00252110. (n.d.). Retrieved July 5, 2026, from https://openaccess.uoc.edu/server/api/core/bitstreams/f27cde61-dafc-4855-8a63-7780cb98bf45/content
+#Estrategias dietético- nutricionales específicas para la ganancia y pérdida del peso corporal PID_00252110. (n.d.). Retrieved July 5, 2026, from https://openaccess.uoc.edu/server/api/core/bitstreams/f27cde61-dafc-4855-8a63-7780cb98bf45/content
 ‌
-Pérez-Heras, A. M., Romano Andrioni, B., & Montserrat, C. (2020, December). Componentes de la Alimentación saludable. Clínic Barcelona. https://www.clinicbarcelona.org/asistencia/vida-saludable/alimentacion-saludable/componentes-de-la-alimentacion-saludable
+#Pérez-Heras, A. M., Romano Andrioni, B., & Montserrat, C. (2020, December). Componentes de la Alimentación saludable. Clínic Barcelona. https://www.clinicbarcelona.org/asistencia/vida-saludable/alimentacion-saludable/componentes-de-la-alimentacion-saludable
 ‌
-Estilos de vida saludable - Distribución diaria. (2020). Sanidad.Gob.Es. https://estilosdevidasaludable.sanidad.gob.es/alimentacionSaludable/queSabemos/enLaPractica/distribuir/diario/home.htm
+Estilos de vida saludable - Distribución diaria. (2020). Sanidad.Gob.Es. https://estilosdevidasaludable.sanidad.gob.es/alimentacionSaludable/queSabemos/enLaPractica/distribuir/diario/home.html
 ‌
 Estilos de vida saludable - Planificación de alimentos. (2020). Sanidad.Gob.Es. https://estilosdevidasaludable.sanidad.gob.es/alimentacionSaludable/queSabemos/enLaPractica/tablaPlanificacion/planificaciones/home.htm
 ‌
