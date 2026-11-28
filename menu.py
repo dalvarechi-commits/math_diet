@@ -139,10 +139,8 @@ def calcular_cantidades_alimentos(menu_semanal, alimentos_usuario, datos_usuario
             distribucion = json.load(f)
             st.session_state.distribucion = distribucion.get(datos_usuario.get("objetivo"))
             distribucion = st.session_state.get("distribucion")
-            st.write(f"Distribución cargada desde archivo: {distribucion}")
     else:        
-        distribucion = st.session_state.get("distribucion")
-        st.write(f"Distribución cargada desde session_state: {distribucion}")    
+        distribucion = st.session_state.get("distribucion")   
     objetivo = st.session_state.datos.get("objetivo", "Mantener Peso")
     GETD = st.session_state.datos.get("GETD", 2000)  # Valor por defecto si no se encuentra
     distribucion_usuario = distribucion#.get(datos_usuario.get("objetivo", "mantener"), {})
@@ -224,6 +222,8 @@ def calcular_cantidades_alimentos(menu_semanal, alimentos_usuario, datos_usuario
                 cal_acumuladas_comida += calorias_alimento
                 cal_acumuladas_dia += calorias_alimento
                 cantidad_gramos = round((calorias_alimento / calorias_100g) * 100)
+                if cantidad_gramos > 250:
+                    cantidad_gramos = 250
                 #st.write(f"Calorías asignadas al ingrediente {alimento}: {calorias_alimento} kcal, Cantidad calculada: {cantidad_gramos} g")
             else:
                 cantidad_gramos = 10000  # Valor por defecto si no se encuentra información nutricional, que no debería ocurrir
