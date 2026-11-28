@@ -317,12 +317,10 @@
   },
   "Pan": {
     "id_bedca": "2170",
-    "nombre_bedca": "Pan blanco de barra",
+    "nombre_bedca": "Pan blanco o sin gluten de barra ",
     "categoria": "Fuente de carbohidratos desayuno",
     "valoracion_usuario": 3,
-    "alergenos": [
-      "GLU"
-    ],
+    "alergenos": [],
     "nutricion_por_100g": {
       "energia_kcal": 261.0,
       "proteinas_g": 8.5,
@@ -349,7 +347,7 @@
     "categoria": "Fuente de carbohidratos",
     "valoracion_usuario": 3,
     "alergenos": [
-      "GLU"
+      ""
     ],
     "nutricion_por_100g": {
       "energia_kcal": 359.0,
@@ -397,28 +395,12 @@
       "lipidos_totales_g": 0.6
     }
   },
-  "Avena": {
-    "id_bedca": "2120",
-    "nombre_bedca": "Avena en copos",
-    "categoria": "Fuente de carbohidratos desayuno",
-    "valoracion_usuario": 3,
-    "alergenos": [
-      "GLU"
-    ],
-    "nutricion_por_100g": {
-      "energia_kcal": 367.0,
-      "proteinas_g": 12.1,
-      "hidratos_carbono_g": 56.1,
-      "lipidos_totales_g": 7.1
-    }
-  },
   "Galletas": {
     "id_bedca": "2140",
     "nombre_bedca": "Galletas de tipo maría",
     "categoria": "Fuente de carbohidratos desayuno",
     "valoracion_usuario": 3,
     "alergenos": [
-      "GLU",
       "LAC"
     ],
     "nutricion_por_100g": {
@@ -433,9 +415,7 @@
     "nombre_bedca": "Cereales",
     "categoria": "Fuente de carbohidratos desayuno",
     "valoracion_usuario": 3,
-    "alergenos": [
-      "GLU"
-    ],
+    "alergenos": [],
     "nutricion_por_100g": {
       "energia_kcal": 378.0,
       "proteinas_g": 8.0,
@@ -445,7 +425,7 @@
   },
   "Leche": {
     "id_bedca": "2493",
-    "nombre_bedca": "Leche de vaca entera",
+    "nombre_bedca": "Leche de vaca entera y/o vagetal",
     "categoria": "Lácteos y derivados",
     "valoracion_usuario": 3,
     "alergenos": [],

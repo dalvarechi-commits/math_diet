@@ -13,7 +13,9 @@
   "calorias": 3415.5000000000005,
   "gramos_proteina": 102.60000000000001,
   "preferencias": {
-    "alergias": []
+    "alergias": [
+      "GLU"
+    ]
   },
   "gustos": {
     "Pollo": 1,

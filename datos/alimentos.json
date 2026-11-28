@@ -320,7 +320,7 @@
     "nombre_bedca": "Pasta alimenticia",
     "categoria": "Fuente de carbohidratos",
     "valoracion_usuario": 3.0,
-    "alergenos": [""],
+    "alergenos": [],
     "nutricion_por_100g": {
       "energia_kcal": 359.0,
       "proteinas_g": 12.0,
