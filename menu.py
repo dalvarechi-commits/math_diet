@@ -36,7 +36,7 @@ def nalimentos_por_cat(categoria_buscada, alimentos):
 
 
 
-def calcular_logit_alimento(alimento, alimentos,objetivos=None, distribucion=None, w=1.0, l=5.0):
+def calcular_logit_alimento(alimento, alimentos,objetivos=None, distribucion=None):
     #Calcula la puntuación raw (logit) z_i para un alimento.
     if "distribucion" not in st.session_state:
         distribucion_path = Path(__file__).resolve().parent / "datos" / "distribucion.json"
@@ -76,10 +76,18 @@ def calcular_logit_alimento(alimento, alimentos,objetivos=None, distribucion=Non
         peso_base = 1 
     
     
- 
+    p_gust = 1
+        
+    try:
+        p_gust = int(st.query_params.get("tipo"))
+        #st.write(f"Parámetro peso_gusto: {p_gust}")
+    except:
+        p_gust = 1
+        #st.write(f"Parámetro peso_gusto no especificado, usando valor por defecto: {p_gust}")
+        
+    w = p_gust
+    l= 1
 
-    # Evitamos log(0) asegurando que peso_base > 0
-   # peso_base = max(peso_base, 1e-5)
     
     # Puntuación lineal z_i = w * valoracion + l * ln(peso_base)
     z_i = (w * valoracion) + (l * math.log(peso_base))
@@ -100,7 +108,7 @@ def aplicar_softmax(diccionario_logits):
     return {item: exp_val / suma_exps for item, exp_val in exps.items()}
 
 
-def recalcular_pesos_grafo_softmax_local(G, alimentos_usuario, distribucion, w=1, l=5):
+def recalcular_pesos_grafo_softmax_local(G, alimentos_usuario, distribucion):
     # Calculamos Softmax de forma LOCAL para cada nodo origen.
     # Las aristas salientes de cada nodo sumarán 1.0.
     for u in G.nodes():
@@ -115,8 +123,7 @@ def recalcular_pesos_grafo_softmax_local(G, alimentos_usuario, distribucion, w=1
             logits_vecinos[v] = calcular_logit_alimento(
                 alimento=v,
                 alimentos=alimentos_usuario,
-                distribucion=distribucion,
-                w=w, l=l
+                distribucion=distribucion
             )
 
         # Aplicamos Softmax únicamente sobre este grupo local
