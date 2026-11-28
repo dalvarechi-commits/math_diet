@@ -255,5 +255,8 @@ def calcular_cantidades_alimentos(menu_semanal, alimentos_usuario, datos_usuario
         st.write("⚠️ En este caso la leche es leche vegetal, de tu elección, porque las propiedades son similares y no contiene alérgenos.")
     else:
         None
-
+    if "GLU" in st.session_state.preferencias['alergias']:
+        st.write("⚠️ En este caso los alimentos que contengan cereales, son alimentos sin gluten de tu elección, porque las propiedades son similares y no contienen alérgenos.")
+    else:
+        None
     return df_menu
