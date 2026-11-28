@@ -260,6 +260,7 @@ def cargar_adyacencia_desde_json(grafo_nodos_enlaces):
     with open(grafo_nodos_enlaces, 'r', encoding='utf-8') as archivo:
         adyacencia = json.load(archivo)
     return adyacencia    
+
 p_gust = st.query_params.get("peso_gusto")
 st.write(f"Parámetro peso_gusto: {p_gust}")
 
