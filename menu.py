@@ -171,10 +171,8 @@ def calcular_cantidades_alimentos(menu_semanal, alimentos_usuario, datos_usuario
  
     # Definimos las filas (comidas) y mapeamos las letras a días completos
     orden_comidas = ["Desayuno", "Almuerzo", "Comida", "Merienda", "Cena"]
-    mapa_dias = {
-        "L": "Lunes", "M": "Martes", "X": "Miércoles", 
-        "J": "Jueves", "V": "Viernes", "S": "Sábado", "D": "Domingo"
-    }
+    dias_ordenados = ("Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado", "Domingo")
+    mapa_dias = dict(zip(("L", "M", "X", "J", "V", "S", "D"), dias_ordenados))
 
     # Inicializamos la matriz de comidas (Filas)
     matriz_menu = {comida: {} for comida in orden_comidas}
@@ -244,10 +242,7 @@ def calcular_cantidades_alimentos(menu_semanal, alimentos_usuario, datos_usuario
         if comida_nombre in matriz_menu:
             matriz_menu[comida_nombre][dia_nombre] = "\n".join(alimentos_formateados)
     
-    # 3. Convertimos a DataFrame y transponemos (.T) 
-    df_menu = pd.DataFrame(matriz_menu).T
-    # Ordenamos las columnas explícitamente para que siga el orden Lunes -> Domingo
-    df_menu = df_menu.reindex(columns=list(mapa_dias.values()))
+    df_menu = pd.DataFrame(matriz_menu, index=dias_ordenados).T
 
     # Dibujamos la tabla en Streamlit
     st.subheader("Plan Nutricional Semanal")
