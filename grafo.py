@@ -260,11 +260,10 @@ def cargar_adyacencia_desde_json(grafo_nodos_enlaces):
     with open(grafo_nodos_enlaces, 'r', encoding='utf-8') as archivo:
         adyacencia = json.load(archivo)
     return adyacencia    
-p_gust = st.query_params.get("peso_gusto")
-st.write(f"Parámetro peso_gusto: {p_gust}")
 
 
-def recalcular_pesos_grafo_softmax_local(G, alimentos_usuario, distribucion, w=1, l=5):
+
+def recalcular_pesos_grafo_softmax_local(G, alimentos_usuario, distribucion):
     # Calcula Softmax de forma LOCAL para cada nodo origen.
     #Las aristas salientes de cada nodo sumarán 1.0.
     for u in G.nodes():
@@ -279,8 +278,7 @@ def recalcular_pesos_grafo_softmax_local(G, alimentos_usuario, distribucion, w=1
             logits_vecinos[v] = menu.calcular_logit_alimento(
                 alimento=v,
                 alimentos=alimentos_usuario,
-                distribucion=distribucion,
-                w=w, l=l
+                distribucion=distribucion
             )
 
         # 2. Aplicamos Softmax únicamente sobre este grupo local
@@ -302,8 +300,9 @@ def podarGrafo(G, alimentos_usuario, datos_usuario):
 
     # Recorremos todas las aristas que han sobrevivido a la poda
     # u = nodo inicial, v = nodo final
+    
 
-    recalcular_pesos_grafo_softmax_local(G, alimentos_usuario, datos_usuario.get('distribucion', {}), w=1, l=5)
+    recalcular_pesos_grafo_softmax_local(G, alimentos_usuario, datos_usuario.get('distribucion', {}))
     
     return G
 
@@ -344,6 +343,8 @@ def generar_random_walk(
     camino = [nodo_inicio]
     nodo_actual = nodo_inicio
 
+    
+    
     for _ in range(pasos_maximos - 1):
         vecinos = list(G.neighbors(nodo_actual))
         if not vecinos:
@@ -351,13 +352,10 @@ def generar_random_walk(
 
         # Filtrar solo los vecinos cuyas categorías sean válidas para esta comida
         vecinos_validos = []
-        pesos_vecinos = []
         for v in vecinos:
             # Si el vecino es el nodo final/terminal, siempre se permite para cerrar el recorrido
             if v in nodos_terminales_set:
-                st.write(f" if vecinos validos de ", nodo_actual, " añadimos ", v)
                 vecinos_validos.append(v)
-                pesos_vecinos=recalcular_pesos_grafo_softmax_local(G, st.session_state.alimentos_user, st.session_state.datos.get('distribucion', {}), w=1, l=5)
             else:
                 cat_vecino = G.nodes[v].get("categoria")
                 # Permitir solo si no hay restricciones O la categoría está en la lista permitida
@@ -365,18 +363,27 @@ def generar_random_walk(
                     categorias_permitidas is None
                     or cat_vecino in categorias_permitidas
                 ):
-                    
                     vecinos_validos.append(v)
-                    pesos_vecinos=recalcular_pesos_grafo_softmax_local(G, st.session_state.alimentos_user, st.session_state.datos.get('distribucion', {}), w=1, l=5)
-                    # st.write(f"else vecinos validos de ", nodo_actual, " añadimos ", v, "con peso", G.edges[nodo_actual, v]['weight'])
 
         # Si no hay vecinos válidos según la regla, nos detenemos para evitar errores
         if not vecinos_validos:
-            # st.write(f" sin vecinos validos de ", nodo_actual)
             break
 
+        if pesos_locales is None:
+            recalcular_pesos_grafo_softmax_local(
+                G,
+                st.session_state.alimentos_user,
+                st.session_state.datos.get("distribucion", {}),
+            )
+            pesos_vecinos = [
+                G.edges[nodo_actual, vecino].get("weight", 1.0)
+                for vecino in vecinos_validos
+            ]
+        else:
+            pesos_vecinos = pesos_locales
+
         # Elegimos el siguiente nodo de forma aleatoria solo entre los válidos
-        siguiente_nodo = random.choices(vecinos_validos, weights=pesos_locales, k=1)[0]
+        siguiente_nodo = random.choices(vecinos_validos, weights=pesos_vecinos, k=1)[0]
         camino.append(siguiente_nodo)
 
         # Si alcanzamos un nodo final, terminamos el recorrido
