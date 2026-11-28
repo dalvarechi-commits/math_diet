@@ -93,36 +93,35 @@ def pedirPreferenciasAlimentarias(preferencias_labels, defaults=None):
 
 
 def pedirObjetivoNutricional(defaults=None):
-    defaults = defaults or {}
     objetivo_labels = {
+        "mantener": "Mantener peso",
         "perder": "Perder peso",
         "ganar": "Ganar músculo",
-        "mantener": "Mantener peso"
     }
-
     opciones = list(objetivo_labels.keys())
-    
+    objetivo_default = "ganar" if defaults == "ganar_deportista" else defaults
+    if objetivo_default not in opciones:
+        objetivo_default = "mantener"
+
     with st.form("formulario_objetivos"):
-        objetivo = st.selectbox(
+        objetivo_seleccionado = st.selectbox(
             label="¿Cuál es tu objetivo principal?",
             options=opciones,
+            index=opciones.index(objetivo_default),
             format_func=lambda clave: objetivo_labels[clave],
+            key="objetivo_nutricional",
         )
-        if objetivo == "ganar" and st.session_state.datos.get('actividad_diaria') == "Actividad a nivel profesional":
-            objetivo = "ganar_deportista"  
-            st.session_state.datos["objetivo"] = "ganar_deportista"
-        else:
-            objetivo = objetivo
-            st.session_state.objetivo = objetivo
-
         enviado = st.form_submit_button("Enviar")
-        if enviado:
-            st.write(f"Objetivo seleccionado enviado: {objetivo}")
-            st.session_state.objetivo = objetivo
-            st.session_state.objetivo_completado = True
-            
-            return  objetivo
-        return None  
+        if not enviado:
+            return None
+
+    datos_usuario = st.session_state.get("datos") or {}
+    if (
+        objetivo_seleccionado == "ganar"
+        and datos_usuario.get("actividad_diaria") == "Actividad a nivel profesional"
+    ):
+        return "ganar_deportista"
+    return objetivo_seleccionado
   
 
 def pedirGustos(alimentos, defaults=None):

@@ -152,6 +152,12 @@ with tab1:
             st.session_state.datos = datos_cargados
             st.session_state.preferencias = datos_cargados.get('preferencias')
             st.session_state.objetivo = datos_cargados.get('objetivo')
+            objetivo_combo = st.session_state.objetivo
+            if objetivo_combo == "ganar_deportista":
+                objetivo_combo = "ganar"
+            if objetivo_combo not in ("mantener", "perder", "ganar"):
+                objetivo_combo = "mantener"
+            st.session_state["objetivo_nutricional"] = objetivo_combo
             st.session_state.gustos = datos_cargados.get('gustos')
             st.session_state.datos_completados = True
             st.session_state.preferencias_completadas = True
@@ -191,14 +197,16 @@ with tab2:
     if not st.session_state.datos_completados:
         st.error("❌ Debes completar los datos biométricos primero")
     st.markdown("Aquí podrás establecer tu objetivo nutricional y recibir un menú personalizado basado en tus datos biométricos y preferencias alimentarias. ¡Próximamente!")
-    defaults_obj = st.session_state.get('objetivo', {})
-    
-    objetivo_form = formulario.pedirObjetivoNutricional(defaults=defaults_obj)
-    st.markdown(f"Objetivo seleccionado: {objetivo_form if objetivo_form else 'No establecido'}")
+    defaults_obj = st.session_state.get('objetivo')
+    objetivo_form = formulario.pedirObjetivoNutricional(defaults_obj)
+    objetivo_visible = objetivo_form or st.session_state.get('objetivo')
+    st.markdown(f"Objetivo seleccionado: {objetivo_visible if objetivo_visible else 'No establecido'}")
 
     if objetivo_form:
         st.session_state.objetivo_completado = True
         st.session_state.objetivo = objetivo_form
+        if st.session_state.datos is not None:
+            st.session_state.datos["objetivo"] = objetivo_form
         st.session_state.distribucion = menu.calcular_distribucion_nutricional(objetivo_form)
         st.success("✅ Objetivo nutricional completado")
         plato.dibujar_plato(objetivo_form)
