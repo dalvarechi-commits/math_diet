@@ -111,7 +111,7 @@
     "id_bedca": "2700",
     "nombre_bedca": "Carne de pollo magra",
     "categoria": "Carne blanca",
-    "valoracion_usuario": 5,
+    "valoracion_usuario": 3,
     "alergenos": [
       "VEG"
     ],
@@ -126,7 +126,7 @@
     "id_bedca": "2511",
     "nombre_bedca": "Huevo de gallina entero",
     "categoria": "Huevos",
-    "valoracion_usuario": 1,
+    "valoracion_usuario": 3,
     "alergenos": [
       "HUE",
       "VEG"
@@ -142,7 +142,7 @@
     "id_bedca": "2950",
     "nombre_bedca": "Merluza fresca",
     "categoria": "Pescado y marisco",
-    "valoracion_usuario": 1,
+    "valoracion_usuario": 3,
     "alergenos": [
       "PES",
       "VEG"
@@ -158,7 +158,7 @@
     "id_bedca": "2956",
     "nombre_bedca": "Salmón fresco",
     "categoria": "Pescado y marisco",
-    "valoracion_usuario": 1,
+    "valoracion_usuario": 3,
     "alergenos": [
       "PES",
       "VEG"
@@ -174,7 +174,7 @@
     "id_bedca": "2715",
     "nombre_bedca": "Carne de ternera magra",
     "categoria": "Carne roja",
-    "valoracion_usuario": 5,
+    "valoracion_usuario": 3,
     "alergenos": [
       "VEG"
     ],
@@ -189,7 +189,7 @@
     "id_bedca": "2958",
     "nombre_bedca": "Sardina",
     "categoria": "Pescado y marisco",
-    "valoracion_usuario": 1,
+    "valoracion_usuario": 3,
     "alergenos": [
       "PES",
       "VEG"
@@ -205,7 +205,7 @@
     "id_bedca": "2920",
     "nombre_bedca": "Boquerón",
     "categoria": "Pescado y marisco",
-    "valoracion_usuario": 1,
+    "valoracion_usuario": 3,
     "alergenos": [
       "PES",
       "VEG"
@@ -221,7 +221,7 @@
     "id_bedca": "2916",
     "nombre_bedca": "Bacalao fresco",
     "categoria": "Pescado y marisco",
-    "valoracion_usuario": 1,
+    "valoracion_usuario": 3,
     "alergenos": [
       "PES",
       "VEG"
@@ -252,7 +252,7 @@
     "id_bedca": "2650",
     "nombre_bedca": "Carne de cerdo magra",
     "categoria": "Carne roja",
-    "valoracion_usuario": 5,
+    "valoracion_usuario": 3,
     "alergenos": [
       "VEG"
     ],
@@ -267,7 +267,7 @@
     "id_bedca": "2362",
     "nombre_bedca": "Guisante",
     "categoria": "Legumbres",
-    "valoracion_usuario": 2,
+    "valoracion_usuario": 3,
     "alergenos": [],
     "nutricion_por_100g": {
       "energia_kcal": 81.0,
@@ -280,7 +280,7 @@
     "id_bedca": "2363",
     "nombre_bedca": "Lenteja",
     "categoria": "Legumbres",
-    "valoracion_usuario": 4,
+    "valoracion_usuario": 3,
     "alergenos": [],
     "nutricion_por_100g": {
       "energia_kcal": 351.0,
@@ -293,7 +293,7 @@
     "id_bedca": "2360",
     "nombre_bedca": "Garbanzo",
     "categoria": "Legumbres",
-    "valoracion_usuario": 5,
+    "valoracion_usuario": 3,
     "alergenos": [],
     "nutricion_por_100g": {
       "energia_kcal": 373.0,
@@ -306,7 +306,7 @@
     "id_bedca": "2355",
     "nombre_bedca": "Alubia blanca",
     "categoria": "Legumbres",
-    "valoracion_usuario": 4,
+    "valoracion_usuario": 3,
     "alergenos": [],
     "nutricion_por_100g": {
       "energia_kcal": 330.0,
@@ -319,7 +319,7 @@
     "id_bedca": "2170",
     "nombre_bedca": "Pan blanco de barra",
     "categoria": "Fuente de carbohidratos desayuno",
-    "valoracion_usuario": 5,
+    "valoracion_usuario": 3,
     "alergenos": [
       "GLU"
     ],
@@ -334,7 +334,7 @@
     "id_bedca": "2110",
     "nombre_bedca": "Arroz",
     "categoria": "Fuente de carbohidratos",
-    "valoracion_usuario": 4,
+    "valoracion_usuario": 3,
     "alergenos": [],
     "nutricion_por_100g": {
       "energia_kcal": 364.0,
@@ -347,7 +347,7 @@
     "id_bedca": "2150",
     "nombre_bedca": "Pasta alimenticia",
     "categoria": "Fuente de carbohidratos",
-    "valoracion_usuario": 5,
+    "valoracion_usuario": 3,
     "alergenos": [
       "GLU"
     ],
@@ -362,7 +362,7 @@
     "id_bedca": "2410",
     "nombre_bedca": "Patata",
     "categoria": "Fuente de carbohidratos",
-    "valoracion_usuario": 5,
+    "valoracion_usuario": 3,
     "alergenos": [],
     "nutricion_por_100g": {
       "energia_kcal": 73.0,
@@ -388,7 +388,7 @@
     "id_bedca": "2405",
     "nombre_bedca": "Boniato",
     "categoria": "Fuente de carbohidratos",
-    "valoracion_usuario": 2,
+    "valoracion_usuario": 3,
     "alergenos": [],
     "nutricion_por_100g": {
       "energia_kcal": 101.0,
@@ -401,7 +401,7 @@
     "id_bedca": "2120",
     "nombre_bedca": "Avena en copos",
     "categoria": "Fuente de carbohidratos desayuno",
-    "valoracion_usuario": 5,
+    "valoracion_usuario": 3,
     "alergenos": [
       "GLU"
     ],
@@ -432,7 +432,7 @@
     "id_bedca": "2130",
     "nombre_bedca": "Cereales",
     "categoria": "Fuente de carbohidratos desayuno",
-    "valoracion_usuario": 1,
+    "valoracion_usuario": 3,
     "alergenos": [
       "GLU"
     ],
@@ -447,7 +447,7 @@
     "id_bedca": "2493",
     "nombre_bedca": "Leche de vaca entera",
     "categoria": "Lácteos y derivados",
-    "valoracion_usuario": 5,
+    "valoracion_usuario": 3,
     "alergenos": [],
     "nutricion_por_100g": {
       "energia_kcal": 65.0,
@@ -476,7 +476,7 @@
     "id_bedca": "2460",
     "nombre_bedca": "Queso semicurado",
     "categoria": "Lácteos y derivados",
-    "valoracion_usuario": 5,
+    "valoracion_usuario": 3,
     "alergenos": [
       "LAC",
       "VEG"
@@ -492,7 +492,7 @@
     "id_bedca": "2280",
     "nombre_bedca": "Tomate",
     "categoria": "Verduras y hortalizas",
-    "valoracion_usuario": 5,
+    "valoracion_usuario": 3,
     "alergenos": [],
     "nutricion_por_100g": {
       "energia_kcal": 19.0,
@@ -505,7 +505,7 @@
     "id_bedca": "2265",
     "nombre_bedca": "Lechuga",
     "categoria": "Verduras y hortalizas",
-    "valoracion_usuario": 4,
+    "valoracion_usuario": 3,
     "alergenos": [],
     "nutricion_por_100g": {
       "energia_kcal": 16.0,
@@ -518,7 +518,7 @@
     "id_bedca": "2275",
     "nombre_bedca": "Pimiento rojo",
     "categoria": "Verduras y hortalizas",
-    "valoracion_usuario": 4,
+    "valoracion_usuario": 3,
     "alergenos": [],
     "nutricion_por_100g": {
       "energia_kcal": 29.0,
@@ -531,7 +531,7 @@
     "id_bedca": "2253",
     "nombre_bedca": "Calabacín",
     "categoria": "Verduras y hortalizas",
-    "valoracion_usuario": 2,
+    "valoracion_usuario": 3,
     "alergenos": [],
     "nutricion_por_100g": {
       "energia_kcal": 17.0,
@@ -544,7 +544,7 @@
     "id_bedca": "2255",
     "nombre_bedca": "Repollo blanco",
     "categoria": "Verduras y hortalizas",
-    "valoracion_usuario": 2,
+    "valoracion_usuario": 3,
     "alergenos": [],
     "nutricion_por_100g": {
       "energia_kcal": 28.0,
@@ -557,7 +557,7 @@
     "id_bedca": "2295",
     "nombre_bedca": "Zanahoria",
     "categoria": "Verduras y hortalizas",
-    "valoracion_usuario": 5,
+    "valoracion_usuario": 3,
     "alergenos": [],
     "nutricion_por_100g": {
       "energia_kcal": 37.0,
@@ -570,7 +570,7 @@
     "id_bedca": "2263",
     "nombre_bedca": "Judía verde",
     "categoria": "Verduras y hortalizas",
-    "valoracion_usuario": 4,
+    "valoracion_usuario": 3,
     "alergenos": [],
     "nutricion_por_100g": {
       "energia_kcal": 30.0,
@@ -583,7 +583,7 @@
     "id_bedca": "2251",
     "nombre_bedca": "Berenjena",
     "categoria": "Verduras y hortalizas",
-    "valoracion_usuario": 1,
+    "valoracion_usuario": 3,
     "alergenos": [],
     "nutricion_por_100g": {
       "energia_kcal": 23.0,
@@ -596,7 +596,7 @@
     "id_bedca": "2278",
     "nombre_bedca": "Puerro",
     "categoria": "Verduras y hortalizas",
-    "valoracion_usuario": 2,
+    "valoracion_usuario": 3,
     "alergenos": [],
     "nutricion_por_100g": {
       "energia_kcal": 42.0,
@@ -609,7 +609,7 @@
     "id_bedca": "2258",
     "nombre_bedca": "Espárrago verde",
     "categoria": "Verduras y hortalizas",
-    "valoracion_usuario": 2,
+    "valoracion_usuario": 3,
     "alergenos": [],
     "nutricion_por_100g": {
       "energia_kcal": 24.0,
@@ -622,7 +622,7 @@
     "id_bedca": "2202",
     "nombre_bedca": "Aguacate",
     "categoria": "Verduras y hortalizas",
-    "valoracion_usuario": 5,
+    "valoracion_usuario": 3,
     "alergenos": [],
     "nutricion_por_100g": {
       "energia_kcal": 141.0,
@@ -635,7 +635,7 @@
     "id_bedca": "2335",
     "nombre_bedca": "Nuez",
     "categoria": "Frutos secos",
-    "valoracion_usuario": 1,
+    "valoracion_usuario": 3,
     "alergenos": [
       "FRU"
     ],
@@ -650,7 +650,7 @@
     "id_bedca": "2331",
     "nombre_bedca": "Almendra",
     "categoria": "Frutos secos",
-    "valoracion_usuario": 2,
+    "valoracion_usuario": 3,
     "alergenos": [
       "FRU"
     ],
@@ -665,7 +665,7 @@
     "id_bedca": "2337",
     "nombre_bedca": "Pistacho",
     "categoria": "Frutos secos",
-    "valoracion_usuario": 4,
+    "valoracion_usuario": 3,
     "alergenos": [
       "FRU"
     ],
@@ -695,7 +695,7 @@
     "id_bedca": "2332",
     "nombre_bedca": "Anacardo",
     "categoria": "Frutos secos",
-    "valoracion_usuario": 5,
+    "valoracion_usuario": 3,
     "alergenos": [
       "FRU"
     ],
@@ -710,7 +710,7 @@
     "id_bedca": "2340",
     "nombre_bedca": "Pipas de girasol",
     "categoria": "Frutos secos",
-    "valoracion_usuario": 5,
+    "valoracion_usuario": 3,
     "alergenos": [],
     "nutricion_por_100g": {
       "energia_kcal": 580.0,
@@ -736,7 +736,7 @@
     "id_bedca": "2238",
     "nombre_bedca": "Plátano",
     "categoria": "Frutas y derivados",
-    "valoracion_usuario": 5,
+    "valoracion_usuario": 3,
     "alergenos": [],
     "nutricion_por_100g": {
       "energia_kcal": 94.0,
@@ -749,7 +749,7 @@
     "id_bedca": "2230",
     "nombre_bedca": "Manzana",
     "categoria": "Frutas y derivados",
-    "valoracion_usuario": 4,
+    "valoracion_usuario": 3,
     "alergenos": [],
     "nutricion_por_100g": {
       "energia_kcal": 50.0,
@@ -762,7 +762,7 @@
     "id_bedca": "2240",
     "nombre_bedca": "Pera",
     "categoria": "Frutas y derivados",
-    "valoracion_usuario": 2,
+    "valoracion_usuario": 3,
     "alergenos": [],
     "nutricion_por_100g": {
       "energia_kcal": 45.0,
@@ -775,7 +775,7 @@
     "id_bedca": "2225",
     "nombre_bedca": "Fresa",
     "categoria": "Frutas y derivados",
-    "valoracion_usuario": 5,
+    "valoracion_usuario": 3,
     "alergenos": [],
     "nutricion_por_100g": {
       "energia_kcal": 36.0,
@@ -788,7 +788,7 @@
     "id_bedca": "2245",
     "nombre_bedca": "Uva blanca",
     "categoria": "Frutas y derivados",
-    "valoracion_usuario": 2,
+    "valoracion_usuario": 3,
     "alergenos": [],
     "nutricion_por_100g": {
       "energia_kcal": 69.0,
@@ -801,7 +801,7 @@
     "id_bedca": "2228",
     "nombre_bedca": "Sandía",
     "categoria": "Frutas y derivados",
-    "valoracion_usuario": 4,
+    "valoracion_usuario": 3,
     "alergenos": [],
     "nutricion_por_100g": {
       "energia_kcal": 28.0,
@@ -827,7 +827,7 @@
     "id_bedca": "2233",
     "nombre_bedca": "Mandarina",
     "categoria": "Frutas y derivados",
-    "valoracion_usuario": 4,
+    "valoracion_usuario": 3,
     "alergenos": [],
     "nutricion_por_100g": {
       "energia_kcal": 40.0,

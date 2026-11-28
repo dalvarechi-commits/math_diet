@@ -140,6 +140,7 @@ def _guardar_datos_usuario():
 tab1, tab2, tab3, tab4 = st.tabs(["Datos Biométricos", "Objetivo Nutricional","Alergias y Restricciones", "Gustos Alimentarios"])
 
 with tab1:
+   
     # permitir cargar datos guardados por email
     cargar_email = st.text_input("Cargar datos por email (si ya existen)")
     if st.button("Cargar datos") and cargar_email.strip():
@@ -198,6 +199,7 @@ with tab2:
     if objetivo_form:
         st.session_state.objetivo_completado = True
         st.session_state.objetivo = objetivo_form
+        st.session_state.distribucion = menu.calcular_distribucion_nutricional(objetivo_form)
         st.success("✅ Objetivo nutricional completado")
         plato.dibujar_plato(objetivo_form)
         _guardar_datos_usuario()

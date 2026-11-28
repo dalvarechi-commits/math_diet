@@ -1,5 +1,6 @@
 import csv
 import json
+import random
 import statistics
 from copy import deepcopy
 from pathlib import Path
@@ -130,6 +131,13 @@ def asignar_categorias_nodos(G, alimentos, categorias):
 def generar_menu_perfil(perfil, run_id=1):
     base_alimentos = cargar_json(DATA_DIR / "alimentos.json")
     alimentos = normalizar_alimentos(base_alimentos, perfil)
+    gustos_usuario = perfil.setdefault("gustos", {})
+    for alimento_id, datos in alimentos.items():
+        if not isinstance(datos, dict) or "nutricion_por_100g" not in datos:
+            continue
+        if alimento_id not in gustos_usuario:
+            gustos_usuario[alimento_id] = random.randint(1, 5)
+        datos["valoracion_usuario"] = gustos_usuario[alimento_id]
 
     import streamlit as st
     st.session_state.alimentos_user = alimentos
@@ -137,7 +145,10 @@ def generar_menu_perfil(perfil, run_id=1):
     st.session_state.preferencias = {"alergias": perfil.get("alergias", [])}
     st.session_state.objetivo = perfil["objetivo"]
     st.session_state.gustos = perfil.get("gustos", {})
-    st.session_state.distribucion = cargar_json(DATA_DIR / "distribucion.json")
+    distribuciones = cargar_json(DATA_DIR / "distribucion.json")
+    if perfil["objetivo"] not in distribuciones:
+        raise ValueError(f"No hay distribución nutricional para el objetivo: {perfil['objetivo']}")
+    st.session_state.distribucion = distribuciones[perfil["objetivo"]]
 
     grafo.categorias = st.session_state.categorias
 
@@ -154,8 +165,13 @@ def generar_menu_perfil(perfil, run_id=1):
     df_menu = menu.calcular_cantidades_alimentos(menu_aleatorio, alimentos, st.session_state.datos, st.session_state.categorias)
 
     alimentos_unicos = sorted({alimento for datos in menu_aleatorio.values() for alimento in datos.get("alimentos", [])})
-    gustos_usuario = perfil.get("gustos", {})
     gusto_medio = round(statistics.mean(gustos_usuario.values()), 2) if gustos_usuario else 0.0
+    menu_con_gustos = deepcopy(menu_aleatorio)
+    for datos_comida in menu_con_gustos.values():
+        datos_comida["alimentos"] = [
+            {"alimento": alimento, "gusto": gustos_usuario[alimento]}
+            for alimento in datos_comida.get("alimentos", [])
+        ]
 
     resultado = {
         "perfil": perfil["nombre"],
@@ -168,7 +184,7 @@ def generar_menu_perfil(perfil, run_id=1):
         "nodos_generados": len(menu_aleatorio),
         "num_alimentos_unicos": len(alimentos_unicos),
         "alimentos_unicos": "; ".join(alimentos_unicos),
-        "menu_json": json.dumps(menu_aleatorio, ensure_ascii=False),
+        "menu_json": json.dumps(menu_con_gustos, ensure_ascii=False),
         "tabla_json": json.dumps(df_menu.to_dict(orient="index"), ensure_ascii=False) if isinstance(df_menu, pd.DataFrame) else "{}",
     }
 

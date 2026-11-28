@@ -260,9 +260,11 @@ def cargar_adyacencia_desde_json(grafo_nodos_enlaces):
     with open(grafo_nodos_enlaces, 'r', encoding='utf-8') as archivo:
         adyacencia = json.load(archivo)
     return adyacencia    
+p_gust = st.query_params.get("peso_gusto")
+st.write(f"Parámetro peso_gusto: {p_gust}")
 
 
-def recalcular_pesos_grafo_softmax_local(G, alimentos_usuario, distribucion, w=1, l=5, b=1):
+def recalcular_pesos_grafo_softmax_local(G, alimentos_usuario, distribucion, w=1, l=5):
     # Calcula Softmax de forma LOCAL para cada nodo origen.
     #Las aristas salientes de cada nodo sumarán 1.0.
     for u in G.nodes():
@@ -278,7 +280,7 @@ def recalcular_pesos_grafo_softmax_local(G, alimentos_usuario, distribucion, w=1
                 alimento=v,
                 alimentos=alimentos_usuario,
                 distribucion=distribucion,
-                w=w, l=l, b=b
+                w=w, l=l
             )
 
         # 2. Aplicamos Softmax únicamente sobre este grupo local
@@ -301,7 +303,7 @@ def podarGrafo(G, alimentos_usuario, datos_usuario):
     # Recorremos todas las aristas que han sobrevivido a la poda
     # u = nodo inicial, v = nodo final
 
-    recalcular_pesos_grafo_softmax_local(G, alimentos_usuario, datos_usuario.get('distribucion', {}), w=1, l=5, b=0)
+    recalcular_pesos_grafo_softmax_local(G, alimentos_usuario, datos_usuario.get('distribucion', {}), w=1, l=5)
     
     return G
 
@@ -355,7 +357,7 @@ def generar_random_walk(
             if v in nodos_terminales_set:
                 st.write(f" if vecinos validos de ", nodo_actual, " añadimos ", v)
                 vecinos_validos.append(v)
-                pesos_vecinos=recalcular_pesos_grafo_softmax_local(G, st.session_state.alimentos_user, st.session_state.datos.get('distribucion', {}), w=1, l=5, b=0)
+                pesos_vecinos=recalcular_pesos_grafo_softmax_local(G, st.session_state.alimentos_user, st.session_state.datos.get('distribucion', {}), w=1, l=5)
             else:
                 cat_vecino = G.nodes[v].get("categoria")
                 # Permitir solo si no hay restricciones O la categoría está en la lista permitida
@@ -365,7 +367,7 @@ def generar_random_walk(
                 ):
                     
                     vecinos_validos.append(v)
-                    pesos_vecinos=recalcular_pesos_grafo_softmax_local(G, st.session_state.alimentos_user, st.session_state.datos.get('distribucion', {}), w=1, l=5, b=0)
+                    pesos_vecinos=recalcular_pesos_grafo_softmax_local(G, st.session_state.alimentos_user, st.session_state.datos.get('distribucion', {}), w=1, l=5)
                     # st.write(f"else vecinos validos de ", nodo_actual, " añadimos ", v, "con peso", G.edges[nodo_actual, v]['weight'])
 
         # Si no hay vecinos válidos según la regla, nos detenemos para evitar errores
