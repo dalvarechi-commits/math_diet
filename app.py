@@ -33,13 +33,13 @@ if "alimentos" not in st.session_state:
         try:
             with alimentos_path_user.open("r", encoding="utf-8") as f:
                 st.session_state.alimentos_user = json.load(f)
-                st.write(f"✅ Cargado el fichero de alimentos: {alimentos_path_user}")
+                
         except FileNotFoundError:
             with alimentos_path_default.open("r", encoding="utf-8") as f:
                 st.session_state.alimentos = json.load(f)
                 st.session_state.alimentos_user = st.session_state.alimentos
                 
-                st.write(f"✅ Cargado el fichero de alimentos: {alimentos_path_default}")
+                
             # Simulación por si aún no creas el archivo
         except Exception as e:
             st.error(f"Error cargando {alimentos_path_default}: {e}")
@@ -53,7 +53,7 @@ else:
     try:
         with alimentos_path_user.open("r", encoding="utf-8") as f:
             st.session_state.alimentos_user = json.load(f)
-            st.write(f"✅ Cargado el fichero de alimentos: {alimentos_path_user}")
+            
         
         
     except Exception as e:
