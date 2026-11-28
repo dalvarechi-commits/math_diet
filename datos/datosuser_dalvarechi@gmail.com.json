@@ -7,14 +7,14 @@
   "imc": 24.221453287197235,
   "sexo": "Hombre",
   "tmb": 1617.5,
-  "GETD": 1941.0,
-  "actividad_diaria": "Sedentario",
-  "calorias": 2135.1000000000004,
+  "GETD": 3235.0,
+  "actividad_diaria": "Actividad a nivel profesional",
+  "objetivo": "ganar_deportista",
+  "calorias": 3558.5000000000005,
   "gramos_proteina": 126.0,
   "preferencias": {
     "alergias": []
   },
-  "objetivo": "ganar",
   "gustos": {
     "Pollo": 3,
     "Pavo": 3,
