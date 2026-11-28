@@ -6,6 +6,13 @@ import math
 import pandas as pd
 
 
+def calcular_distribucion_nutricional(objetivo):
+    # Implementación de la función para calcular la distribución nutricional
+    distribucion_path = Path(__file__).resolve().parent / "datos" / "distribucion.json"
+    with open(distribucion_path, 'r', encoding='utf-8') as f:
+        distribucion = json.load(f)
+
+    return distribucion.get(objetivo, {})
 
 
 def nalimentos_por_cat(categoria_buscada, alimentos):
@@ -29,7 +36,7 @@ def nalimentos_por_cat(categoria_buscada, alimentos):
 
 
 
-def calcular_logit_alimento(alimento, alimentos,objetivos=None, distribucion=None, w=1.0, l=5.0, b=0.0):
+def calcular_logit_alimento(alimento, alimentos,objetivos=None, distribucion=None, w=1.0, l=5.0):
     #Calcula la puntuación raw (logit) z_i para un alimento.
     if "distribucion" not in st.session_state:
         distribucion_path = Path(__file__).resolve().parent / "datos" / "distribucion.json"
@@ -74,8 +81,8 @@ def calcular_logit_alimento(alimento, alimentos,objetivos=None, distribucion=Non
     # Evitamos log(0) asegurando que peso_base > 0
    # peso_base = max(peso_base, 1e-5)
     
-    # Puntuación lineal z_i = w * valoracion + l * ln(peso_base) + b
-    z_i = (w * valoracion) + (l * math.log(peso_base)) + b
+    # Puntuación lineal z_i = w * valoracion + l * ln(peso_base)
+    z_i = (w * valoracion) + (l * math.log(peso_base))
     return z_i
 
 
@@ -93,7 +100,7 @@ def aplicar_softmax(diccionario_logits):
     return {item: exp_val / suma_exps for item, exp_val in exps.items()}
 
 
-def recalcular_pesos_grafo_softmax_local(G, alimentos_usuario, distribucion, w=1, l=5, b=1):
+def recalcular_pesos_grafo_softmax_local(G, alimentos_usuario, distribucion, w=1, l=5):
     # Calculamos Softmax de forma LOCAL para cada nodo origen.
     # Las aristas salientes de cada nodo sumarán 1.0.
     for u in G.nodes():
@@ -109,7 +116,7 @@ def recalcular_pesos_grafo_softmax_local(G, alimentos_usuario, distribucion, w=1
                 alimento=v,
                 alimentos=alimentos_usuario,
                 distribucion=distribucion,
-                w=w, l=l, b=b
+                w=w, l=l
             )
 
         # Aplicamos Softmax únicamente sobre este grupo local
@@ -126,14 +133,16 @@ def recalcular_pesos_grafo_softmax_local(G, alimentos_usuario, distribucion, w=1
 def calcular_cantidades_alimentos(menu_semanal, alimentos_usuario, datos_usuario, categorias):
 
     menu_calculado = []
-    if "distribucion" not in st.session_state or not st.session_state.distribucion:
+    if "distribucion" not in st.session_state:
         distribucion_path = Path(__file__).resolve().parent / "datos" / "distribucion.json"
         with open(distribucion_path, 'r', encoding='utf-8') as f:
             distribucion = json.load(f)
             st.session_state.distribucion = distribucion.get(datos_usuario.get("objetivo"))
-            distribucion = st.session_state.get("distribucion", {})
+            distribucion = st.session_state.get("distribucion")
+            st.write(f"Distribución cargada desde archivo: {distribucion}")
     else:        
-        distribucion = st.session_state.get("distribucion", {})         
+        distribucion = st.session_state.get("distribucion")
+        st.write(f"Distribución cargada desde session_state: {distribucion}")    
     objetivo = st.session_state.datos.get("objetivo", "Mantener Peso")
     GETD = st.session_state.datos.get("GETD", 2000)  # Valor por defecto si no se encuentra
     distribucion_usuario = distribucion#.get(datos_usuario.get("objetivo", "mantener"), {})
@@ -207,7 +216,7 @@ def calcular_cantidades_alimentos(menu_semanal, alimentos_usuario, datos_usuario
                     calorias_alimento = calorias_diarias * (
                         (porcentaje_comida) * (porcentaje_macro)
                     )
-                else:    
+                elif calorias_comida > cal_acumuladas_comida and nalimento < n_alimentos_comida:    
                     if nalimento == n_alimentos_comida-1:
                         calorias_alimento = (calorias_comida - cal_acumuladas_comida)/2  
                     else:    
@@ -235,7 +244,7 @@ def calcular_cantidades_alimentos(menu_semanal, alimentos_usuario, datos_usuario
 
     # Dibujamos la tabla en Streamlit
     st.subheader("Plan Nutricional Semanal")
-    if "LAC" in st.session_state.datos['preferencias']['alergias'] or "VEG" in st.session_state.datos['preferencias']['alergias']:
+    if "LAC" in st.session_state.preferencias['alergias'] or "VEG" in st.session_state.preferencias['alergias']:
         st.write("⚠️ En este caso la leche es leche vegetal, de tu elección, porque las propiedades son similares y no contiene alérgenos.")
     else:
         None

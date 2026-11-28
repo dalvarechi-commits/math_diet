@@ -1,5 +1,6 @@
 import csv
 import json
+import random
 import statistics
 from copy import deepcopy
 from pathlib import Path
@@ -130,6 +131,13 @@ def asignar_categorias_nodos(G, alimentos, categorias):
 def generar_menu_perfil(perfil, run_id=1):
     base_alimentos = cargar_json(DATA_DIR / "alimentos.json")
     alimentos = normalizar_alimentos(base_alimentos, perfil)
+    gustos_usuario = perfil.setdefault("gustos", {})
+    for alimento_id, datos in alimentos.items():
+        if not isinstance(datos, dict) or "nutricion_por_100g" not in datos:
+            continue
+        if alimento_id not in gustos_usuario:
+            gustos_usuario[alimento_id] = random.randint(1, 5)
+        datos["valoracion_usuario"] = gustos_usuario[alimento_id]
 
     import streamlit as st
     st.session_state.alimentos_user = alimentos
@@ -137,7 +145,10 @@ def generar_menu_perfil(perfil, run_id=1):
     st.session_state.preferencias = {"alergias": perfil.get("alergias", [])}
     st.session_state.objetivo = perfil["objetivo"]
     st.session_state.gustos = perfil.get("gustos", {})
-    st.session_state.distribucion = cargar_json(DATA_DIR / "distribucion.json")
+    distribuciones = cargar_json(DATA_DIR / "distribucion.json")
+    if perfil["objetivo"] not in distribuciones:
+        raise ValueError(f"No hay distribución nutricional para el objetivo: {perfil['objetivo']}")
+    st.session_state.distribucion = distribuciones[perfil["objetivo"]]
 
     grafo.categorias = st.session_state.categorias
 
@@ -154,8 +165,13 @@ def generar_menu_perfil(perfil, run_id=1):
     df_menu = menu.calcular_cantidades_alimentos(menu_aleatorio, alimentos, st.session_state.datos, st.session_state.categorias)
 
     alimentos_unicos = sorted({alimento for datos in menu_aleatorio.values() for alimento in datos.get("alimentos", [])})
-    gustos_usuario = perfil.get("gustos", {})
     gusto_medio = round(statistics.mean(gustos_usuario.values()), 2) if gustos_usuario else 0.0
+    menu_con_gustos = deepcopy(menu_aleatorio)
+    for datos_comida in menu_con_gustos.values():
+        datos_comida["alimentos"] = [
+            {"alimento": alimento, "gusto": gustos_usuario[alimento]}
+            for alimento in datos_comida.get("alimentos", [])
+        ]
 
     resultado = {
         "perfil": perfil["nombre"],
@@ -168,7 +184,7 @@ def generar_menu_perfil(perfil, run_id=1):
         "nodos_generados": len(menu_aleatorio),
         "num_alimentos_unicos": len(alimentos_unicos),
         "alimentos_unicos": "; ".join(alimentos_unicos),
-        "menu_json": json.dumps(menu_aleatorio, ensure_ascii=False),
+        "menu_json": json.dumps(menu_con_gustos, ensure_ascii=False),
         "tabla_json": json.dumps(df_menu.to_dict(orient="index"), ensure_ascii=False) if isinstance(df_menu, pd.DataFrame) else "{}",
     }
 
@@ -176,88 +192,70 @@ def generar_menu_perfil(perfil, run_id=1):
 
 
 def perfiles_prueba():
-    return [
-        {
-            "nombre": "Ana balanceada",
-            "email": "ana@test.com",
-            "objetivo": "mantener",
-            "peso": 68,
-            "altura": 170,
-            "edad": 31,
-            "sexo": "Mujer",
-            "actividad_diaria": "Actividad moderada",
-            "tmb": 1420,
-            "GETD": 2200,
-            "alergias": [],
-            "gustos": {
-                "260000": 5,
-                "280000": 4,
-                "289000": 5,
-                "300000": 4,
-                "900000": 5,
-            },
-        },
-        {
-            "nombre": "Luis pérdida de peso",
-            "email": "luis@test.com",
-            "objetivo": "perder",
-            "peso": 85,
-            "altura": 176,
-            "edad": 34,
-            "sexo": "Hombre",
-            "actividad_diaria": "Poca actividad",
-            "tmb": 1660,
-            "GETD": 2100,
-            "alergias": ["LAC", "GLU"],
-            "gustos": {
-                "260000": 4,
-                "280000": 3,
-                "289000": 5,
-                "300000": 2,
-                "900000": 4,
-            },
-        },
-        {
-            "nombre": "Marta vegana",
-            "email": "marta@test.com",
-            "objetivo": "ganar",
-            "peso": 57,
-            "altura": 165,
-            "edad": 29,
-            "sexo": "Mujer",
-            "actividad_diaria": "Muy activo",
-            "tmb": 1360,
-            "GETD": 2400,
-            "alergias": ["VEG"],
-            "gustos": {
-                "260000": 5,
-                "280000": 5,
-                "289000": 4,
-                "300000": 3,
-                "900000": 5,
-            },
-        },
-        {
-            "nombre": "Pablo con intolerancia",
-            "email": "pablo@test.com",
-            "objetivo": "mantener",
-            "peso": 74,
-            "altura": 178,
-            "edad": 41,
-            "sexo": "Hombre",
-            "actividad_diaria": "Actividad moderada",
-            "tmb": 1580,
-            "GETD": 2300,
-            "alergias": ["LAC", "FRU"],
-            "gustos": {
-                "260000": 5,
-                "280000": 4,
-                "289000": 4,
-                "300000": 3,
-                "900000": 5,
-            },
-        },
+    actividades = {
+        "poca": "Poca actividad",
+        "sedentaria": "Sedentario",
+        "moderada": "Actividad moderada",
+        "mucha": "Muy activo",
+        "profesional": "Actividad a nivel profesional",
+    }
+    alergias = {
+        "cac": "CAC",
+        "lac": "LAC",
+        "cel": "GLU",
+        "veg": "VEG",
+        "huevo": "HUE",
+        "pes": "PES",
+        "api": "API",
+    }
+    casos = [
+        ("P1", 58, "H", 183, 93, "poca", "bajar", "none"),
+        ("P2", 36, "M", 162, 105, "sedentaria", "bajar", "cac, lac"),
+        ("P3", 74, "M", 158, 67, "moderada", "mantener", "none"),
+        ("P4", 22, "H", 175, 82, "mucha", "ganar", "cel"),
+        ("P5", 49, "M", 174, 72, "moderada", "mantener", "veg"),
+        ("P6", 17, "H", 170, 57, "profesional", "ganar", "none"),
+        ("P7", 33, "M", 152, 44, "mucha", "ganar", "huevo"),
+        ("P8", 42, "H", 163, 63, "poca", "ganar", "none"),
+        ("P9", 51, "H", 195, 106, "moderada", "perder", "none"),
+        ("P10", 72, "M", 165, 82, "poca", "perder", "pes, api"),
     ]
+
+    perfiles = []
+    for nombre, edad, sexo, altura, peso, actividad, objetivo, alergias_texto in casos:
+        sexo_completo = "Hombre" if sexo == "H" else "Mujer"
+        objetivo_normalizado = "perder" if objetivo == "bajar" else objetivo
+        tmb = 10 * peso + 6.25 * altura - 5 * edad + (5 if sexo_completo == "Hombre" else -161)
+        factor_actividad = {
+            "Sedentario": 1.2,
+            "Poca actividad": 1.4,
+            "Actividad moderada": 1.55,
+            "Muy activo": 1.75,
+            "Actividad a nivel profesional": 2.0,
+        }[actividades[actividad]]
+        alergias_usuario = (
+            []
+            if alergias_texto == "none"
+            else [alergias[codigo.strip()] for codigo in alergias_texto.split(",")]
+        )
+        perfiles.append(
+            {
+                "nombre": nombre,
+                "email": f"{nombre.lower()}@test.com",
+                "objetivo": objetivo_normalizado,
+                "peso": peso,
+                "altura": altura,
+                "edad": edad,
+                "sexo": sexo_completo,
+                "actividad_diaria": actividades[actividad],
+                "tmb": tmb,
+                "GETD": tmb * factor_actividad,
+                "alergias": alergias_usuario,
+                "gustos": {},
+            }
+        )
+
+    return perfiles
 
 
 def exportar_csv(resultados, path):
@@ -343,8 +341,8 @@ def guardar_resumen_csv(resumen, path):
 
 
 def guardar_resultados(resultados):
-    salida_json = ROOT / "resultados_pruebas_funcionales_10x.json"
-    salida_csv = ROOT / "resultados_pruebas_funcionales_10x.csv"
+    salida_json = ROOT / "resultados_pruebas_funcionales_3x.json"
+    salida_csv = ROOT / "resultados_pruebas_funcionales_3x.csv"
     salida_summary = ROOT / "resumen_pruebas_funcionales_por_perfil.csv"
 
     with open(salida_json, "w", encoding="utf-8") as f:
@@ -365,8 +363,8 @@ def main():
     resultados = []
 
     for perfil in perfiles_prueba():
-        print(f"\n=== Ejecutando 10 repeticiones para {perfil['nombre']} ===")
-        for run_id in range(1, 11):
+        print(f"\n=== Ejecutando 3 repeticiones para {perfil['nombre']} ===")
+        for run_id in range(1, 4):
             resultado = generar_menu_perfil(perfil, run_id)
             resultados.append(resultado)
             print(f"  Run {run_id}: nodos={resultado['nodos_generados']}, alimentos={resultado['num_alimentos_unicos']}, gustos_promedio={resultado['gustos_promedio']}")
@@ -381,7 +379,7 @@ def main():
             f"ejecuciones={fila['ejecuciones']}"
         )
 
-    print("\nPruebas funcionales completadas: 10 ejecuciones por perfil.")
+    print("\nPruebas funcionales completadas: 3 ejecuciones por perfil.")
 
 
 if __name__ == "__main__":

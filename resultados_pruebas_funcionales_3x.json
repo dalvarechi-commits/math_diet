@@ -1,0 +1,902 @@
+[
+  {
+    "perfil": "P1",
+    "email": "p1@test.com",
+    "objetivo": "perder",
+    "alergias": "ninguna",
+    "gustos": {"Pollo": 1, "Huevos": 3, "Merluza": 5, "Salmón": 5, "Ternera": 4, "Sardinas": 1, "Boquerones": 1, "Bacalao": 1, "Pavo": 4, "Cerdo": 3, "Guisantes": 5, "Lentejas": 2, "Garbanzos": 4, "Alubias": 1, "Pan": 1, "Arroz": 1, "Pasta": 5, "Patatas": 3, "Quinoa": 3, "Boniato": 2, "Avena": 5, "Galletas": 5, "Cereales": 2, "Leche": 5, "Yogur": 2, "Queso": 2, "Tomate": 2, "Lechuga": 3, "Pimientos": 1, "Calabacín": 2, "Repollo": 2, "Zanahoria": 3, "Judias Verdes": 3, "Berenjena": 2, "Puerro": 1, "Esparragos": 3, "Aguacate": 4, "Nueces": 4, "Almendras": 5, "Pistachos": 2, "Cacahuetes": 1, "Anacardos": 2, "Pipas": 3, "Naranja": 5, "Platano": 4, "Manzana": 4, "Pera": 1, "Fresas": 2, "Uvas": 4, "Sandía": 2, "Melón": 1, "Mandarina": 4},
+    "gustos_promedio": 2.81,
+    "run": 1,
+    "nodos_generados": 35,
+    "num_alimentos_unicos": 40,
+    "alimentos_unicos": "",
+    "menu_json": {
+      "L_Desayuno": {"alimentos": [{"Huevos": 3}, {"Avena": 5}, {"Mandarina": 4}]}, "L_Almuerzo": {"alimentos": [{"Pistachos": 2}, {"Fresas": 2}]}, "L_Comida": {"alimentos": [{"Alubias": 1}, {"Arroz": 1}, {"Calabacín": 2}, {"Platano": 4}]}, "L_Merienda": {"alimentos": [{"Cacahuetes": 1}, {"Sandía": 2}]}, "L_Cena": {"alimentos": [{"Garbanzos": 4}, {"Pasta": 5}, {"Tomate": 2}, {"Sandía": 2}]},
+      "M_Desayuno": {"alimentos": [{"Leche": 5}, {"Galletas": 5}, {"Fresas": 2}]}, "M_Almuerzo": {"alimentos": [{"Galletas": 5}, {"Pera": 1}]}, "M_Comida": {"alimentos": [{"Merluza": 5}, {"Boniato": 2}, {"Berenjena": 2}, {"Uvas": 4}]}, "M_Merienda": {"alimentos": [{"Galletas": 5}, {"Pera": 1}]}, "M_Cena": {"alimentos": [{"Cerdo": 3}, {"Arroz": 1}, {"Puerro": 1}, {"Platano": 4}]},
+      "X_Desayuno": {"alimentos": [{"Huevos": 3}, {"Avena": 5}, {"Sandía": 2}]}, "X_Almuerzo": {"alimentos": [{"Pipas": 3}, {"Sandía": 2}]}, "X_Comida": {"alimentos": [{"Garbanzos": 4}, {"Pasta": 5}, {"Berenjena": 2}, {"Sandía": 2}]}, "X_Merienda": {"alimentos": [{"Almendras": 5}, {"Sandía": 2}]}, "X_Cena": {"alimentos": [{"Bacalao": 1}, {"Boniato": 2}, {"Tomate": 2}, {"Pera": 1}]},
+      "J_Desayuno": {"alimentos": [{"Yogur": 2}, {"Cereales": 2}, {"Melón": 1}]}, "J_Almuerzo": {"alimentos": [{"Yogur": 2}, {"Cereales": 2}, {"Fresas": 2}]}, "J_Comida": {"alimentos": [{"Sardinas": 1}, {"Arroz": 1}, {"Esparragos": 3}, {"Sandía": 2}]}, "J_Merienda": {"alimentos": [{"Almendras": 5}, {"Naranja": 5}]}, "J_Cena": {"alimentos": [{"Boquerones": 1}, {"Boniato": 2}, {"Repollo": 2}, {"Mandarina": 4}]},
+      "V_Desayuno": {"alimentos": [{"Queso": 2}, {"Pan": 1}, {"Sandía": 2}]}, "V_Almuerzo": {"alimentos": [{"Pistachos": 2}, {"Platano": 4}]}, "V_Comida": {"alimentos": [{"Alubias": 1}, {"Arroz": 1}, {"Judias Verdes": 3}, {"Pera": 1}]}, "V_Merienda": {"alimentos": [{"Pipas": 3}, {"Platano": 4}]}, "V_Cena": {"alimentos": [{"Boquerones": 1}, {"Quinoa": 3}, {"Judias Verdes": 3}, {"Uvas": 4}]},
+      "S_Desayuno": {"alimentos": [{"Huevos": 3}, {"Galletas": 5}, {"Naranja": 5}]}, "S_Almuerzo": {"alimentos": [{"Pistachos": 2}, {"Melón": 1}]}, "S_Comida": {"alimentos": [{"Alubias": 1}, {"Patatas": 3}, {"Repollo": 2}, {"Mandarina": 4}]}, "S_Merienda": {"alimentos": [{"Queso": 2}, {"Pan": 1}, {"Sandía": 2}]}, "S_Cena": {"alimentos": [{"Boquerones": 1}, {"Pasta": 5}, {"Lechuga": 3}, {"Mandarina": 4}]},
+      "D_Desayuno": {"alimentos": [{"Huevos": 3}, {"Cereales": 2}, {"Melón": 1}]}, "D_Almuerzo": {"alimentos": [{"Queso": 2}, {"Pan": 1}, {"Platano": 4}]}, "D_Comida": {"alimentos": [{"Boquerones": 1}, {"Patatas": 3}, {"Repollo": 2}, {"Melón": 1}]}, "D_Merienda": {"alimentos": [{"Galletas": 5}, {"Sandía": 2}]}, "D_Cena": {"alimentos": [{"Huevos": 3}, {"Patatas": 3}, {"Repollo": 2}, {"Pera": 1}]}
+    },
+    "tabla_json": {
+      "L_Desayuno": "Huevos (107g)\nAvena (44g)\nMandarina (200g)", "L_Almuerzo": "Pistachos (7g)\nFresas (445g)", "L_Comida": "Alubias (73g)\nArroz (66g)\nCalabacín (354g)\nPlatano (64g)", "L_Merienda": "Cacahuetes (7g)\nSandía (572g)", "L_Cena": "Garbanzos (64g)\nPasta (67g)\nTomate (316g)\nSandía (215g)",
+      "M_Desayuno": "Leche (247g)\nGalletas (36g)\nFresas (223g)", "M_Almuerzo": "Galletas (18g)\nPera (267g)", "M_Comida": "Merluza (270g)\nBoniato (238g)\nBerenjena (261g)\nUvas (87g)", "M_Merienda": "Galletas (18g)\nPera (267g)", "M_Cena": "Cerdo (154g)\nArroz (66g)\nPuerro (143g)\nPlatano (64g)",
+      "X_Desayuno": "Huevos (107g)\nAvena (44g)\nSandía (286g)", "X_Almuerzo": "Pipas (7g)\nSandía (572g)", "X_Comida": "Garbanzos (64g)\nPasta (67g)\nBerenjena (261g)\nSandía (215g)", "X_Merienda": "Almendras (7g)\nSandía (572g)", "X_Cena": "Bacalao (325g)\nBoniato (238g)\nTomate (316g)\nPera (134g)",
+      "J_Desayuno": "Yogur (263g)\nCereales (42g)\nMelón (297g)", "J_Almuerzo": "Yogur (131g)\nCereales (21g)\nFresas (111g)", "J_Comida": "Sardinas (157g)\nArroz (66g)\nEsparragos (250g)\nSandía (215g)", "J_Merienda": "Almendras (7g)\nNaranja (382g)", "J_Cena": "Boquerones (169g)\nBoniato (238g)\nRepollo (215g)\nMandarina (150g)",
+      "V_Desayuno": "Queso (42g)\nPan (61g)\nSandía (286g)", "V_Almuerzo": "Pistachos (7g)\nPlatano (171g)", "V_Comida": "Alubias (73g)\nArroz (66g)\nJudias Verdes (200g)\nPera (134g)", "V_Merienda": "Pipas (7g)\nPlatano (171g)", "V_Cena": "Boquerones (169g)\nQuinoa (65g)\nJudias Verdes (200g)\nUvas (87g)",
+      "S_Desayuno": "Huevos (107g)\nGalletas (36g)\nNaranja (191g)", "S_Almuerzo": "Pistachos (7g)\nMelón (594g)", "S_Comida": "Alubias (73g)\nPatatas (329g)\nRepollo (215g)\nMandarina (150g)", "S_Merienda": "Queso (21g)\nPan (31g)\nSandía (143g)", "S_Cena": "Boquerones (169g)\nPasta (67g)\nLechuga (376g)\nMandarina (150g)",
+      "D_Desayuno": "Huevos (107g)\nCereales (42g)\nMelón (297g)", "D_Almuerzo": "Queso (21g)\nPan (31g)\nPlatano (43g)", "D_Comida": "Boquerones (169g)\nPatatas (329g)\nRepollo (215g)\nMelón (223g)", "D_Merienda": "Galletas (18g)\nSandía (429g)", "D_Cena": "Huevos (160g)\nPatatas (329g)\nRepollo (215g)\nPera (134g)"
+    }
+  },
+  {
+    "perfil": "P1",
+    "email": "p1@test.com",
+    "objetivo": "perder",
+    "alergias": "ninguna",
+    "gustos": {"Pollo": 1, "Huevos": 3, "Merluza": 5, "Salmón": 5, "Ternera": 4, "Sardinas": 1, "Boquerones": 1, "Bacalao": 1, "Pavo": 4, "Cerdo": 3, "Guisantes": 5, "Lentejas": 2, "Garbanzos": 4, "Alubias": 1, "Pan": 1, "Arroz": 1, "Pasta": 5, "Patatas": 3, "Quinoa": 3, "Boniato": 2, "Avena": 5, "Galletas": 5, "Cereales": 2, "Leche": 5, "Yogur": 2, "Queso": 2, "Tomate": 2, "Lechuga": 3, "Pimientos": 1, "Calabacín": 2, "Repollo": 2, "Zanahoria": 3, "Judias Verdes": 3, "Berenjena": 2, "Puerro": 1, "Esparragos": 3, "Aguacate": 4, "Nueces": 4, "Almendras": 5, "Pistachos": 2, "Cacahuetes": 1, "Anacardos": 2, "Pipas": 3, "Naranja": 5, "Platano": 4, "Manzana": 4, "Pera": 1, "Fresas": 2, "Uvas": 4, "Sandía": 2, "Melón": 1, "Mandarina": 4},
+    "gustos_promedio": 2.81,
+    "run": 2,
+    "nodos_generados": 35,
+    "num_alimentos_unicos": 41,
+    "alimentos_unicos": "",
+    "menu_json": {
+      "L_Desayuno": {"alimentos": [{"Queso": 2}, {"Pan": 1}, {"Manzana": 4}]}, "L_Almuerzo": {"alimentos": [{"Pistachos": 2}, {"Uvas": 4}]}, "L_Comida": {"alimentos": [{"Guisantes": 5}, {"Pasta": 5}, {"Repollo": 2}, {"Mandarina": 4}]}, "L_Merienda": {"alimentos": [{"Galletas": 5}, {"Mandarina": 4}]}, "L_Cena": {"alimentos": [{"Sardinas": 1}, {"Arroz": 1}, {"Lechuga": 3}, {"Melón": 1}]},
+      "M_Desayuno": {"alimentos": [{"Huevos": 3}, {"Avena": 5}, {"Melón": 1}]}, "M_Almuerzo": {"alimentos": [{"Queso": 2}, {"Pan": 1}, {"Manzana": 4}]}, "M_Comida": {"alimentos": [{"Pavo": 4}, {"Patatas": 3}, {"Esparragos": 3}, {"Mandarina": 4}]}, "M_Merienda": {"alimentos": [{"Pistachos": 2}, {"Melón": 1}]}, "M_Cena": {"alimentos": [{"Sardinas": 1}, {"Boniato": 2}, {"Lechuga": 3}, {"Melón": 1}]},
+      "X_Desayuno": {"alimentos": [{"Huevos": 3}, {"Leche": 5}, {"Pan": 1}, {"Pera": 1}]}, "X_Almuerzo": {"alimentos": [{"Pistachos": 2}, {"Naranja": 5}]}, "X_Comida": {"alimentos": [{"Merluza": 5}, {"Patatas": 3}, {"Berenjena": 2}, {"Mandarina": 4}]}, "X_Merienda": {"alimentos": [{"Cacahuetes": 1}, {"Uvas": 4}]}, "X_Cena": {"alimentos": [{"Lentejas": 2}, {"Patatas": 3}, {"Puerro": 1}, {"Melón": 1}]},
+      "J_Desayuno": {"alimentos": [{"Yogur": 2}, {"Avena": 5}, {"Sandía": 2}]}, "J_Almuerzo": {"alimentos": [{"Queso": 2}, {"Pan": 1}, {"Mandarina": 4}]}, "J_Comida": {"alimentos": [{"Boquerones": 1}, {"Patatas": 3}, {"Aguacate": 4}, {"Uvas": 4}]}, "J_Merienda": {"alimentos": [{"Anacardos": 2}, {"Naranja": 5}]}, "J_Cena": {"alimentos": [{"Pavo": 4}, {"Arroz": 1}, {"Lechuga": 3}, {"Pera": 1}]},
+      "V_Desayuno": {"alimentos": [{"Yogur": 2}, {"Galletas": 5}, {"Melón": 1}]}, "V_Almuerzo": {"alimentos": [{"Pistachos": 2}, {"Naranja": 5}]}, "V_Comida": {"alimentos": [{"Lentejas": 2}, {"Patatas": 3}, {"Puerro": 1}, {"Sandía": 2}]}, "V_Merienda": {"alimentos": [{"Galletas": 5}, {"Platano": 4}]}, "V_Cena": {"alimentos": [{"Bacalao": 1}, {"Boniato": 2}, {"Zanahoria": 3}, {"Mandarina": 4}]},
+      "S_Desayuno": {"alimentos": [{"Leche": 5}, {"Avena": 5}, {"Manzana": 4}]}, "S_Almuerzo": {"alimentos": [{"Queso": 2}, {"Pan": 1}, {"Fresas": 2}]}, "S_Comida": {"alimentos": [{"Cerdo": 3}, {"Pasta": 5}, {"Repollo": 2}, {"Melón": 1}]}, "S_Merienda": {"alimentos": [{"Yogur": 2}, {"Galletas": 5}, {"Manzana": 4}]}, "S_Cena": {"alimentos": [{"Huevos": 3}, {"Quinoa": 3}, {"Puerro": 1}, {"Manzana": 4}]},
+      "D_Desayuno": {"alimentos": [{"Leche": 5}, {"Cereales": 2}, {"Fresas": 2}]}, "D_Almuerzo": {"alimentos": [{"Cacahuetes": 1}, {"Mandarina": 4}]}, "D_Comida": {"alimentos": [{"Garbanzos": 4}, {"Patatas": 3}, {"Puerro": 1}, {"Melón": 1}]}, "D_Merienda": {"alimentos": [{"Yogur": 2}, {"Pan": 1}, {"Melón": 1}]}, "D_Cena": {"alimentos": [{"Garbanzos": 4}, {"Pasta": 5}, {"Repollo": 2}, {"Platano": 4}]}
+    },
+    "tabla_json": {
+      "L_Desayuno": "Queso (42g)\nPan (61g)\nManzana (160g)", "L_Almuerzo": "Pistachos (7g)\nUvas (232g)", "L_Comida": "Guisantes (297g)\nPasta (67g)\nRepollo (215g)\nMandarina (150g)", "L_Merienda": "Galletas (18g)\nMandarina (301g)", "L_Cena": "Sardinas (157g)\nArroz (66g)\nLechuga (376g)\nMelón (223g)",
+      "M_Desayuno": "Huevos (107g)\nAvena (44g)\nMelón (297g)", "M_Almuerzo": "Queso (21g)\nPan (31g)\nManzana (80g)", "M_Comida": "Pavo (229g)\nPatatas (329g)\nEsparragos (250g)\nMandarina (150g)", "M_Merienda": "Pistachos (7g)\nMelón (594g)", "M_Cena": "Sardinas (157g)\nBoniato (238g)\nLechuga (376g)\nMelón (223g)",
+      "X_Desayuno": "Huevos (107g)\nLeche (247g)\nPan (61g)\nPera (-178g)", "X_Almuerzo": "Pistachos (7g)\nNaranja (382g)", "X_Comida": "Merluza (270g)\nPatatas (329g)\nBerenjena (261g)\nMandarina (150g)", "X_Merienda": "Cacahuetes (7g)\nUvas (232g)", "X_Cena": "Lentejas (68g)\nPatatas (329g)\nPuerro (143g)\nMelón (223g)",
+      "J_Desayuno": "Yogur (263g)\nAvena (44g)\nSandía (286g)", "J_Almuerzo": "Queso (21g)\nPan (31g)\nMandarina (100g)", "J_Comida": "Boquerones (169g)\nPatatas (329g)\nAguacate (43g)\nUvas (87g)", "J_Merienda": "Anacardos (7g)\nNaranja (382g)", "J_Cena": "Pavo (229g)\nArroz (66g)\nLechuga (376g)\nPera (134g)",
+      "V_Desayuno": "Yogur (263g)\nGalletas (36g)\nMelón (297g)", "V_Almuerzo": "Pistachos (7g)\nNaranja (382g)", "V_Comida": "Lentejas (68g)\nPatatas (329g)\nPuerro (143g)\nSandía (215g)", "V_Merienda": "Galletas (18g)\nPlatano (128g)", "V_Cena": "Bacalao (325g)\nBoniato (238g)\nZanahoria (162g)\nMandarina (150g)",
+      "S_Desayuno": "Leche (247g)\nAvena (44g)\nManzana (160g)", "S_Almuerzo": "Queso (21g)\nPan (31g)\nFresas (111g)", "S_Comida": "Cerdo (154g)\nPasta (67g)\nRepollo (215g)\nMelón (223g)", "S_Merienda": "Yogur (131g)\nGalletas (18g)\nManzana (80g)", "S_Cena": "Huevos (160g)\nQuinoa (65g)\nPuerro (143g)\nManzana (120g)",
+      "D_Desayuno": "Leche (247g)\nCereales (42g)\nFresas (223g)", "D_Almuerzo": "Cacahuetes (7g)\nMandarina (401g)", "D_Comida": "Garbanzos (64g)\nPatatas (329g)\nPuerro (143g)\nMelón (223g)", "D_Merienda": "Yogur (131g)\nPan (31g)\nMelón (148g)", "D_Cena": "Garbanzos (64g)\nPasta (67g)\nRepollo (215g)\nPlatano (64g)"
+    }
+  },
+  {
+    "perfil": "P1",
+    "email": "p1@test.com",
+    "objetivo": "perder",
+    "alergias": "ninguna",
+    "gustos": {"Pollo": 1, "Huevos": 3, "Merluza": 5, "Salmón": 5, "Ternera": 4, "Sardinas": 1, "Boquerones": 1, "Bacalao": 1, "Pavo": 4, "Cerdo": 3, "Guisantes": 5, "Lentejas": 2, "Garbanzos": 4, "Alubias": 1, "Pan": 1, "Arroz": 1, "Pasta": 5, "Patatas": 3, "Quinoa": 3, "Boniato": 2, "Avena": 5, "Galletas": 5, "Cereales": 2, "Leche": 5, "Yogur": 2, "Queso": 2, "Tomate": 2, "Lechuga": 3, "Pimientos": 1, "Calabacín": 2, "Repollo": 2, "Zanahoria": 3, "Judias Verdes": 3, "Berenjena": 2, "Puerro": 1, "Esparragos": 3, "Aguacate": 4, "Nueces": 4, "Almendras": 5, "Pistachos": 2, "Cacahuetes": 1, "Anacardos": 2, "Pipas": 3, "Naranja": 5, "Platano": 4, "Manzana": 4, "Pera": 1, "Fresas": 2, "Uvas": 4, "Sandía": 2, "Melón": 1, "Mandarina": 4},
+    "gustos_promedio": 2.81,
+    "run": 3,
+    "nodos_generados": 35,
+    "num_alimentos_unicos": 44,
+    "alimentos_unicos": "",
+    "menu_json": {
+      "L_Desayuno": {"alimentos": [{"Huevos": 3}, {"Cereales": 2}, {"Manzana": 4}]}, "L_Almuerzo": {"alimentos": [{"Yogur": 2}, {"Galletas": 5}, {"Fresas": 2}]}, "L_Comida": {"alimentos": [{"Pollo": 1}, {"Pasta": 5}, {"Repollo": 2}, {"Melón": 1}]}, "L_Merienda": {"alimentos": [{"Nueces": 4}, {"Naranja": 5}]}, "L_Cena": {"alimentos": [{"Merluza": 5}, {"Patatas": 3}, {"Tomate": 2}, {"Sandía": 2}]},
+      "M_Desayuno": {"alimentos": [{"Leche": 5}, {"Avena": 5}, {"Sandía": 2}]}, "M_Almuerzo": {"alimentos": [{"Pistachos": 2}, {"Mandarina": 4}]}, "M_Comida": {"alimentos": [{"Bacalao": 1}, {"Patatas": 3}, {"Esparragos": 3}, {"Mandarina": 4}]}, "M_Merienda": {"alimentos": [{"Nueces": 4}, {"Manzana": 4}]}, "M_Cena": {"alimentos": [{"Cerdo": 3}, {"Quinoa": 3}, {"Tomate": 2}, {"Sandía": 2}]},
+      "X_Desayuno": {"alimentos": [{"Queso": 2}, {"Pan": 1}, {"Platano": 4}]}, "X_Almuerzo": {"alimentos": [{"Nueces": 4}, {"Pera": 1}]}, "X_Comida": {"alimentos": [{"Guisantes": 5}, {"Pasta": 5}, {"Repollo": 2}, {"Uvas": 4}]}, "X_Merienda": {"alimentos": [{"Galletas": 5}, {"Naranja": 5}]}, "X_Cena": {"alimentos": [{"Cerdo": 3}, {"Boniato": 2}, {"Judias Verdes": 3}, {"Mandarina": 4}]},
+      "J_Desayuno": {"alimentos": [{"Leche": 5}, {"Galletas": 5}, {"Naranja": 5}]}, "J_Almuerzo": {"alimentos": [{"Nueces": 4}, {"Melón": 1}]}, "J_Comida": {"alimentos": [{"Pollo": 1}, {"Pasta": 5}, {"Lechuga": 3}, {"Fresas": 2}]}, "J_Merienda": {"alimentos": [{"Anacardos": 2}, {"Sandía": 2}]}, "J_Cena": {"alimentos": [{"Alubias": 1}, {"Patatas": 3}, {"Puerro": 1}, {"Naranja": 5}]},
+      "V_Desayuno": {"alimentos": [{"Huevos": 3}, {"Galletas": 5}, {"Naranja": 5}]}, "V_Almuerzo": {"alimentos": [{"Almendras": 5}, {"Mandarina": 4}]}, "V_Comida": {"alimentos": [{"Bacalao": 1}, {"Patatas": 3}, {"Pimientos": 1}, {"Uvas": 4}]}, "V_Merienda": {"alimentos": [{"Anacardos": 2}, {"Platano": 4}]}, "V_Cena": {"alimentos": [{"Ternera": 4}, {"Arroz": 1}, {"Judias Verdes": 3}, {"Melón": 1}]},
+      "S_Desayuno": {"alimentos": [{"Leche": 5}, {"Pan": 1}, {"Platano": 4}]}, "S_Almuerzo": {"alimentos": [{"Pistachos": 2}, {"Fresas": 2}]}, "S_Comida": {"alimentos": [{"Cerdo": 3}, {"Arroz": 1}, {"Esparragos": 3}, {"Sandía": 2}]}, "S_Merienda": {"alimentos": [{"Almendras": 5}, {"Platano": 4}]}, "S_Cena": {"alimentos": [{"Merluza": 5}, {"Quinoa": 3}, {"Judias Verdes": 3}, {"Naranja": 5}]},
+      "D_Desayuno": {"alimentos": [{"Huevos": 3}, {"Leche": 5}, {"Avena": 5}, {"Sandía": 2}]}, "D_Almuerzo": {"alimentos": [{"Queso": 2}, {"Pan": 1}, {"Melón": 1}]}, "D_Comida": {"alimentos": [{"Boquerones": 1}, {"Boniato": 2}, {"Zanahoria": 3}, {"Sandía": 2}]}, "D_Merienda": {"alimentos": [{"Cacahuetes": 1}, {"Pera": 1}]}, "D_Cena": {"alimentos": [{"Boquerones": 1}, {"Boniato": 2}, {"Aguacate": 4}, {"Manzana": 4}]}
+    },
+    "tabla_json": {
+      "L_Desayuno": "Huevos (107g)\nCereales (42g)\nManzana (160g)", "L_Almuerzo": "Yogur (131g)\nGalletas (18g)\nFresas (111g)", "L_Comida": "Pollo (146g)\nPasta (67g)\nRepollo (215g)\nMelón (223g)", "L_Merienda": "Nueces (7g)\nNaranja (382g)", "L_Cena": "Merluza (270g)\nPatatas (329g)\nTomate (316g)\nSandía (215g)",
+      "M_Desayuno": "Leche (247g)\nAvena (44g)\nSandía (286g)", "M_Almuerzo": "Pistachos (7g)\nMandarina (401g)", "M_Comida": "Bacalao (325g)\nPatatas (329g)\nEsparragos (250g)\nMandarina (150g)", "M_Merienda": "Nueces (7g)\nManzana (321g)", "M_Cena": "Cerdo (154g)\nQuinoa (65g)\nTomate (316g)\nSandía (215g)",
+      "X_Desayuno": "Queso (42g)\nPan (61g)\nPlatano (85g)", "X_Almuerzo": "Nueces (7g)\nPera (356g)", "X_Comida": "Guisantes (297g)\nPasta (67g)\nRepollo (215g)\nUvas (87g)", "X_Merienda": "Galletas (18g)\nNaranja (286g)", "X_Cena": "Cerdo (154g)\nBoniato (238g)\nJudias Verdes (200g)\nMandarina (150g)",
+      "J_Desayuno": "Leche (247g)\nGalletas (36g)\nNaranja (191g)", "J_Almuerzo": "Nueces (7g)\nMelón (594g)", "J_Comida": "Pollo (146g)\nPasta (67g)\nLechuga (376g)\nFresas (167g)", "J_Merienda": "Anacardos (7g)\nSandía (572g)", "J_Cena": "Alubias (73g)\nPatatas (329g)\nPuerro (143g)\nNaranja (143g)",
+      "V_Desayuno": "Huevos (107g)\nGalletas (36g)\nNaranja (191g)", "V_Almuerzo": "Almendras (7g)\nMandarina (401g)", "V_Comida": "Bacalao (325g)\nPatatas (329g)\nPimientos (207g)\nUvas (87g)", "V_Merienda": "Anacardos (7g)\nPlatano (171g)", "V_Cena": "Ternera (184g)\nArroz (66g)\nJudias Verdes (200g)\nMelón (223g)",
+      "S_Desayuno": "Leche (247g)\nPan (61g)\nPlatano (85g)", "S_Almuerzo": "Pistachos (7g)\nFresas (445g)", "S_Comida": "Cerdo (154g)\nArroz (66g)\nEsparragos (250g)\nSandía (215g)", "S_Merienda": "Almendras (7g)\nPlatano (171g)", "S_Cena": "Merluza (270g)\nQuinoa (65g)\nJudias Verdes (200g)\nNaranja (143g)",
+      "D_Desayuno": "Huevos (107g)\nLeche (247g)\nAvena (44g)\nSandía (-286g)", "D_Almuerzo": "Queso (21g)\nPan (31g)\nMelón (148g)", "D_Comida": "Boquerones (169g)\nBoniato (238g)\nZanahoria (162g)\nSandía (215g)", "D_Merienda": "Cacahuetes (7g)\nPera (356g)", "D_Cena": "Boquerones (169g)\nBoniato (238g)\nAguacate (43g)\nManzana (120g)"
+    }
+  },
+  {
+    "perfil": "P2",
+    "email": "p2@test.com",
+    "objetivo": "perder",
+    "alergias": "CAC;LAC",
+    "gustos": {"Pollo": 3, "Huevos": 4, "Merluza": 2, "Salmón": 2, "Ternera": 3, "Sardinas": 2, "Boquerones": 2, "Bacalao": 2, "Pavo": 5, "Cerdo": 4, "Guisantes": 4, "Lentejas": 5, "Garbanzos": 1, "Alubias": 4, "Pan": 5, "Arroz": 2, "Pasta": 5, "Patatas": 5, "Quinoa": 2, "Boniato": 2, "Avena": 3, "Cereales": 4, "Leche": 4, "Tomate": 5, "Lechuga": 4, "Pimientos": 4, "Calabacín": 4, "Repollo": 2, "Zanahoria": 2, "Judias Verdes": 2, "Berenjena": 3, "Puerro": 2, "Esparragos": 1, "Aguacate": 2, "Nueces": 5, "Almendras": 1, "Pistachos": 1, "Anacardos": 3, "Pipas": 3, "Naranja": 3, "Platano": 5, "Manzana": 5, "Pera": 4, "Fresas": 1, "Uvas": 5, "Sandía": 2, "Melón": 2, "Mandarina": 1},
+    "gustos_promedio": 3.06,
+    "run": 1,
+    "nodos_generados": 35,
+    "num_alimentos_unicos": 39,
+    "alimentos_unicos": "",
+    "menu_json": {
+      "L_Desayuno": {"alimentos": [{"Leche": 4}, {"Pan": 5}, {"Fresas": 1}]}, "L_Almuerzo": {"alimentos": [{"Nueces": 5}, {"Melón": 2}]}, "L_Comida": {"alimentos": [{"Pavo": 5}, {"Arroz": 2}, {"Pimientos": 4}, {"Naranja": 3}]}, "L_Merienda": {"alimentos": [{"Anacardos": 3}, {"Manzana": 5}]}, "L_Cena": {"alimentos": [{"Alubias": 4}, {"Patatas": 5}, {"Calabacín": 4}, {"Sandía": 2}]},
+      "M_Desayuno": {"alimentos": [{"Huevos": 4}, {"Cereales": 4}, {"Melón": 2}]}, "M_Almuerzo": {"alimentos": [{"Anacardos": 3}, {"Melón": 2}]}, "M_Comida": {"alimentos": [{"Sardinas": 2}, {"Pasta": 5}, {"Berenjena": 3}, {"Platano": 5}]}, "M_Merienda": {"alimentos": [{"Anacardos": 3}, {"Fresas": 1}]}, "M_Cena": {"alimentos": [{"Ternera": 3}, {"Boniato": 2}, {"Tomate": 5}, {"Uvas": 5}]},
+      "X_Desayuno": {"alimentos": [{"Leche": 4}, {"Cereales": 4}, {"Fresas": 1}]}, "X_Almuerzo": {"alimentos": [{"Pipas": 3}, {"Manzana": 5}]}, "X_Comida": {"alimentos": [{"Garbanzos": 1}, {"Patatas": 5}, {"Pimientos": 4}, {"Mandarina": 1}]}, "X_Merienda": {"alimentos": [{"Pipas": 3}, {"Fresas": 1}]}, "X_Cena": {"alimentos": [{"Ternera": 3}, {"Pasta": 5}, {"Tomate": 5}, {"Melón": 2}]},
+      "J_Desayuno": {"alimentos": [{"Leche": 4}, {"Cereales": 4}, {"Pera": 4}]}, "J_Almuerzo": {"alimentos": [{"Anacardos": 3}, {"Melón": 2}]}, "J_Comida": {"alimentos": [{"Lentejas": 5}, {"Patatas": 5}, {"Berenjena": 3}, {"Fresas": 1}]}, "J_Merienda": {"alimentos": [{"Anacardos": 3}, {"Mandarina": 1}]}, "J_Cena": {"alimentos": [{"Pavo": 5}, {"Quinoa": 2}, {"Tomate": 5}, {"Pera": 4}]},
+      "V_Desayuno": {"alimentos": [{"Leche": 4}, {"Pan": 5}, {"Uvas": 5}]}, "V_Almuerzo": {"alimentos": [{"Pipas": 3}, {"Pera": 4}]}, "V_Comida": {"alimentos": [{"Guisantes": 4}, {"Pasta": 5}, {"Esparragos": 1}, {"Sandía": 2}]}, "V_Merienda": {"alimentos": [{"Almendras": 1}, {"Platano": 5}]}, "V_Cena": {"alimentos": [{"Guisantes": 4}, {"Pasta": 5}, {"Calabacín": 4}, {"Fresas": 1}]},
+      "S_Desayuno": {"alimentos": [{"Huevos": 4}, {"Leche": 4}, {"Avena": 3}, {"Naranja": 3}]}, "S_Almuerzo": {"alimentos": [{"Nueces": 5}, {"Pera": 4}]}, "S_Comida": {"alimentos": [{"Lentejas": 5}, {"Patatas": 5}, {"Berenjena": 3}, {"Melón": 2}]}, "S_Merienda": {"alimentos": [{"Almendras": 1}, {"Platano": 5}]}, "S_Cena": {"alimentos": [{"Pavo": 5}, {"Patatas": 5}, {"Esparragos": 1}, {"Pera": 4}]},
+      "D_Desayuno": {"alimentos": [{"Huevos": 4}, {"Cereales": 4}, {"Fresas": 1}]}, "D_Almuerzo": {"alimentos": [{"Almendras": 1}, {"Pera": 4}]}, "D_Comida": {"alimentos": [{"Bacalao": 2}, {"Arroz": 2}, {"Lechuga": 4}, {"Mandarina": 1}]}, "D_Merienda": {"alimentos": [{"Nueces": 5}, {"Manzana": 5}]}, "D_Cena": {"alimentos": [{"Boquerones": 2}, {"Arroz": 2}, {"Puerro": 2}, {"Platano": 5}]}
+    },
+    "tabla_json": {
+      "L_Desayuno": "Leche (203g)\nPan (51g)\nFresas (184g)", "L_Almuerzo": "Nueces (5g)\nMelón (490g)", "L_Comida": "Pavo (189g)\nArroz (54g)\nPimientos (171g)\nNaranja (118g)", "L_Merienda": "Anacardos (6g)\nManzana (264g)", "L_Cena": "Alubias (60g)\nPatatas (272g)\nCalabacín (292g)\nSandía (177g)",
+      "M_Desayuno": "Huevos (88g)\nCereales (35g)\nMelón (245g)", "M_Almuerzo": "Anacardos (6g)\nMelón (490g)", "M_Comida": "Sardinas (130g)\nPasta (55g)\nBerenjena (216g)\nPlatano (53g)", "M_Merienda": "Anacardos (6g)\nFresas (367g)", "M_Cena": "Ternera (151g)\nBoniato (196g)\nTomate (261g)\nUvas (72g)",
+      "X_Desayuno": "Leche (203g)\nCereales (35g)\nFresas (184g)", "X_Almuerzo": "Pipas (6g)\nManzana (264g)", "X_Comida": "Garbanzos (53g)\nPatatas (272g)\nPimientos (171g)\nMandarina (124g)", "X_Merienda": "Pipas (6g)\nFresas (367g)", "X_Cena": "Ternera (151g)\nPasta (55g)\nTomate (261g)\nMelón (184g)",
+      "J_Desayuno": "Leche (203g)\nCereales (35g)\nPera (147g)", "J_Almuerzo": "Anacardos (6g)\nMelón (490g)", "J_Comida": "Lentejas (57g)\nPatatas (272g)\nBerenjena (216g)\nFresas (138g)", "J_Merienda": "Anacardos (6g)\nMandarina (331g)", "J_Cena": "Pavo (189g)\nQuinoa (54g)\nTomate (261g)\nPera (110g)",
+      "V_Desayuno": "Leche (203g)\nPan (51g)\nUvas (96g)", "V_Almuerzo": "Pipas (6g)\nPera (294g)", "V_Comida": "Guisantes (245g)\nPasta (55g)\nEsparragos (207g)\nSandía (177g)", "V_Merienda": "Almendras (5g)\nPlatano (141g)", "V_Cena": "Guisantes (245g)\nPasta (55g)\nCalabacín (292g)\nFresas (138g)",
+      "S_Desayuno": "Huevos (88g)\nLeche (203g)\nAvena (36g)\nNaranja (-157g)", "S_Almuerzo": "Nueces (5g)\nPera (294g)", "S_Comida": "Lentejas (57g)\nPatatas (272g)\nBerenjena (216g)\nMelón (184g)", "S_Merienda": "Almendras (5g)\nPlatano (141g)", "S_Cena": "Pavo (189g)\nPatatas (272g)\nEsparragos (207g)\nPera (110g)",
+      "D_Desayuno": "Huevos (88g)\nCereales (35g)\nFresas (184g)", "D_Almuerzo": "Almendras (5g)\nPera (294g)", "D_Comida": "Bacalao (268g)\nArroz (54g)\nLechuga (310g)\nMandarina (124g)", "D_Merienda": "Nueces (5g)\nManzana (264g)", "D_Cena": "Boquerones (140g)\nArroz (54g)\nPuerro (118g)\nPlatano (53g)"
+    }
+  },
+  {
+    "perfil": "P2",
+    "email": "p2@test.com",
+    "objetivo": "perder",
+    "alergias": "CAC;LAC",
+    "gustos": {"Pollo": 3, "Huevos": 4, "Merluza": 2, "Salmón": 2, "Ternera": 3, "Sardinas": 2, "Boquerones": 2, "Bacalao": 2, "Pavo": 5, "Cerdo": 4, "Guisantes": 4, "Lentejas": 5, "Garbanzos": 1, "Alubias": 4, "Pan": 5, "Arroz": 2, "Pasta": 5, "Patatas": 5, "Quinoa": 2, "Boniato": 2, "Avena": 3, "Cereales": 4, "Leche": 4, "Tomate": 5, "Lechuga": 4, "Pimientos": 4, "Calabacín": 4, "Repollo": 2, "Zanahoria": 2, "Judias Verdes": 2, "Berenjena": 3, "Puerro": 2, "Esparragos": 1, "Aguacate": 2, "Nueces": 5, "Almendras": 1, "Pistachos": 1, "Anacardos": 3, "Pipas": 3, "Naranja": 3, "Platano": 5, "Manzana": 5, "Pera": 4, "Fresas": 1, "Uvas": 5, "Sandía": 2, "Melón": 2, "Mandarina": 1},
+    "gustos_promedio": 3.06,
+    "run": 2,
+    "nodos_generados": 35,
+    "num_alimentos_unicos": 39,
+    "alimentos_unicos": "",
+    "menu_json": {
+      "L_Desayuno": {"alimentos": [{"Leche": 4}, {"Cereales": 4}, {"Sandía": 2}]}, "L_Almuerzo": {"alimentos": [{"Nueces": 5}, {"Fresas": 1}]}, "L_Comida": {"alimentos": [{"Pavo": 5}, {"Quinoa": 2}, {"Puerro": 2}, {"Melón": 2}]}, "L_Merienda": {"alimentos": [{"Nueces": 5}, {"Platano": 5}]}, "L_Cena": {"alimentos": [{"Cerdo": 4}, {"Pasta": 5}, {"Pimientos": 4}, {"Manzana": 5}]},
+      "M_Desayuno": {"alimentos": [{"Leche": 4}, {"Pan": 5}, {"Manzana": 5}]}, "M_Almuerzo": {"alimentos": [{"Almendras": 1}, {"Manzana": 5}]}, "M_Comida": {"alimentos": [{"Sardinas": 2}, {"Pasta": 5}, {"Tomate": 5}, {"Uvas": 5}]}, "M_Merienda": {"alimentos": [{"Anacardos": 3}, {"Uvas": 5}]}, "M_Cena": {"alimentos": [{"Lentejas": 5}, {"Patatas": 5}, {"Tomate": 5}, {"Sandía": 2}]},
+      "X_Desayuno": {"alimentos": [{"Huevos": 4}, {"Leche": 4}, {"Avena": 3}, {"Mandarina": 1}]}, "X_Almuerzo": {"alimentos": [{"Anacardos": 3}, {"Mandarina": 1}]}, "X_Comida": {"alimentos": [{"Alubias": 4}, {"Arroz": 2}, {"Aguacate": 2}, {"Uvas": 5}]}, "X_Merienda": {"alimentos": [{"Pistachos": 1}, {"Pera": 4}]}, "X_Cena": {"alimentos": [{"Alubias": 4}, {"Patatas": 5}, {"Berenjena": 3}, {"Fresas": 1}]},
+      "J_Desayuno": {"alimentos": [{"Leche": 4}, {"Avena": 3}, {"Manzana": 5}]}, "J_Almuerzo": {"alimentos": [{"Anacardos": 3}, {"Manzana": 5}]}, "J_Comida": {"alimentos": [{"Boquerones": 2}, {"Quinoa": 2}, {"Calabacín": 4}, {"Platano": 5}]}, "J_Merienda": {"alimentos": [{"Almendras": 1}, {"Sandía": 2}]}, "J_Cena": {"alimentos": [{"Merluza": 2}, {"Boniato": 2}, {"Puerro": 2}, {"Fresas": 1}]},
+      "V_Desayuno": {"alimentos": [{"Huevos": 4}, {"Cereales": 4}, {"Platano": 5}]}, "V_Almuerzo": {"alimentos": [{"Pipas": 3}, {"Naranja": 3}]}, "V_Comida": {"alimentos": [{"Boquerones": 2}, {"Arroz": 2}, {"Lechuga": 4}, {"Uvas": 5}]}, "V_Merienda": {"alimentos": [{"Anacardos": 3}, {"Sandía": 2}]}, "V_Cena": {"alimentos": [{"Merluza": 2}, {"Boniato": 2}, {"Aguacate": 2}, {"Pera": 4}]},
+      "S_Desayuno": {"alimentos": [{"Huevos": 4}, {"Cereales": 4}, {"Mandarina": 1}]}, "S_Almuerzo": {"alimentos": [{"Pistachos": 1}, {"Manzana": 5}]}, "S_Comida": {"alimentos": [{"Pollo": 3}, {"Patatas": 5}, {"Pimientos": 4}, {"Manzana": 5}]}, "S_Merienda": {"alimentos": [{"Pipas": 3}, {"Platano": 5}]}, "S_Cena": {"alimentos": [{"Merluza": 2}, {"Pasta": 5}, {"Lechuga": 4}, {"Pera": 4}]},
+      "D_Desayuno": {"alimentos": [{"Huevos": 4}, {"Avena": 3}, {"Melón": 2}]}, "D_Almuerzo": {"alimentos": [{"Anacardos": 3}, {"Pera": 4}]}, "D_Comida": {"alimentos": [{"Boquerones": 2}, {"Boniato": 2}, {"Pimientos": 4}, {"Manzana": 5}]}, "D_Merienda": {"alimentos": [{"Nueces": 5}, {"Pera": 4}]}, "D_Cena": {"alimentos": [{"Sardinas": 2}, {"Arroz": 2}, {"Lechuga": 4}, {"Mandarina": 1}]}
+    },
+    "tabla_json": {
+      "L_Desayuno": "Leche (203g)\nCereales (35g)\nSandía (236g)", "L_Almuerzo": "Nueces (5g)\nFresas (367g)", "L_Comida": "Pavo (189g)\nQuinoa (54g)\nPuerro (118g)\nMelón (184g)", "L_Merienda": "Nueces (5g)\nPlatano (141g)", "L_Cena": "Cerdo (127g)\nPasta (55g)\nPimientos (171g)\nManzana (99g)",
+      "M_Desayuno": "Leche (203g)\nPan (51g)\nManzana (132g)", "M_Almuerzo": "Almendras (5g)\nManzana (264g)", "M_Comida": "Sardinas (130g)\nPasta (55g)\nTomate (261g)\nUvas (72g)", "M_Merienda": "Anacardos (6g)\nUvas (192g)", "M_Cena": "Lentejas (57g)\nPatatas (272g)\nTomate (261g)\nSandía (177g)",
+      "X_Desayuno": "Huevos (88g)\nLeche (203g)\nAvena (36g)\nMandarina (-165g)", "X_Almuerzo": "Anacardos (6g)\nMandarina (331g)", "X_Comida": "Alubias (60g)\nArroz (54g)\nAguacate (35g)\nUvas (72g)", "X_Merienda": "Pistachos (6g)\nPera (294g)", "X_Cena": "Alubias (60g)\nPatatas (272g)\nBerenjena (216g)\nFresas (138g)",
+      "J_Desayuno": "Leche (203g)\nAvena (36g)\nManzana (132g)", "J_Almuerzo": "Anacardos (6g)\nManzana (264g)", "J_Comida": "Boquerones (140g)\nQuinoa (54g)\nCalabacín (292g)\nPlatano (53g)", "J_Merienda": "Almendras (5g)\nSandía (472g)", "J_Cena": "Merluza (223g)\nBoniato (196g)\nPuerro (118g)\nFresas (138g)",
+      "V_Desayuno": "Huevos (88g)\nCereales (35g)\nPlatano (70g)", "V_Almuerzo": "Pipas (6g)\nNaranja (315g)", "V_Comida": "Boquerones (140g)\nArroz (54g)\nLechuga (310g)\nUvas (72g)", "V_Merienda": "Anacardos (6g)\nSandía (472g)", "V_Cena": "Merluza (223g)\nBoniato (196g)\nAguacate (35g)\nPera (110g)",
+      "S_Desayuno": "Huevos (88g)\nCereales (35g)\nMandarina (165g)", "S_Almuerzo": "Pistachos (6g)\nManzana (264g)", "S_Comida": "Pollo (120g)\nPatatas (272g)\nPimientos (171g)\nManzana (99g)", "S_Merienda": "Pipas (6g)\nPlatano (141g)", "S_Cena": "Merluza (223g)\nPasta (55g)\nLechuga (310g)\nPera (110g)",
+      "D_Desayuno": "Huevos (88g)\nAvena (36g)\nMelón (245g)", "D_Almuerzo": "Anacardos (6g)\nPera (294g)", "D_Comida": "Boquerones (140g)\nBoniato (196g)\nPimientos (171g)\nManzana (99g)", "D_Merienda": "Nueces (5g)\nPera (294g)", "D_Cena": "Sardinas (130g)\nArroz (54g)\nLechuga (310g)\nMandarina (124g)"
+    }
+  },
+  {
+    "perfil": "P2",
+    "email": "p2@test.com",
+    "objetivo": "perder",
+    "alergias": "CAC;LAC",
+    "gustos": {"Pollo": 3, "Huevos": 4, "Merluza": 2, "Salmón": 2, "Ternera": 3, "Sardinas": 2, "Boquerones": 2, "Bacalao": 2, "Pavo": 5, "Cerdo": 4, "Guisantes": 4, "Lentejas": 5, "Garbanzos": 1, "Alubias": 4, "Pan": 5, "Arroz": 2, "Pasta": 5, "Patatas": 5, "Quinoa": 2, "Boniato": 2, "Avena": 3, "Cereales": 4, "Leche": 4, "Tomate": 5, "Lechuga": 4, "Pimientos": 4, "Calabacín": 4, "Repollo": 2, "Zanahoria": 2, "Judias Verdes": 2, "Berenjena": 3, "Puerro": 2, "Esparragos": 1, "Aguacate": 2, "Nueces": 5, "Almendras": 1, "Pistachos": 1, "Anacardos": 3, "Pipas": 3, "Naranja": 3, "Platano": 5, "Manzana": 5, "Pera": 4, "Fresas": 1, "Uvas": 5, "Sandía": 2, "Melón": 2, "Mandarina": 1},
+    "gustos_promedio": 3.06,
+    "run": 3,
+    "nodos_generados": 35,
+    "num_alimentos_unicos": 36,
+    "alimentos_unicos": "",
+    "menu_json": {
+      "L_Desayuno": {"alimentos": [{"Huevos": 4}, {"Leche": 4}, {"Cereales": 4}, {"Pera": 4}]}, "L_Almuerzo": {"alimentos": [{"Pipas": 3}, {"Melón": 2}]}, "L_Comida": {"alimentos": [{"Boquerones": 2}, {"Patatas": 5}, {"Zanahoria": 2}, {"Fresas": 1}]}, "L_Merienda": {"alimentos": [{"Anacardos": 3}, {"Pera": 4}]}, "L_Cena": {"alimentos": [{"Cerdo": 4}, {"Arroz": 2}, {"Judias Verdes": 2}, {"Pera": 4}]},
+      "M_Desayuno": {"alimentos": [{"Leche": 4}, {"Avena": 3}, {"Pera": 4}]}, "M_Almuerzo": {"alimentos": [{"Pipas": 3}, {"Uvas": 5}]}, "M_Comida": {"alimentos": [{"Pavo": 5}, {"Arroz": 2}, {"Zanahoria": 2}, {"Fresas": 1}]}, "M_Merienda": {"alimentos": [{"Anacardos": 3}, {"Naranja": 3}]}, "M_Cena": {"alimentos": [{"Guisantes": 4}, {"Arroz": 2}, {"Judias Verdes": 2}, {"Mandarina": 1}]},
+      "X_Desayuno": {"alimentos": [{"Huevos": 4}, {"Cereales": 4}, {"Pera": 4}]}, "X_Almuerzo": {"alimentos": [{"Pistachos": 1}, {"Platano": 5}]}, "X_Comida": {"alimentos": [{"Sardinas": 2}, {"Boniato": 2}, {"Repollo": 2}, {"Pera": 4}]}, "X_Merienda": {"alimentos": [{"Pipas": 3}, {"Mandarina": 1}]}, "X_Cena": {"alimentos": [{"Alubias": 4}, {"Patatas": 5}, {"Esparragos": 1}, {"Melón": 2}]},
+      "J_Desayuno": {"alimentos": [{"Huevos": 4}, {"Cereales": 4}, {"Platano": 5}]}, "J_Almuerzo": {"alimentos": [{"Anacardos": 3}, {"Pera": 4}]}, "J_Comida": {"alimentos": [{"Alubias": 4}, {"Patatas": 5}, {"Calabacín": 4}, {"Melón": 2}]}, "J_Merienda": {"alimentos": [{"Pistachos": 1}, {"Fresas": 1}]}, "J_Cena": {"alimentos": [{"Garbanzos": 1}, {"Pasta": 5}, {"Puerro": 2}, {"Uvas": 5}]},
+      "V_Desayuno": {"alimentos": [{"Huevos": 4}, {"Cereales": 4}, {"Pera": 4}]}, "V_Almuerzo": {"alimentos": [{"Nueces": 5}, {"Platano": 5}]}, "V_Comida": {"alimentos": [{"Guisantes": 4}, {"Patatas": 5}, {"Calabacín": 4}, {"Melón": 2}]}, "V_Merienda": {"alimentos": [{"Pistachos": 1}, {"Naranja": 3}]}, "V_Cena": {"alimentos": [{"Cerdo": 4}, {"Quinoa": 2}, {"Lechuga": 4}, {"Mandarina": 1}]},
+      "S_Desayuno": {"alimentos": [{"Huevos": 4}, {"Cereales": 4}, {"Melón": 2}]}, "S_Almuerzo": {"alimentos": [{"Almendras": 1}, {"Platano": 5}]}, "S_Comida": {"alimentos": [{"Sardinas": 2}, {"Patatas": 5}, {"Lechuga": 4}, {"Melón": 2}]}, "S_Merienda": {"alimentos": [{"Almendras": 1}, {"Uvas": 5}]}, "S_Cena": {"alimentos": [{"Pavo": 5}, {"Arroz": 2}, {"Judias Verdes": 2}, {"Fresas": 1}]},
+      "D_Desayuno": {"alimentos": [{"Huevos": 4}, {"Cereales": 4}, {"Fresas": 1}]}, "D_Almuerzo": {"alimentos": [{"Pistachos": 1}, {"Fresas": 1}]}, "D_Comida": {"alimentos": [{"Merluza": 2}, {"Quinoa": 2}, {"Repollo": 2}, {"Naranja": 3}]}, "D_Merienda": {"alimentos": [{"Anacardos": 3}, {"Mandarina": 1}]}, "D_Cena": {"alimentos": [{"Alubias": 4}, {"Arroz": 2}, {"Calabacín": 4}, {"Melón": 2}]}
+    },
+    "tabla_json": {
+      "L_Desayuno": "Huevos (88g)\nLeche (203g)\nCereales (35g)\nPera (-147g)", "L_Almuerzo": "Pipas (6g)\nMelón (490g)", "L_Comida": "Boquerones (140g)\nPatatas (272g)\nZanahoria (134g)\nFresas (138g)", "L_Merienda": "Anacardos (6g)\nPera (294g)", "L_Cena": "Cerdo (127g)\nArroz (54g)\nJudias Verdes (165g)\nPera (110g)",
+      "M_Desayuno": "Leche (203g)\nAvena (36g)\nPera (147g)", "M_Almuerzo": "Pipas (6g)\nUvas (192g)", "M_Comida": "Pavo (189g)\nArroz (54g)\nZanahoria (134g)\nFresas (138g)", "M_Merienda": "Anacardos (6g)\nNaranja (315g)", "M_Cena": "Guisantes (245g)\nArroz (54g)\nJudias Verdes (165g)\nMandarina (124g)",
+      "X_Desayuno": "Huevos (88g)\nCereales (35g)\nPera (147g)", "X_Almuerzo": "Pistachos (6g)\nPlatano (141g)", "X_Comida": "Sardinas (130g)\nBoniato (196g)\nRepollo (177g)\nPera (110g)", "X_Merienda": "Pipas (6g)\nMandarina (331g)", "X_Cena": "Alubias (60g)\nPatatas (272g)\nEsparragos (207g)\nMelón (184g)",
+      "J_Desayuno": "Huevos (88g)\nCereales (35g)\nPlatano (70g)", "J_Almuerzo": "Anacardos (6g)\nPera (294g)", "J_Comida": "Alubias (60g)\nPatatas (272g)\nCalabacín (292g)\nMelón (184g)", "J_Merienda": "Pistachos (6g)\nFresas (367g)", "J_Cena": "Garbanzos (53g)\nPasta (55g)\nPuerro (118g)\nUvas (72g)",
+      "V_Desayuno": "Huevos (88g)\nCereales (35g)\nPera (147g)", "V_Almuerzo": "Nueces (5g)\nPlatano (141g)", "V_Comida": "Guisantes (245g)\nPatatas (272g)\nCalabacín (292g)\nMelón (184g)", "V_Merienda": "Pistachos (6g)\nNaranja (315g)", "V_Cena": "Cerdo (127g)\nQuinoa (54g)\nLechuga (310g)\nMandarina (124g)",
+      "S_Desayuno": "Huevos (88g)\nCereales (35g)\nMelón (245g)", "S_Almuerzo": "Almendras (5g)\nPlatano (141g)", "S_Comida": "Sardinas (130g)\nPatatas (272g)\nLechuga (310g)\nMelón (184g)", "S_Merienda": "Almendras (5g)\nUvas (192g)", "S_Cena": "Pavo (189g)\nArroz (54g)\nJudias Verdes (165g)\nFresas (138g)",
+      "D_Desayuno": "Huevos (88g)\nCereales (35g)\nFresas (184g)", "D_Almuerzo": "Pistachos (6g)\nFresas (367g)", "D_Comida": "Merluza (223g)\nQuinoa (54g)\nRepollo (177g)\nNaranja (118g)", "D_Merienda": "Anacardos (6g)\nMandarina (331g)", "D_Cena": "Alubias (60g)\nArroz (54g)\nCalabacín (292g)\nMelón (184g)"
+    }
+  },
+  {
+    "perfil": "P3",
+    "email": "p3@test.com",
+    "objetivo": "mantener",
+    "alergias": "ninguna",
+    "gustos": {"Pollo": 5, "Huevos": 4, "Merluza": 5, "Salmón": 5, "Ternera": 2, "Sardinas": 2, "Boquerones": 4, "Bacalao": 5, "Pavo": 3, "Cerdo": 4, "Guisantes": 3, "Lentejas": 5, "Garbanzos": 5, "Alubias": 5, "Pan": 3, "Arroz": 5, "Pasta": 2, "Patatas": 2, "Quinoa": 2, "Boniato": 3, "Avena": 4, "Galletas": 3, "Cereales": 3, "Leche": 2, "Yogur": 5, "Queso": 5, "Tomate": 5, "Lechuga": 1, "Pimientos": 5, "Calabacín": 3, "Repollo": 3, "Zanahoria": 5, "Judias Verdes": 4, "Berenjena": 1, "Puerro": 5, "Esparragos": 5, "Aguacate": 2, "Nueces": 4, "Almendras": 5, "Pistachos": 2, "Cacahuetes": 3, "Anacardos": 4, "Pipas": 1, "Naranja": 3, "Platano": 2, "Manzana": 2, "Pera": 4, "Fresas": 2, "Uvas": 2, "Sandía": 2, "Melón": 2, "Mandarina": 2},
+    "gustos_promedio": 3.37,
+    "run": 1,
+    "nodos_generados": 35,
+    "num_alimentos_unicos": 42,
+    "alimentos_unicos": "",
+    "menu_json": {
+      "L_Desayuno": {"alimentos": [{"Yogur": 5}, {"Avena": 4}, {"Fresas": 2}]}, "L_Almuerzo": {"alimentos": [{"Queso": 5}, {"Pan": 3}, {"Manzana": 2}]}, "L_Comida": {"alimentos": [{"Sardinas": 2}, {"Pasta": 2}, {"Repollo": 3}, {"Pera": 4}]}, "L_Merienda": {"alimentos": [{"Cacahuetes": 3}, {"Naranja": 3}]}, "L_Cena": {"alimentos": [{"Sardinas": 2}, {"Patatas": 2}, {"Repollo": 3}, {"Pera": 4}]},
+      "M_Desayuno": {"alimentos": [{"Huevos": 4}, {"Yogur": 5}, {"Pan": 3}, {"Manzana": 2}]}, "M_Almuerzo": {"alimentos": [{"Pistachos": 2}, {"Pera": 4}]}, "M_Comida": {"alimentos": [{"Salmón": 5}, {"Patatas": 2}, {"Judias Verdes": 4}, {"Platano": 2}]}, "M_Merienda": {"alimentos": [{"Cacahuetes": 3}, {"Pera": 4}]}, "M_Cena": {"alimentos": [{"Salmón": 5}, {"Quinoa": 2}, {"Tomate": 5}, {"Pera": 4}]},
+      "X_Desayuno": {"alimentos": [{"Huevos": 4}, {"Cereales": 3}, {"Platano": 2}]}, "X_Almuerzo": {"alimentos": [{"Almendras": 5}, {"Platano": 2}]}, "X_Comida": {"alimentos": [{"Bacalao": 5}, {"Patatas": 2}, {"Zanahoria": 5}, {"Pera": 4}]}, "X_Merienda": {"alimentos": [{"Anacardos": 4}, {"Fresas": 2}]}, "X_Cena": {"alimentos": [{"Pavo": 3}, {"Arroz": 5}, {"Esparragos": 5}, {"Melón": 2}]},
+      "J_Desayuno": {"alimentos": [{"Leche": 2}, {"Avena": 4}, {"Platano": 2}]}, "J_Almuerzo": {"alimentos": [{"Anacardos": 4}, {"Manzana": 2}]}, "J_Comida": {"alimentos": [{"Boquerones": 4}, {"Quinoa": 2}, {"Zanahoria": 5}, {"Fresas": 2}]}, "J_Merienda": {"alimentos": [{"Queso": 5}, {"Pan": 3}, {"Platano": 2}]}, "J_Cena": {"alimentos": [{"Lentejas": 5}, {"Arroz": 5}, {"Calabacín": 3}, {"Uvas": 2}]},
+      "V_Desayuno": {"alimentos": [{"Yogur": 5}, {"Galletas": 3}, {"Uvas": 2}]}, "V_Almuerzo": {"alimentos": [{"Galletas": 3}, {"Platano": 2}]}, "V_Comida": {"alimentos": [{"Salmón": 5}, {"Quinoa": 2}, {"Esparragos": 5}, {"Fresas": 2}]}, "V_Merienda": {"alimentos": [{"Pistachos": 2}, {"Sandía": 2}]}, "V_Cena": {"alimentos": [{"Pavo": 3}, {"Boniato": 3}, {"Repollo": 3}, {"Melón": 2}]},
+      "S_Desayuno": {"alimentos": [{"Leche": 2}, {"Galletas": 3}, {"Manzana": 2}]}, "S_Almuerzo": {"alimentos": [{"Queso": 5}, {"Pan": 3}, {"Fresas": 2}]}, "S_Comida": {"alimentos": [{"Sardinas": 2}, {"Pasta": 2}, {"Calabacín": 3}, {"Platano": 2}]}, "S_Merienda": {"alimentos": [{"Pistachos": 2}, {"Melón": 2}]}, "S_Cena": {"alimentos": [{"Sardinas": 2}, {"Arroz": 5}, {"Puerro": 5}, {"Melón": 2}]},
+      "D_Desayuno": {"alimentos": [{"Yogur": 5}, {"Galletas": 3}, {"Mandarina": 2}]}, "D_Almuerzo": {"alimentos": [{"Cacahuetes": 3}, {"Sandía": 2}]}, "D_Comida": {"alimentos": [{"Alubias": 5}, {"Arroz": 5}, {"Lechuga": 1}, {"Uvas": 2}]}, "D_Merienda": {"alimentos": [{"Galletas": 3}, {"Melón": 2}]}, "D_Cena": {"alimentos": [{"Merluza": 5}, {"Quinoa": 2}, {"Zanahoria": 5}, {"Uvas": 2}]}
+    },
+    "tabla_json": {
+      "L_Desayuno": "Yogur (172g)\nAvena (48g)\nFresas (194g)", "L_Almuerzo": "Queso (14g)\nPan (33g)\nManzana (70g)", "L_Comida": "Sardinas (103g)\nPasta (73g)\nRepollo (187g)\nPera (116g)", "L_Merienda": "Cacahuetes (6g)\nNaranja (333g)", "L_Cena": "Sardinas (103g)\nPatatas (359g)\nRepollo (187g)\nPera (116g)",
+      "M_Desayuno": "Huevos (70g)\nYogur (172g)\nPan (67g)\nManzana (-70g)", "M_Almuerzo": "Pistachos (6g)\nPera (310g)", "M_Comida": "Salmón (86g)\nPatatas (359g)\nJudias Verdes (175g)\nPlatano (56g)", "M_Merienda": "Cacahuetes (6g)\nPera (310g)", "M_Cena": "Salmón (86g)\nQuinoa (71g)\nTomate (276g)\nPera (116g)",
+      "X_Desayuno": "Huevos (70g)\nCereales (46g)\nPlatano (74g)", "X_Almuerzo": "Almendras (6g)\nPlatano (149g)", "X_Comida": "Bacalao (212g)\nPatatas (359g)\nZanahoria (142g)\nPera (116g)", "X_Merienda": "Anacardos (6g)\nFresas (388g)", "X_Cena": "Pavo (150g)\nArroz (72g)\nEsparragos (218g)\nMelón (194g)",
+      "J_Desayuno": "Leche (161g)\nAvena (48g)\nPlatano (74g)", "J_Almuerzo": "Anacardos (6g)\nManzana (279g)", "J_Comida": "Boquerones (111g)\nQuinoa (71g)\nZanahoria (142g)\nFresas (146g)", "J_Merienda": "Queso (14g)\nPan (33g)\nPlatano (37g)", "J_Cena": "Lentejas (45g)\nArroz (72g)\nCalabacín (308g)\nUvas (76g)",
+      "V_Desayuno": "Yogur (172g)\nGalletas (40g)\nUvas (101g)", "V_Almuerzo": "Galletas (20g)\nPlatano (93g)", "V_Comida": "Salmón (86g)\nQuinoa (71g)\nEsparragos (218g)\nFresas (146g)", "V_Merienda": "Pistachos (6g)\nSandía (499g)", "V_Cena": "Pavo (150g)\nBoniato (259g)\nRepollo (187g)\nMelón (194g)",
+      "S_Desayuno": "Leche (161g)\nGalletas (40g)\nManzana (140g)", "S_Almuerzo": "Queso (14g)\nPan (33g)\nFresas (97g)", "S_Comida": "Sardinas (103g)\nPasta (73g)\nCalabacín (308g)\nPlatano (56g)", "S_Merienda": "Pistachos (6g)\nMelón (517g)", "S_Cena": "Sardinas (103g)\nArroz (72g)\nPuerro (125g)\nMelón (194g)",
+      "D_Desayuno": "Yogur (172g)\nGalletas (40g)\nMandarina (175g)", "D_Almuerzo": "Cacahuetes (6g)\nSandía (499g)", "D_Comida": "Alubias (48g)\nArroz (72g)\nLechuga (327g)\nUvas (76g)", "D_Merienda": "Galletas (20g)\nMelón (323g)", "D_Cena": "Merluza (177g)\nQuinoa (71g)\nZanahoria (142g)\nUvas (76g)"
+    }
+  },
+  {
+    "perfil": "P3",
+    "email": "p3@test.com",
+    "objetivo": "mantener",
+    "alergias": "ninguna",
+    "gustos": {"Pollo": 5, "Huevos": 4, "Merluza": 5, "Salmón": 5, "Ternera": 2, "Sardinas": 2, "Boquerones": 4, "Bacalao": 5, "Pavo": 3, "Cerdo": 4, "Guisantes": 3, "Lentejas": 5, "Garbanzos": 5, "Alubias": 5, "Pan": 3, "Arroz": 5, "Pasta": 2, "Patatas": 2, "Quinoa": 2, "Boniato": 3, "Avena": 4, "Galletas": 3, "Cereales": 3, "Leche": 2, "Yogur": 5, "Queso": 5, "Tomate": 5, "Lechuga": 1, "Pimientos": 5, "Calabacín": 3, "Repollo": 3, "Zanahoria": 5, "Judias Verdes": 4, "Berenjena": 1, "Puerro": 5, "Esparragos": 5, "Aguacate": 2, "Nueces": 4, "Almendras": 5, "Pistachos": 2, "Cacahuetes": 3, "Anacardos": 4, "Pipas": 1, "Naranja": 3, "Platano": 2, "Manzana": 2, "Pera": 4, "Fresas": 2, "Uvas": 2, "Sandía": 2, "Melón": 2, "Mandarina": 2},
+    "gustos_promedio": 3.37,
+    "run": 2,
+    "nodos_generados": 35,
+    "num_alimentos_unicos": 40,
+    "alimentos_unicos": "",
+    "menu_json": {
+      "L_Desayuno": {"alimentos": [{"Huevos": 4}, {"Avena": 4}, {"Pera": 4}]}, "L_Almuerzo": {"alimentos": [{"Galletas": 3}, {"Fresas": 2}]}, "L_Comida": {"alimentos": [{"Sardinas": 2}, {"Patatas": 2}, {"Tomate": 5}, {"Melón": 2}]}, "L_Merienda": {"alimentos": [{"Nueces": 4}, {"Platano": 2}]}, "L_Cena": {"alimentos": [{"Salmón": 5}, {"Pasta": 2}, {"Lechuga": 1}, {"Uvas": 2}]},
+      "M_Desayuno": {"alimentos": [{"Leche": 2}, {"Avena": 4}, {"Sandía": 2}]}, "M_Almuerzo": {"alimentos": [{"Almendras": 5}, {"Sandía": 2}]}, "M_Comida": {"alimentos": [{"Boquerones": 4}, {"Boniato": 3}, {"Aguacate": 2}, {"Uvas": 2}]}, "M_Merienda": {"alimentos": [{"Pistachos": 2}, {"Naranja": 3}]}, "M_Cena": {"alimentos": [{"Alubias": 5}, {"Patatas": 2}, {"Berenjena": 1}, {"Naranja": 3}]},
+      "X_Desayuno": {"alimentos": [{"Leche": 2}, {"Cereales": 3}, {"Mandarina": 2}]}, "X_Almuerzo": {"alimentos": [{"Cacahuetes": 3}, {"Sandía": 2}]}, "X_Comida": {"alimentos": [{"Boquerones": 4}, {"Arroz": 5}, {"Puerro": 5}, {"Pera": 4}]}, "X_Merienda": {"alimentos": [{"Nueces": 4}, {"Mandarina": 2}]}, "X_Cena": {"alimentos": [{"Alubias": 5}, {"Arroz": 5}, {"Puerro": 5}, {"Naranja": 3}]},
+      "J_Desayuno": {"alimentos": [{"Huevos": 4}, {"Leche": 2}, {"Pan": 3}, {"Uvas": 2}]}, "J_Almuerzo": {"alimentos": [{"Pistachos": 2}, {"Fresas": 2}]}, "J_Comida": {"alimentos": [{"Guisantes": 3}, {"Pasta": 2}, {"Lechuga": 1}, {"Sandía": 2}]}, "J_Merienda": {"alimentos": [{"Pistachos": 2}, {"Sandía": 2}]}, "J_Cena": {"alimentos": [{"Alubias": 5}, {"Arroz": 5}, {"Aguacate": 2}, {"Sandía": 2}]},
+      "V_Desayuno": {"alimentos": [{"Leche": 2}, {"Pan": 3}, {"Mandarina": 2}]}, "V_Almuerzo": {"alimentos": [{"Galletas": 3}, {"Mandarina": 2}]}, "V_Comida": {"alimentos": [{"Pavo": 3}, {"Boniato": 3}, {"Tomate": 5}, {"Sandía": 2}]}, "V_Merienda": {"alimentos": [{"Nueces": 4}, {"Sandía": 2}]}, "V_Cena": {"alimentos": [{"Ternera": 2}, {"Quinoa": 2}, {"Esparragos": 5}, {"Platano": 2}]},
+      "S_Desayuno": {"alimentos": [{"Yogur": 5}, {"Cereales": 3}, {"Platano": 2}]}, "S_Almuerzo": {"alimentos": [{"Galletas": 3}, {"Sandía": 2}]}, "S_Comida": {"alimentos": [{"Salmón": 5}, {"Patatas": 2}, {"Pimientos": 5}, {"Fresas": 2}]}, "S_Merienda": {"alimentos": [{"Nueces": 4}, {"Fresas": 2}]}, "S_Cena": {"alimentos": [{"Alubias": 5}, {"Arroz": 5}, {"Lechuga": 1}, {"Melón": 2}]},
+      "D_Desayuno": {"alimentos": [{"Yogur": 5}, {"Pan": 3}, {"Manzana": 2}]}, "D_Almuerzo": {"alimentos": [{"Pistachos": 2}, {"Naranja": 3}]}, "D_Comida": {"alimentos": [{"Huevos": 4}, {"Patatas": 2}, {"Lechuga": 1}, {"Manzana": 2}]}, "D_Merienda": {"alimentos": [{"Cacahuetes": 3}, {"Sandía": 2}]}, "D_Cena": {"alimentos": [{"Huevos": 4}, {"Boniato": 3}, {"Zanahoria": 5}, {"Naranja": 3}]}
+    },
+    "tabla_json": {
+      "L_Desayuno": "Huevos (70g)\nAvena (48g)\nPera (155g)", "L_Almuerzo": "Galletas (20g)\nFresas (243g)", "L_Comida": "Sardinas (103g)\nPatatas (359g)\nTomate (276g)\nMelón (194g)", "L_Merienda": "Nueces (6g)\nPlatano (149g)", "L_Cena": "Salmón (86g)\nPasta (73g)\nLechuga (327g)\nUvas (76g)",
+      "M_Desayuno": "Leche (161g)\nAvena (48g)\nSandía (249g)", "M_Almuerzo": "Almendras (6g)\nSandía (499g)", "M_Comida": "Boquerones (111g)\nBoniato (259g)\nAguacate (37g)\nUvas (76g)", "M_Merienda": "Pistachos (6g)\nNaranja (333g)", "M_Cena": "Alubias (48g)\nPatatas (359g)\nBerenjena (228g)\nNaranja (125g)",
+      "X_Desayuno": "Leche (161g)\nCereales (46g)\nMandarina (175g)", "X_Almuerzo": "Cacahuetes (6g)\nSandía (499g)", "X_Comida": "Boquerones (111g)\nArroz (72g)\nPuerro (125g)\nPera (116g)", "X_Merienda": "Nueces (6g)\nMandarina (349g)", "X_Cena": "Alubias (48g)\nArroz (72g)\nPuerro (125g)\nNaranja (125g)",
+      "J_Desayuno": "Huevos (70g)\nLeche (161g)\nPan (67g)\nUvas (-51g)", "J_Almuerzo": "Pistachos (6g)\nFresas (388g)", "J_Comida": "Guisantes (194g)\nPasta (73g)\nLechuga (327g)\nSandía (187g)", "J_Merienda": "Pistachos (6g)\nSandía (499g)", "J_Cena": "Alubias (48g)\nArroz (72g)\nAguacate (37g)\nSandía (187g)",
+      "V_Desayuno": "Leche (161g)\nPan (67g)\nMandarina (175g)", "V_Almuerzo": "Galletas (20g)\nMandarina (218g)", "V_Comida": "Pavo (150g)\nBoniato (259g)\nTomate (276g)\nSandía (187g)", "V_Merienda": "Nueces (6g)\nSandía (499g)", "V_Cena": "Ternera (120g)\nQuinoa (71g)\nEsparragos (218g)\nPlatano (56g)",
+      "S_Desayuno": "Yogur (172g)\nCereales (46g)\nPlatano (74g)", "S_Almuerzo": "Galletas (20g)\nSandía (312g)", "S_Comida": "Salmón (86g)\nPatatas (359g)\nPimientos (181g)\nFresas (146g)", "S_Merienda": "Nueces (6g)\nFresas (388g)", "S_Cena": "Alubias (48g)\nArroz (72g)\nLechuga (327g)\nMelón (194g)",
+      "D_Desayuno": "Yogur (172g)\nPan (67g)\nManzana (140g)", "D_Almuerzo": "Pistachos (6g)\nNaranja (333g)", "D_Comida": "Huevos (105g)\nPatatas (359g)\nLechuga (327g)\nManzana (105g)", "D_Merienda": "Cacahuetes (6g)\nSandía (499g)", "D_Cena": "Huevos (105g)\nBoniato (259g)\nZanahoria (142g)\nNaranja (125g)"
+    }
+  },
+  {
+    "perfil": "P3",
+    "email": "p3@test.com",
+    "objetivo": "mantener",
+    "alergias": "ninguna",
+    "gustos": {"Pollo": 5, "Huevos": 4, "Merluza": 5, "Salmón": 5, "Ternera": 2, "Sardinas": 2, "Boquerones": 4, "Bacalao": 5, "Pavo": 3, "Cerdo": 4, "Guisantes": 3, "Lentejas": 5, "Garbanzos": 5, "Alubias": 5, "Pan": 3, "Arroz": 5, "Pasta": 2, "Patatas": 2, "Quinoa": 2, "Boniato": 3, "Avena": 4, "Galletas": 3, "Cereales": 3, "Leche": 2, "Yogur": 5, "Queso": 5, "Tomate": 5, "Lechuga": 1, "Pimientos": 5, "Calabacín": 3, "Repollo": 3, "Zanahoria": 5, "Judias Verdes": 4, "Berenjena": 1, "Puerro": 5, "Esparragos": 5, "Aguacate": 2, "Nueces": 4, "Almendras": 5, "Pistachos": 2, "Cacahuetes": 3, "Anacardos": 4, "Pipas": 1, "Naranja": 3, "Platano": 2, "Manzana": 2, "Pera": 4, "Fresas": 2, "Uvas": 2, "Sandía": 2, "Melón": 2, "Mandarina": 2},
+    "gustos_promedio": 3.37,
+    "run": 3,
+    "nodos_generados": 35,
+    "num_alimentos_unicos": 43,
+    "alimentos_unicos": "",
+    "menu_json": {
+      "L_Desayuno": {"alimentos": [{"Yogur": 5}, {"Galletas": 3}, {"Platano": 2}]}, "L_Almuerzo": {"alimentos": [{"Nueces": 4}, {"Fresas": 2}]}, "L_Comida": {"alimentos": [{"Pollo": 5}, {"Arroz": 5}, {"Puerro": 5}, {"Manzana": 2}]}, "L_Merienda": {"alimentos": [{"Cacahuetes": 3}, {"Uvas": 2}]}, "L_Cena": {"alimentos": [{"Bacalao": 5}, {"Patatas": 2}, {"Lechuga": 1}, {"Platano": 2}]},
+      "M_Desayuno": {"alimentos": [{"Huevos": 4}, {"Leche": 2}, {"Galletas": 3}, {"Platano": 2}]}, "M_Almuerzo": {"alimentos": [{"Galletas": 3}, {"Fresas": 2}]}, "M_Comida": {"alimentos": [{"Pavo": 3}, {"Arroz": 5}, {"Zanahoria": 5}, {"Melón": 2}]}, "M_Merienda": {"alimentos": [{"Pipas": 1}, {"Manzana": 2}]}, "M_Cena": {"alimentos": [{"Cerdo": 4}, {"Boniato": 3}, {"Pimientos": 5}, {"Fresas": 2}]},
+      "X_Desayuno": {"alimentos": [{"Huevos": 4}, {"Cereales": 3}, {"Uvas": 2}]}, "X_Almuerzo": {"alimentos": [{"Nueces": 4}, {"Melón": 2}]}, "X_Comida": {"alimentos": [{"Cerdo": 4}, {"Pasta": 2}, {"Tomate": 5}, {"Fresas": 2}]}, "X_Merienda": {"alimentos": [{"Almendras": 5}, {"Melón": 2}]}, "X_Cena": {"alimentos": [{"Salmón": 5}, {"Pasta": 2}, {"Esparragos": 5}, {"Mandarina": 2}]},
+      "J_Desayuno": {"alimentos": [{"Yogur": 5}, {"Avena": 4}, {"Sandía": 2}]}, "J_Almuerzo": {"alimentos": [{"Yogur": 5}, {"Pan": 3}, {"Mandarina": 2}]}, "J_Comida": {"alimentos": [{"Lentejas": 5}, {"Arroz": 5}, {"Aguacate": 2}, {"Melón": 2}]}, "J_Merienda": {"alimentos": [{"Yogur": 5}, {"Pan": 3}, {"Platano": 2}]}, "J_Cena": {"alimentos": [{"Huevos": 4}, {"Quinoa": 2}, {"Puerro": 5}, {"Sandía": 2}]},
+      "V_Desayuno": {"alimentos": [{"Queso": 5}, {"Pan": 3}, {"Mandarina": 2}]}, "V_Almuerzo": {"alimentos": [{"Yogur": 5}, {"Cereales": 3}, {"Platano": 2}]}, "V_Comida": {"alimentos": [{"Salmón": 5}, {"Patatas": 2}, {"Tomate": 5}, {"Mandarina": 2}]}, "V_Merienda": {"alimentos": [{"Yogur": 5}, {"Avena": 4}, {"Fresas": 2}]}, "V_Cena": {"alimentos": [{"Pollo": 5}, {"Pasta": 2}, {"Lechuga": 1}, {"Naranja": 3}]},
+      "S_Desayuno": {"alimentos": [{"Yogur": 5}, {"Cereales": 3}, {"Manzana": 2}]}, "S_Almuerzo": {"alimentos": [{"Pipas": 1}, {"Naranja": 3}]}, "S_Comida": {"alimentos": [{"Pavo": 3}, {"Arroz": 5}, {"Puerro": 5}, {"Pera": 4}]}, "S_Merienda": {"alimentos": [{"Yogur": 5}, {"Avena": 4}, {"Mandarina": 2}]}, "S_Cena": {"alimentos": [{"Ternera": 2}, {"Boniato": 3}, {"Repollo": 3}, {"Uvas": 2}]},
+      "D_Desayuno": {"alimentos": [{"Queso": 5}, {"Pan": 3}, {"Fresas": 2}]}, "D_Almuerzo": {"alimentos": [{"Queso": 5}, {"Pan": 3}, {"Mandarina": 2}]}, "D_Comida": {"alimentos": [{"Garbanzos": 5}, {"Patatas": 2}, {"Calabacín": 3}, {"Platano": 2}]}, "D_Merienda": {"alimentos": [{"Queso": 5}, {"Pan": 3}, {"Melón": 2}]}, "D_Cena": {"alimentos": [{"Ternera": 2}, {"Patatas": 2}, {"Aguacate": 2}, {"Uvas": 2}]}
+    },
+    "tabla_json": {
+      "L_Desayuno": "Yogur (172g)\nGalletas (40g)\nPlatano (74g)", "L_Almuerzo": "Nueces (6g)\nFresas (388g)", "L_Comida": "Pollo (95g)\nArroz (72g)\nPuerro (125g)\nManzana (105g)", "L_Merienda": "Cacahuetes (6g)\nUvas (202g)", "L_Cena": "Bacalao (212g)\nPatatas (359g)\nLechuga (327g)\nPlatano (56g)",
+      "M_Desayuno": "Huevos (70g)\nLeche (161g)\nGalletas (40g)\nPlatano (-37g)", "M_Almuerzo": "Galletas (20g)\nFresas (243g)", "M_Comida": "Pavo (150g)\nArroz (72g)\nZanahoria (142g)\nMelón (194g)", "M_Merienda": "Pipas (6g)\nManzana (279g)", "M_Cena": "Cerdo (101g)\nBoniato (259g)\nPimientos (181g)\nFresas (146g)",
+      "X_Desayuno": "Huevos (70g)\nCereales (46g)\nUvas (101g)", "X_Almuerzo": "Nueces (6g)\nMelón (517g)", "X_Comida": "Cerdo (101g)\nPasta (73g)\nTomate (276g)\nFresas (146g)", "X_Merienda": "Almendras (6g)\nMelón (517g)", "X_Cena": "Salmón (86g)\nPasta (73g)\nEsparragos (218g)\nMandarina (131g)",
+      "J_Desayuno": "Yogur (172g)\nAvena (48g)\nSandía (249g)", "J_Almuerzo": "Yogur (86g)\nPan (33g)\nMandarina (87g)", "J_Comida": "Lentejas (45g)\nArroz (72g)\nAguacate (37g)\nMelón (194g)", "J_Merienda": "Yogur (86g)\nPan (33g)\nPlatano (37g)", "J_Cena": "Huevos (105g)\nQuinoa (71g)\nPuerro (125g)\nSandía (187g)",
+      "V_Desayuno": "Queso (27g)\nPan (67g)\nMandarina (175g)", "V_Almuerzo": "Yogur (86g)\nCereales (23g)\nPlatano (37g)", "V_Comida": "Salmón (86g)\nPatatas (359g)\nTomate (276g)\nMandarina (131g)", "V_Merienda": "Yogur (86g)\nAvena (24g)\nFresas (97g)", "V_Cena": "Pollo (95g)\nPasta (73g)\nLechuga (327g)\nNaranja (125g)",
+      "S_Desayuno": "Yogur (172g)\nCereales (46g)\nManzana (140g)", "S_Almuerzo": "Pipas (6g)\nNaranja (333g)", "S_Comida": "Pavo (150g)\nArroz (72g)\nPuerro (125g)\nPera (116g)", "S_Merienda": "Yogur (86g)\nAvena (24g)\nMandarina (87g)", "S_Cena": "Ternera (120g)\nBoniato (259g)\nRepollo (187g)\nUvas (76g)",
+      "D_Desayuno": "Queso (27g)\nPan (67g)\nFresas (194g)", "D_Almuerzo": "Queso (14g)\nPan (33g)\nMandarina (87g)", "D_Comida": "Garbanzos (42g)\nPatatas (359g)\nCalabacín (308g)\nPlatano (56g)", "D_Merienda": "Queso (14g)\nPan (33g)\nMelón (129g)", "D_Cena": "Ternera (120g)\nPatatas (359g)\nAguacate (37g)\nUvas (76g)"
+    }
+  },
+  {
+    "perfil": "P4",
+    "email": "p4@test.com",
+    "objetivo": "ganar",
+    "alergias": "GLU",
+    "gustos": {"Pollo": 1, "Huevos": 5, "Merluza": 2, "Salmón": 1, "Ternera": 3, "Sardinas": 1, "Boquerones": 2, "Bacalao": 4, "Pavo": 5, "Cerdo": 5, "Guisantes": 3, "Lentejas": 5, "Garbanzos": 4, "Alubias": 4, "Arroz": 5, "Patatas": 4, "Quinoa": 3, "Boniato": 3, "Leche": 5, "Yogur": 3, "Queso": 4, "Tomate": 5, "Lechuga": 2, "Pimientos": 4, "Calabacín": 4, "Repollo": 5, "Zanahoria": 5, "Judias Verdes": 2, "Berenjena": 1, "Puerro": 3, "Esparragos": 3, "Aguacate": 3, "Nueces": 5, "Almendras": 5, "Pistachos": 2, "Cacahuetes": 5, "Anacardos": 5, "Pipas": 1, "Naranja": 2, "Platano": 2, "Manzana": 1, "Pera": 5, "Fresas": 5, "Uvas": 1, "Sandía": 5, "Melón": 1, "Mandarina": 2},
+    "gustos_promedio": 3.32,
+    "run": 1,
+    "nodos_generados": 35,
+    "num_alimentos_unicos": 38,
+    "alimentos_unicos": "",
+    "menu_json": {
+      "L_Desayuno": {"alimentos": [{"Leche": 5}]}, "L_Almuerzo": {"alimentos": [{"Yogur": 3}]}, "L_Comida": {"alimentos": [{"Guisantes": 3}, {"Quinoa": 3}, {"Puerro": 3}, {"Fresas": 5}]}, "L_Merienda": {"alimentos": [{"Pistachos": 2}, {"Uvas": 1}]}, "L_Cena": {"alimentos": [{"Pollo": 1}, {"Arroz": 5}, {"Esparragos": 3}, {"Manzana": 1}]},
+      "M_Desayuno": {"alimentos": [{"Queso": 4}]}, "M_Almuerzo": {"alimentos": [{"Queso": 4}]}, "M_Comida": {"alimentos": [{"Cerdo": 5}, {"Boniato": 3}, {"Repollo": 5}, {"Manzana": 1}]}, "M_Merienda": {"alimentos": [{"Pistachos": 2}, {"Pera": 5}]}, "M_Cena": {"alimentos": [{"Boquerones": 2}, {"Patatas": 4}, {"Zanahoria": 5}, {"Uvas": 1}]},
+      "X_Desayuno": {"alimentos": [{"Leche": 5}]}, "X_Almuerzo": {"alimentos": [{"Nueces": 5}, {"Manzana": 1}]}, "X_Comida": {"alimentos": [{"Salmón": 1}, {"Boniato": 3}, {"Calabacín": 4}, {"Platano": 2}]}, "X_Merienda": {"alimentos": [{"Yogur": 3}]}, "X_Cena": {"alimentos": [{"Merluza": 2}, {"Patatas": 4}, {"Judias Verdes": 2}, {"Mandarina": 2}]},
+      "J_Desayuno": {"alimentos": [{"Yogur": 3}]}, "J_Almuerzo": {"alimentos": [{"Cacahuetes": 5}, {"Uvas": 1}]}, "J_Comida": {"alimentos": [{"Ternera": 3}, {"Arroz": 5}, {"Lechuga": 2}, {"Naranja": 2}]}, "J_Merienda": {"alimentos": [{"Nueces": 5}, {"Pera": 5}]}, "J_Cena": {"alimentos": [{"Salmón": 1}, {"Patatas": 4}, {"Tomate": 5}, {"Naranja": 2}]},
+      "V_Desayuno": {"alimentos": [{"Leche": 5}]}, "V_Almuerzo": {"alimentos": [{"Almendras": 5}, {"Pera": 5}]}, "V_Comida": {"alimentos": [{"Merluza": 2}, {"Patatas": 4}, {"Esparragos": 3}, {"Platano": 2}]}, "V_Merienda": {"alimentos": [{"Almendras": 5}, {"Pera": 5}]}, "V_Cena": {"alimentos": [{"Lentejas": 5}, {"Arroz": 5}, {"Zanahoria": 5}, {"Fresas": 5}]},
+      "S_Desayuno": {"alimentos": [{"Huevos": 5}, {"Yogur": 3}]}, "S_Almuerzo": {"alimentos": [{"Pistachos": 2}, {"Fresas": 5}]}, "S_Comida": {"alimentos": [{"Merluza": 2}, {"Patatas": 4}, {"Lechuga": 2}, {"Mandarina": 2}]}, "S_Merienda": {"alimentos": [{"Cacahuetes": 5}, {"Manzana": 1}]}, "S_Cena": {"alimentos": [{"Pavo": 5}, {"Quinoa": 3}, {"Zanahoria": 5}, {"Fresas": 5}]},
+      "D_Desayuno": {"alimentos": [{"Leche": 5}]}, "D_Almuerzo": {"alimentos": [{"Cacahuetes": 5}, {"Mandarina": 2}]}, "D_Comida": {"alimentos": [{"Cerdo": 5}, {"Boniato": 3}, {"Repollo": 5}, {"Platano": 2}]}, "D_Merienda": {"alimentos": [{"Pistachos": 2}, {"Platano": 2}]}, "D_Cena": {"alimentos": [{"Garbanzos": 4}, {"Patatas": 4}, {"Puerro": 3}, {"Melón": 1}]}
+    },
+    "tabla_json": {
+      "L_Desayuno": "Leche (214g)", "L_Almuerzo": "Yogur (171g)", "L_Comida": "Guisantes (215g)\nQuinoa (118g)\nPuerro (311g)\nFresas (363g)", "L_Merienda": "Pistachos (26g)\nUvas (530g)", "L_Cena": "Pollo (106g)\nArroz (120g)\nEsparragos (544g)\nManzana (261g)",
+      "M_Desayuno": "Queso (37g)", "M_Almuerzo": "Queso (27g)", "M_Comida": "Cerdo (112g)\nBoniato (431g)\nRepollo (466g)\nManzana (261g)", "M_Merienda": "Pistachos (26g)\nPera (812g)", "M_Cena": "Boquerones (123g)\nPatatas (596g)\nZanahoria (353g)\nUvas (189g)",
+      "X_Desayuno": "Leche (214g)", "X_Almuerzo": "Nueces (26g)\nManzana (731g)", "X_Comida": "Salmón (96g)\nBoniato (431g)\nCalabacín (768g)\nPlatano (139g)", "X_Merienda": "Yogur (171g)", "X_Cena": "Merluza (196g)\nPatatas (596g)\nJudias Verdes (435g)\nMandarina (326g)",
+      "J_Desayuno": "Yogur (228g)", "J_Almuerzo": "Cacahuetes (27g)\nUvas (530g)", "J_Comida": "Ternera (133g)\nArroz (120g)\nLechuga (816g)\nNaranja (311g)", "J_Merienda": "Nueces (26g)\nPera (812g)", "J_Cena": "Salmón (96g)\nPatatas (596g)\nTomate (687g)\nNaranja (311g)",
+      "V_Desayuno": "Leche (214g)", "V_Almuerzo": "Almendras (26g)\nPera (812g)", "V_Comida": "Merluza (196g)\nPatatas (596g)\nEsparragos (544g)\nPlatano (139g)", "V_Merienda": "Almendras (26g)\nPera (812g)", "V_Cena": "Lentejas (50g)\nArroz (120g)\nZanahoria (353g)\nFresas (363g)",
+      "S_Desayuno": "Huevos (93g)\nYogur (228g)", "S_Almuerzo": "Pistachos (26g)\nFresas (1016g)", "S_Comida": "Merluza (196g)\nPatatas (596g)\nLechuga (816g)\nMandarina (326g)", "S_Merienda": "Cacahuetes (27g)\nManzana (731g)", "S_Cena": "Pavo (166g)\nQuinoa (118g)\nZanahoria (353g)\nFresas (363g)",
+      "D_Desayuno": "Leche (214g)", "D_Almuerzo": "Cacahuetes (27g)\nMandarina (914g)", "D_Comida": "Cerdo (112g)\nBoniato (431g)\nRepollo (466g)\nPlatano (139g)", "D_Merienda": "Pistachos (26g)\nPlatano (389g)", "D_Cena": "Garbanzos (47g)\nPatatas (596g)\nPuerro (311g)\nMelón (484g)"
+    }
+  },
+  {
+    "perfil": "P4",
+    "email": "p4@test.com",
+    "objetivo": "ganar",
+    "alergias": "GLU",
+    "gustos": {"Pollo": 1, "Huevos": 5, "Merluza": 2, "Salmón": 1, "Ternera": 3, "Sardinas": 1, "Boquerones": 2, "Bacalao": 4, "Pavo": 5, "Cerdo": 5, "Guisantes": 3, "Lentejas": 5, "Garbanzos": 4, "Alubias": 4, "Arroz": 5, "Patatas": 4, "Quinoa": 3, "Boniato": 3, "Leche": 5, "Yogur": 3, "Queso": 4, "Tomate": 5, "Lechuga": 2, "Pimientos": 4, "Calabacín": 4, "Repollo": 5, "Zanahoria": 5, "Judias Verdes": 2, "Berenjena": 1, "Puerro": 3, "Esparragos": 3, "Aguacate": 3, "Nueces": 5, "Almendras": 5, "Pistachos": 2, "Cacahuetes": 5, "Anacardos": 5, "Pipas": 1, "Naranja": 2, "Platano": 2, "Manzana": 1, "Pera": 5, "Fresas": 5, "Uvas": 1, "Sandía": 5, "Melón": 1, "Mandarina": 2},
+    "gustos_promedio": 3.32,
+    "run": 2,
+    "nodos_generados": 35,
+    "num_alimentos_unicos": 39,
+    "alimentos_unicos": "",
+    "menu_json": {
+      "L_Desayuno": {"alimentos": [{"Queso": 4}]}, "L_Almuerzo": {"alimentos": [{"Pistachos": 2}, {"Platano": 2}]}, "L_Comida": {"alimentos": [{"Salmón": 1}, {"Patatas": 4}, {"Calabacín": 4}, {"Fresas": 5}]}, "L_Merienda": {"alimentos": [{"Nueces": 5}, {"Manzana": 1}]}, "L_Cena": {"alimentos": [{"Merluza": 2}, {"Quinoa": 3}, {"Tomate": 5}, {"Platano": 2}]},
+      "M_Desayuno": {"alimentos": [{"Yogur": 3}]}, "M_Almuerzo": {"alimentos": [{"Pipas": 1}, {"Manzana": 1}]}, "M_Comida": {"alimentos": [{"Alubias": 4}, {"Patatas": 4}, {"Lechuga": 2}, {"Melón": 1}]}, "M_Merienda": {"alimentos": [{"Pistachos": 2}, {"Uvas": 1}]}, "M_Cena": {"alimentos": [{"Huevos": 5}, {"Arroz": 5}, {"Aguacate": 3}, {"Sandía": 5}]},
+      "X_Desayuno": {"alimentos": [{"Queso": 4}]}, "X_Almuerzo": {"alimentos": [{"Cacahuetes": 5}, {"Melón": 1}]}, "X_Comida": {"alimentos": [{"Sardinas": 1}, {"Quinoa": 3}, {"Tomate": 5}, {"Mandarina": 2}]}, "X_Merienda": {"alimentos": [{"Cacahuetes": 5}, {"Sandía": 5}]}, "X_Cena": {"alimentos": [{"Cerdo": 5}, {"Quinoa": 3}, {"Puerro": 3}, {"Platano": 2}]},
+      "J_Desayuno": {"alimentos": [{"Huevos": 5}, {"Leche": 5}]}, "J_Almuerzo": {"alimentos": [{"Cacahuetes": 5}, {"Mandarina": 2}]}, "J_Comida": {"alimentos": [{"Merluza": 2}, {"Quinoa": 3}, {"Berenjena": 1}, {"Naranja": 2}]}, "J_Merienda": {"alimentos": [{"Almendras": 5}, {"Pera": 5}]}, "J_Cena": {"alimentos": [{"Merluza": 2}, {"Boniato": 3}, {"Lechuga": 2}, {"Sandía": 5}]},
+      "V_Desayuno": {"alimentos": [{"Leche": 5}]}, "V_Almuerzo": {"alimentos": [{"Pipas": 1}, {"Melón": 1}]}, "V_Comida": {"alimentos": [{"Sardinas": 1}, {"Quinoa": 3}, {"Repollo": 5}, {"Fresas": 5}]}, "V_Merienda": {"alimentos": [{"Almendras": 5}, {"Platano": 2}]}, "V_Cena": {"alimentos": [{"Cerdo": 5}, {"Boniato": 3}, {"Pimientos": 4}, {"Uvas": 1}]},
+      "S_Desayuno": {"alimentos": [{"Huevos": 5}, {"Leche": 5}]}, "S_Almuerzo": {"alimentos": [{"Cacahuetes": 5}, {"Uvas": 1}]}, "S_Comida": {"alimentos": [{"Huevos": 5}, {"Arroz": 5}, {"Calabacín": 4}, {"Platano": 2}]}, "S_Merienda": {"alimentos": [{"Cacahuetes": 5}, {"Platano": 2}]}, "S_Cena": {"alimentos": [{"Bacalao": 4}, {"Patatas": 4}, {"Judias Verdes": 2}, {"Fresas": 5}]},
+      "D_Desayuno": {"alimentos": [{"Leche": 5}]}, "D_Almuerzo": {"alimentos": [{"Almendras": 5}, {"Pera": 5}]}, "D_Comida": {"alimentos": [{"Alubias": 4}, {"Arroz": 5}, {"Calabacín": 4}, {"Pera": 5}]}, "D_Merienda": {"alimentos": [{"Nueces": 5}, {"Sandía": 5}]}, "D_Cena": {"alimentos": [{"Guisantes": 3}, {"Arroz": 5}, {"Esparragos": 3}, {"Uvas": 1}]}
+    },
+    "tabla_json": {
+      "L_Desayuno": "Queso (37g)", "L_Almuerzo": "Pistachos (26g)\nPlatano (389g)", "L_Comida": "Salmón (96g)\nPatatas (596g)\nCalabacín (768g)\nFresas (363g)", "L_Merienda": "Nueces (26g)\nManzana (731g)", "L_Cena": "Merluza (196g)\nQuinoa (118g)\nTomate (687g)\nPlatano (139g)",
+      "M_Desayuno": "Yogur (228g)", "M_Almuerzo": "Pipas (27g)\nManzana (731g)", "M_Comida": "Alubias (53g)\nPatatas (596g)\nLechuga (816g)\nMelón (484g)", "M_Merienda": "Pistachos (26g)\nUvas (530g)", "M_Cena": "Huevos (116g)\nArroz (120g)\nAguacate (93g)\nSandía (466g)",
+      "X_Desayuno": "Queso (37g)", "X_Almuerzo": "Cacahuetes (27g)\nMelón (1354g)", "X_Comida": "Sardinas (114g)\nQuinoa (118g)\nTomate (687g)\nMandarina (326g)", "X_Merienda": "Cacahuetes (27g)\nSandía (1306g)", "X_Cena": "Cerdo (112g)\nQuinoa (118g)\nPuerro (311g)\nPlatano (139g)",
+      "J_Desayuno": "Huevos (93g)\nLeche (214g)", "J_Almuerzo": "Cacahuetes (27g)\nMandarina (914g)", "J_Comida": "Merluza (196g)\nQuinoa (118g)\nBerenjena (568g)\nNaranja (311g)", "J_Merienda": "Almendras (26g)\nPera (812g)", "J_Cena": "Merluza (196g)\nBoniato (431g)\nLechuga (816g)\nSandía (466g)",
+      "V_Desayuno": "Leche (214g)", "V_Almuerzo": "Pipas (27g)\nMelón (1354g)", "V_Comida": "Sardinas (114g)\nQuinoa (118g)\nRepollo (466g)\nFresas (363g)", "V_Merienda": "Almendras (26g)\nPlatano (389g)", "V_Cena": "Cerdo (112g)\nBoniato (431g)\nPimientos (450g)\nUvas (189g)",
+      "S_Desayuno": "Huevos (93g)\nLeche (214g)", "S_Almuerzo": "Cacahuetes (27g)\nUvas (530g)", "S_Comida": "Huevos (116g)\nArroz (120g)\nCalabacín (768g)\nPlatano (139g)", "S_Merienda": "Cacahuetes (27g)\nPlatano (389g)", "S_Cena": "Bacalao (235g)\nPatatas (596g)\nJudias Verdes (435g)\nFresas (363g)",
+      "D_Desayuno": "Leche (214g)", "D_Almuerzo": "Almendras (26g)\nPera (812g)", "D_Comida": "Alubias (53g)\nArroz (120g)\nCalabacín (768g)\nPera (290g)", "D_Merienda": "Nueces (26g)\nSandía (1306g)", "D_Cena": "Guisantes (215g)\nArroz (120g)\nEsparragos (544g)\nUvas (189g)"
+    }
+  },
+  {
+    "perfil": "P4",
+    "email": "p4@test.com",
+    "objetivo": "ganar",
+    "alergias": "GLU",
+    "gustos": {"Pollo": 1, "Huevos": 5, "Merluza": 2, "Salmón": 1, "Ternera": 3, "Sardinas": 1, "Boquerones": 2, "Bacalao": 4, "Pavo": 5, "Cerdo": 5, "Guisantes": 3, "Lentejas": 5, "Garbanzos": 4, "Alubias": 4, "Arroz": 5, "Patatas": 4, "Quinoa": 3, "Boniato": 3, "Leche": 5, "Yogur": 3, "Queso": 4, "Tomate": 5, "Lechuga": 2, "Pimientos": 4, "Calabacín": 4, "Repollo": 5, "Zanahoria": 5, "Judias Verdes": 2, "Berenjena": 1, "Puerro": 3, "Esparragos": 3, "Aguacate": 3, "Nueces": 5, "Almendras": 5, "Pistachos": 2, "Cacahuetes": 5, "Anacardos": 5, "Pipas": 1, "Naranja": 2, "Platano": 2, "Manzana": 1, "Pera": 5, "Fresas": 5, "Uvas": 1, "Sandía": 5, "Melón": 1, "Mandarina": 2},
+    "gustos_promedio": 3.32,
+    "run": 3,
+    "nodos_generados": 35,
+    "num_alimentos_unicos": 36,
+    "alimentos_unicos": "",
+    "menu_json": {
+      "L_Desayuno": {"alimentos": [{"Queso": 4}]}, "L_Almuerzo": {"alimentos": [{"Cacahuetes": 5}, {"Pera": 5}]}, "L_Comida": {"alimentos": [{"Boquerones": 2}, {"Patatas": 4}, {"Esparragos": 3}, {"Melón": 1}]}, "L_Merienda": {"alimentos": [{"Almendras": 5}, {"Fresas": 5}]}, "L_Cena": {"alimentos": [{"Sardinas": 1}, {"Boniato": 3}, {"Esparragos": 3}, {"Platano": 2}]},
+      "M_Desayuno": {"alimentos": [{"Yogur": 3}]}, "M_Almuerzo": {"alimentos": [{"Yogur": 3}]}, "M_Comida": {"alimentos": [{"Cerdo": 5}, {"Arroz": 5}, {"Lechuga": 2}, {"Mandarina": 2}]}, "M_Merienda": {"alimentos": [{"Almendras": 5}, {"Platano": 2}]}, "M_Cena": {"alimentos": [{"Huevos": 5}, {"Arroz": 5}, {"Esparragos": 3}, {"Melón": 1}]},
+      "X_Desayuno": {"alimentos": [{"Yogur": 3}]}, "X_Almuerzo": {"alimentos": [{"Pipas": 1}, {"Manzana": 1}]}, "X_Comida": {"alimentos": [{"Merluza": 2}, {"Arroz": 5}, {"Calabacín": 4}, {"Platano": 2}]}, "X_Merienda": {"alimentos": [{"Queso": 4}]}, "X_Cena": {"alimentos": [{"Lentejas": 5}, {"Arroz": 5}, {"Aguacate": 3}, {"Melón": 1}]},
+      "J_Desayuno": {"alimentos": [{"Leche": 5}]}, "J_Almuerzo": {"alimentos": [{"Almendras": 5}, {"Melón": 1}]}, "J_Comida": {"alimentos": [{"Guisantes": 3}, {"Quinoa": 3}, {"Lechuga": 2}, {"Mandarina": 2}]}, "J_Merienda": {"alimentos": [{"Nueces": 5}, {"Platano": 2}]}, "J_Cena": {"alimentos": [{"Lentejas": 5}, {"Arroz": 5}, {"Zanahoria": 5}, {"Naranja": 2}]},
+      "V_Desayuno": {"alimentos": [{"Huevos": 5}, {"Leche": 5}]}, "V_Almuerzo": {"alimentos": [{"Queso": 4}]}, "V_Comida": {"alimentos": [{"Pavo": 5}, {"Patatas": 4}, {"Judias Verdes": 2}, {"Platano": 2}]}, "V_Merienda": {"alimentos": [{"Yogur": 3}]}, "V_Cena": {"alimentos": [{"Salmón": 1}, {"Arroz": 5}, {"Aguacate": 3}, {"Pera": 5}]},
+      "S_Desayuno": {"alimentos": [{"Queso": 4}]}, "S_Almuerzo": {"alimentos": [{"Pipas": 1}, {"Pera": 5}]}, "S_Comida": {"alimentos": [{"Guisantes": 3}, {"Arroz": 5}, {"Tomate": 5}, {"Uvas": 1}]}, "S_Merienda": {"alimentos": [{"Cacahuetes": 5}, {"Manzana": 1}]}, "S_Cena": {"alimentos": [{"Boquerones": 2}, {"Boniato": 3}, {"Judias Verdes": 2}, {"Melón": 1}]},
+      "D_Desayuno": {"alimentos": [{"Huevos": 5}, {"Yogur": 3}]}, "D_Almuerzo": {"alimentos": [{"Cacahuetes": 5}, {"Pera": 5}]}, "D_Comida": {"alimentos": [{"Huevos": 5}, {"Boniato": 3}, {"Aguacate": 3}, {"Manzana": 1}]}, "D_Merienda": {"alimentos": [{"Nueces": 5}, {"Sandía": 5}]}, "D_Cena": {"alimentos": [{"Lentejas": 5}, {"Arroz": 5}, {"Judias Verdes": 2}, {"Platano": 2}]}
+    },
+    "tabla_json": {
+      "L_Desayuno": "Queso (37g)", "L_Almuerzo": "Cacahuetes (27g)\nPera (812g)", "L_Comida": "Boquerones (123g)\nPatatas (596g)\nEsparragos (544g)\nMelón (484g)", "L_Merienda": "Almendras (26g)\nFresas (1016g)", "L_Cena": "Sardinas (114g)\nBoniato (431g)\nEsparragos (544g)\nPlatano (139g)",
+      "M_Desayuno": "Yogur (228g)", "M_Almuerzo": "Yogur (171g)", "M_Comida": "Cerdo (112g)\nArroz (120g)\nLechuga (816g)\nMandarina (326g)", "M_Merienda": "Almendras (26g)\nPlatano (389g)", "M_Cena": "Huevos (116g)\nArroz (120g)\nEsparragos (544g)\nMelón (484g)",
+      "X_Desayuno": "Yogur (228g)", "X_Almuerzo": "Pipas (27g)\nManzana (731g)", "X_Comida": "Merluza (196g)\nArroz (120g)\nCalabacín (768g)\nPlatano (139g)", "X_Merienda": "Queso (27g)", "X_Cena": "Lentejas (50g)\nArroz (120g)\nAguacate (93g)\nMelón (484g)",
+      "J_Desayuno": "Leche (214g)", "J_Almuerzo": "Almendras (26g)\nMelón (1354g)", "J_Comida": "Guisantes (215g)\nQuinoa (118g)\nLechuga (816g)\nMandarina (326g)", "J_Merienda": "Nueces (26g)\nPlatano (389g)", "J_Cena": "Lentejas (50g)\nArroz (120g)\nZanahoria (353g)\nNaranja (311g)",
+      "V_Desayuno": "Huevos (93g)\nLeche (214g)", "V_Almuerzo": "Queso (27g)", "V_Comida": "Pavo (166g)\nPatatas (596g)\nJudias Verdes (435g)\nPlatano (139g)", "V_Merienda": "Yogur (171g)", "V_Cena": "Salmón (96g)\nArroz (120g)\nAguacate (93g)\nPera (290g)",
+      "S_Desayuno": "Queso (37g)", "S_Almuerzo": "Pipas (27g)\nPera (812g)", "S_Comida": "Guisantes (215g)\nArroz (120g)\nTomate (687g)\nUvas (189g)", "S_Merienda": "Cacahuetes (27g)\nManzana (731g)", "S_Cena": "Boquerones (123g)\nBoniato (431g)\nJudias Verdes (435g)\nMelón (484g)",
+      "D_Desayuno": "Huevos (93g)\nYogur (228g)", "D_Almuerzo": "Cacahuetes (27g)\nPera (812g)", "D_Comida": "Huevos (116g)\nBoniato (431g)\nAguacate (93g)\nManzana (261g)", "D_Merienda": "Nueces (26g)\nSandía (1306g)", "D_Cena": "Lentejas (50g)\nArroz (120g)\nJudias Verdes (435g)\nPlatano (139g)"
+    }
+  },
+  {
+    "perfil": "P5",
+    "email": "p5@test.com",
+    "objetivo": "mantener",
+    "alergias": "VEG",
+    "gustos": {"Guisantes": 2, "Lentejas": 2, "Garbanzos": 3, "Alubias": 5, "Pan": 5, "Arroz": 2, "Pasta": 3, "Patatas": 2, "Quinoa": 2, "Boniato": 1, "Avena": 1, "Galletas": 4, "Cereales": 3, "Leche": 3, "Tomate": 1, "Lechuga": 5, "Pimientos": 3, "Calabacín": 3, "Repollo": 3, "Zanahoria": 2, "Judias Verdes": 1, "Berenjena": 5, "Puerro": 3, "Esparragos": 3, "Aguacate": 3, "Nueces": 3, "Almendras": 2, "Pistachos": 1, "Cacahuetes": 1, "Anacardos": 3, "Pipas": 2, "Naranja": 2, "Platano": 4, "Manzana": 3, "Pera": 4, "Fresas": 1, "Uvas": 1, "Sandía": 5, "Melón": 1, "Mandarina": 3},
+    "gustos_promedio": 2.65,
+    "run": 1,
+    "nodos_generados": 35,
+    "num_alimentos_unicos": 37,
+    "alimentos_unicos": "",
+    "menu_json": {
+      "L_Desayuno": {"alimentos": [{"Leche": 3}, {"Cereales": 3}, {"Mandarina": 3}]}, "L_Almuerzo": {"alimentos": [{"Galletas": 4}, {"Fresas": 1}]}, "L_Comida": {"alimentos": [{"Lentejas": 2}, {"Arroz": 2}, {"Zanahoria": 2}, {"Naranja": 2}]}, "L_Merienda": {"alimentos": [{"Cacahuetes": 1}, {"Pera": 4}]}, "L_Cena": {"alimentos": [{"Guisantes": 2}, {"Pasta": 3}, {"Judias Verdes": 1}, {"Fresas": 1}]},
+      "M_Desayuno": {"alimentos": [{"Leche": 3}, {"Pan": 5}, {"Platano": 4}]}, "M_Almuerzo": {"alimentos": [{"Nueces": 3}, {"Platano": 4}]}, "M_Comida": {"alimentos": [{"Alubias": 5}, {"Arroz": 2}, {"Calabacín": 3}, {"Fresas": 1}]}, "M_Merienda": {"alimentos": [{"Anacardos": 3}, {"Pera": 4}]}, "M_Cena": {"alimentos": [{"Lentejas": 2}, {"Patatas": 2}, {"Judias Verdes": 1}, {"Melón": 1}]},
+      "X_Desayuno": {"alimentos": [{"Leche": 3}, {"Pan": 5}, {"Sandía": 5}]}, "X_Almuerzo": {"alimentos": [{"Almendras": 2}, {"Mandarina": 3}]}, "X_Comida": {"alimentos": [{"Lentejas": 2}, {"Arroz": 2}, {"Zanahoria": 2}, {"Melón": 1}]}, "X_Merienda": {"alimentos": [{"Pistachos": 1}, {"Platano": 4}]}, "X_Cena": {"alimentos": [{"Garbanzos": 3}, {"Pasta": 3}, {"Repollo": 3}, {"Sandía": 5}]},
+      "J_Desayuno": {"alimentos": [{"Leche": 3}, {"Pan": 5}, {"Platano": 4}]}, "J_Almuerzo": {"alimentos": [{"Cacahuetes": 1}, {"Mandarina": 3}]}, "J_Comida": {"alimentos": [{"Alubias": 5}, {"Arroz": 2}, {"Aguacate": 3}, {"Platano": 4}]}, "J_Merienda": {"alimentos": [{"Almendras": 2}, {"Manzana": 3}]}, "J_Cena": {"alimentos": [{"Garbanzos": 3}, {"Patatas": 2}, {"Aguacate": 3}, {"Fresas": 1}]},
+      "V_Desayuno": {"alimentos": [{"Leche": 3}, {"Pan": 5}, {"Mandarina": 3}]}, "V_Almuerzo": {"alimentos": [{"Galletas": 4}, {"Naranja": 2}]}, "V_Comida": {"alimentos": [{"Guisantes": 2}, {"Pasta": 3}, {"Tomate": 1}, {"Pera": 4}]}, "V_Merienda": {"alimentos": [{"Galletas": 4}, {"Pera": 4}]}, "V_Cena": {"alimentos": [{"Guisantes": 2}, {"Quinoa": 2}, {"Puerro": 3}, {"Melón": 1}]},
+      "S_Desayuno": {"alimentos": [{"Leche": 3}, {"Avena": 1}, {"Fresas": 1}]}, "S_Almuerzo": {"alimentos": [{"Galletas": 4}, {"Platano": 4}]}, "S_Comida": {"alimentos": [{"Alubias": 5}, {"Patatas": 2}, {"Zanahoria": 2}, {"Mandarina": 3}]}, "S_Merienda": {"alimentos": [{"Nueces": 3}, {"Pera": 4}]}, "S_Cena": {"alimentos": [{"Guisantes": 2}, {"Boniato": 1}, {"Lechuga": 5}, {"Melón": 1}]},
+      "D_Desayuno": {"alimentos": [{"Leche": 3}, {"Galletas": 4}, {"Uvas": 1}]}, "D_Almuerzo": {"alimentos": [{"Anacardos": 3}, {"Mandarina": 3}]}, "D_Comida": {"alimentos": [{"Garbanzos": 3}, {"Pasta": 3}, {"Calabacín": 3}, {"Sandía": 5}]}, "D_Merienda": {"alimentos": [{"Almendras": 2}, {"Uvas": 1}]}, "D_Cena": {"alimentos": [{"Lentejas": 2}, {"Arroz": 2}, {"Pimientos": 3}, {"Fresas": 1}]}
+    },
+    "tabla_json": {
+      "L_Desayuno": "Leche (201g)\nCereales (57g)\nMandarina (217g)", "L_Almuerzo": "Galletas (25g)\nFresas (302g)", "L_Comida": "Lentejas (56g)\nArroz (90g)\nZanahoria (176g)\nNaranja (155g)", "L_Merienda": "Cacahuetes (8g)\nPera (386g)", "L_Cena": "Guisantes (241g)\nPasta (91g)\nJudias Verdes (217g)\nFresas (181g)",
+      "M_Desayuno": "Leche (201g)\nPan (83g)\nPlatano (92g)", "M_Almuerzo": "Nueces (7g)\nPlatano (185g)", "M_Comida": "Alubias (59g)\nArroz (90g)\nCalabacín (383g)\nFresas (181g)", "M_Merienda": "Anacardos (8g)\nPera (386g)", "M_Cena": "Lentejas (56g)\nPatatas (446g)\nJudias Verdes (217g)\nMelón (241g)",
+      "X_Desayuno": "Leche (201g)\nPan (83g)\nSandía (310g)", "X_Almuerzo": "Almendras (7g)\nMandarina (434g)", "X_Comida": "Lentejas (56g)\nArroz (90g)\nZanahoria (176g)\nMelón (241g)", "X_Merienda": "Pistachos (7g)\nPlatano (185g)", "X_Cena": "Garbanzos (52g)\nPasta (91g)\nRepollo (233g)\nSandía (233g)",
+      "J_Desayuno": "Leche (201g)\nPan (83g)\nPlatano (92g)", "J_Almuerzo": "Cacahuetes (8g)\nMandarina (434g)", "J_Comida": "Alubias (59g)\nArroz (90g)\nAguacate (46g)\nPlatano (69g)", "J_Merienda": "Almendras (7g)\nManzana (348g)", "J_Cena": "Garbanzos (52g)\nPatatas (446g)\nAguacate (46g)\nFresas (181g)",
+      "V_Desayuno": "Leche (201g)\nPan (83g)\nMandarina (217g)", "V_Almuerzo": "Galletas (25g)\nNaranja (259g)", "V_Comida": "Guisantes (241g)\nPasta (91g)\nTomate (343g)\nPera (145g)", "V_Merienda": "Galletas (25g)\nPera (241g)", "V_Cena": "Guisantes (241g)\nQuinoa (89g)\nPuerro (155g)\nMelón (241g)",
+      "S_Desayuno": "Leche (201g)\nAvena (59g)\nFresas (241g)", "S_Almuerzo": "Galletas (25g)\nPlatano (116g)", "S_Comida": "Alubias (59g)\nPatatas (446g)\nZanahoria (176g)\nMandarina (163g)", "S_Merienda": "Nueces (7g)\nPera (386g)", "S_Cena": "Guisantes (241g)\nBoniato (323g)\nLechuga (407g)\nMelón (241g)",
+      "D_Desayuno": "Leche (201g)\nGalletas (49g)\nUvas (126g)", "D_Almuerzo": "Anacardos (8g)\nMandarina (434g)", "D_Comida": "Garbanzos (52g)\nPasta (91g)\nCalabacín (383g)\nSandía (233g)", "D_Merienda": "Almendras (7g)\nUvas (252g)", "D_Cena": "Lentejas (56g)\nArroz (90g)\nPimientos (225g)\nFresas (181g)"
+    }
+  },
+  {
+    "perfil": "P5",
+    "email": "p5@test.com",
+    "objetivo": "mantener",
+    "alergias": "VEG",
+    "gustos": {"Guisantes": 2, "Lentejas": 2, "Garbanzos": 3, "Alubias": 5, "Pan": 5, "Arroz": 2, "Pasta": 3, "Patatas": 2, "Quinoa": 2, "Boniato": 1, "Avena": 1, "Galletas": 4, "Cereales": 3, "Leche": 3, "Tomate": 1, "Lechuga": 5, "Pimientos": 3, "Calabacín": 3, "Repollo": 3, "Zanahoria": 2, "Judias Verdes": 1, "Berenjena": 5, "Puerro": 3, "Esparragos": 3, "Aguacate": 3, "Nueces": 3, "Almendras": 2, "Pistachos": 1, "Cacahuetes": 1, "Anacardos": 3, "Pipas": 2, "Naranja": 2, "Platano": 4, "Manzana": 3, "Pera": 4, "Fresas": 1, "Uvas": 1, "Sandía": 5, "Melón": 1, "Mandarina": 3},
+    "gustos_promedio": 2.65,
+    "run": 2,
+    "nodos_generados": 35,
+    "num_alimentos_unicos": 35,
+    "alimentos_unicos": "",
+    "menu_json": {
+      "L_Desayuno": {"alimentos": [{"Leche": 3}, {"Galletas": 4}, {"Manzana": 3}]}, "L_Almuerzo": {"alimentos": [{"Cacahuetes": 1}, {"Melón": 1}]}, "L_Comida": {"alimentos": [{"Garbanzos": 3}, {"Pasta": 3}, {"Calabacín": 3}, {"Uvas": 1}]}, "L_Merienda": {"alimentos": [{"Pipas": 2}, {"Naranja": 2}]}, "L_Cena": {"alimentos": [{"Guisantes": 2}, {"Patatas": 2}, {"Tomate": 1}, {"Pera": 4}]},
+      "M_Desayuno": {"alimentos": [{"Leche": 3}, {"Avena": 1}, {"Platano": 4}]}, "M_Almuerzo": {"alimentos": [{"Pistachos": 1}, {"Fresas": 1}]}, "M_Comida": {"alimentos": [{"Alubias": 5}, {"Arroz": 2}, {"Tomate": 1}, {"Sandía": 5}]}, "M_Merienda": {"alimentos": [{"Galletas": 4}, {"Melón": 1}]}, "M_Cena": {"alimentos": [{"Garbanzos": 3}, {"Patatas": 2}, {"Berenjena": 5}, {"Sandía": 5}]},
+      "X_Desayuno": {"alimentos": [{"Leche": 3}, {"Cereales": 3}, {"Uvas": 1}]}, "X_Almuerzo": {"alimentos": [{"Pistachos": 1}, {"Mandarina": 3}]}, "X_Comida": {"alimentos": [{"Alubias": 5}, {"Arroz": 2}, {"Lechuga": 5}, {"Pera": 4}]}, "X_Merienda": {"alimentos": [{"Galletas": 4}, {"Fresas": 1}]}, "X_Cena": {"alimentos": [{"Guisantes": 2}, {"Quinoa": 2}, {"Calabacín": 3}, {"Melón": 1}]},
+      "J_Desayuno": {"alimentos": [{"Leche": 3}, {"Galletas": 4}, {"Naranja": 2}]}, "J_Almuerzo": {"alimentos": [{"Galletas": 4}, {"Pera": 4}]}, "J_Comida": {"alimentos": [{"Guisantes": 2}, {"Pasta": 3}, {"Lechuga": 5}, {"Mandarina": 3}]}, "J_Merienda": {"alimentos": [{"Nueces": 3}, {"Melón": 1}]}, "J_Cena": {"alimentos": [{"Alubias": 5}, {"Arroz": 2}, {"Lechuga": 5}, {"Uvas": 1}]},
+      "V_Desayuno": {"alimentos": [{"Leche": 3}, {"Galletas": 4}, {"Naranja": 2}]}, "V_Almuerzo": {"alimentos": [{"Galletas": 4}, {"Pera": 4}]}, "V_Comida": {"alimentos": [{"Lentejas": 2}, {"Arroz": 2}, {"Aguacate": 3}, {"Manzana": 3}]}, "V_Merienda": {"alimentos": [{"Nueces": 3}, {"Naranja": 2}]}, "V_Cena": {"alimentos": [{"Alubias": 5}, {"Arroz": 2}, {"Puerro": 3}, {"Mandarina": 3}]},
+      "S_Desayuno": {"alimentos": [{"Leche": 3}, {"Avena": 1}, {"Pera": 4}]}, "S_Almuerzo": {"alimentos": [{"Pipas": 2}, {"Sandía": 5}]}, "S_Comida": {"alimentos": [{"Garbanzos": 3}, {"Patatas": 2}, {"Repollo": 3}, {"Naranja": 2}]}, "S_Merienda": {"alimentos": [{"Galletas": 4}, {"Sandía": 5}]}, "S_Cena": {"alimentos": [{"Alubias": 5}, {"Arroz": 2}, {"Pimientos": 3}, {"Mandarina": 3}]},
+      "D_Desayuno": {"alimentos": [{"Leche": 3}, {"Galletas": 4}, {"Fresas": 1}]}, "D_Almuerzo": {"alimentos": [{"Cacahuetes": 1}, {"Naranja": 2}]}, "D_Comida": {"alimentos": [{"Alubias": 5}, {"Patatas": 2}, {"Repollo": 3}, {"Mandarina": 3}]}, "D_Merienda": {"alimentos": [{"Anacardos": 3}, {"Sandía": 5}]}, "D_Cena": {"alimentos": [{"Garbanzos": 3}, {"Pasta": 3}, {"Judias Verdes": 1}, {"Melón": 1}]}
+    },
+    "tabla_json": {
+      "L_Desayuno": "Leche (201g)\nGalletas (49g)\nManzana (174g)", "L_Almuerzo": "Cacahuetes (8g)\nMelón (644g)", "L_Comida": "Garbanzos (52g)\nPasta (91g)\nCalabacín (383g)\nUvas (94g)", "L_Merienda": "Pipas (7g)\nNaranja (414g)", "L_Cena": "Guisantes (241g)\nPatatas (446g)\nTomate (343g)\nPera (145g)",
+      "M_Desayuno": "Leche (201g)\nAvena (59g)\nPlatano (92g)", "M_Almuerzo": "Pistachos (7g)\nFresas (483g)", "M_Comida": "Alubias (59g)\nArroz (90g)\nTomate (343g)\nSandía (233g)", "M_Merienda": "Galletas (25g)\nMelón (402g)", "M_Cena": "Garbanzos (52g)\nPatatas (446g)\nBerenjena (283g)\nSandía (233g)",
+      "X_Desayuno": "Leche (201g)\nCereales (57g)\nUvas (126g)", "X_Almuerzo": "Pistachos (7g)\nMandarina (434g)", "X_Comida": "Alubias (59g)\nArroz (90g)\nLechuga (407g)\nPera (145g)", "X_Merienda": "Galletas (25g)\nFresas (302g)", "X_Cena": "Guisantes (241g)\nQuinoa (89g)\nCalabacín (383g)\nMelón (241g)",
+      "J_Desayuno": "Leche (201g)\nGalletas (49g)\nNaranja (207g)", "J_Almuerzo": "Galletas (25g)\nPera (241g)", "J_Comida": "Guisantes (241g)\nPasta (91g)\nLechuga (407g)\nMandarina (163g)", "J_Merienda": "Nueces (7g)\nMelón (644g)", "J_Cena": "Alubias (59g)\nArroz (90g)\nLechuga (407g)\nUvas (94g)",
+      "V_Desayuno": "Leche (201g)\nGalletas (49g)\nNaranja (207g)", "V_Almuerzo": "Galletas (25g)\nPera (241g)", "V_Comida": "Lentejas (56g)\nArroz (90g)\nAguacate (46g)\nManzana (130g)", "V_Merienda": "Nueces (7g)\nNaranja (414g)", "V_Cena": "Alubias (59g)\nArroz (90g)\nPuerro (155g)\nMandarina (163g)",
+      "S_Desayuno": "Leche (201g)\nAvena (59g)\nPera (193g)", "S_Almuerzo": "Pipas (7g)\nSandía (621g)", "S_Comida": "Garbanzos (52g)\nPatatas (446g)\nRepollo (233g)\nNaranja (155g)", "S_Merienda": "Galletas (25g)\nSandía (388g)", "S_Cena": "Alubias (59g)\nArroz (90g)\nPimientos (225g)\nMandarina (163g)",
+      "D_Desayuno": "Leche (201g)\nGalletas (49g)\nFresas (241g)", "D_Almuerzo": "Cacahuetes (8g)\nNaranja (414g)", "D_Comida": "Alubias (59g)\nPatatas (446g)\nRepollo (233g)\nMandarina (163g)", "D_Merienda": "Anacardos (8g)\nSandía (621g)", "D_Cena": "Garbanzos (52g)\nPasta (91g)\nJudias Verdes (217g)\nMelón (241g)"
+    }
+  },
+  {
+    "perfil": "P5",
+    "email": "p5@test.com",
+    "objetivo": "mantener",
+    "alergias": "VEG",
+    "gustos": {"Guisantes": 2, "Lentejas": 2, "Garbanzos": 3, "Alubias": 5, "Pan": 5, "Arroz": 2, "Pasta": 3, "Patatas": 2, "Quinoa": 2, "Boniato": 1, "Avena": 1, "Galletas": 4, "Cereales": 3, "Leche": 3, "Tomate": 1, "Lechuga": 5, "Pimientos": 3, "Calabacín": 3, "Repollo": 3, "Zanahoria": 2, "Judias Verdes": 1, "Berenjena": 5, "Puerro": 3, "Esparragos": 3, "Aguacate": 3, "Nueces": 3, "Almendras": 2, "Pistachos": 1, "Cacahuetes": 1, "Anacardos": 3, "Pipas": 2, "Naranja": 2, "Platano": 4, "Manzana": 3, "Pera": 4, "Fresas": 1, "Uvas": 1, "Sandía": 5, "Melón": 1, "Mandarina": 3},
+    "gustos_promedio": 2.65,
+    "run": 3,
+    "nodos_generados": 35,
+    "num_alimentos_unicos": 37,
+    "alimentos_unicos": "",
+    "menu_json": {
+      "L_Desayuno": {"alimentos": [{"Leche": 3}, {"Pan": 5}, {"Naranja": 2}]}, "L_Almuerzo": {"alimentos": [{"Pipas": 2}, {"Melón": 1}]}, "L_Comida": {"alimentos": [{"Guisantes": 2}, {"Arroz": 2}, {"Lechuga": 5}, {"Naranja": 2}]}, "L_Merienda": {"alimentos": [{"Anacardos": 3}, {"Uvas": 1}]}, "L_Cena": {"alimentos": [{"Alubias": 5}, {"Arroz": 2}, {"Pimientos": 3}, {"Uvas": 1}]},
+      "M_Desayuno": {"alimentos": [{"Leche": 3}, {"Galletas": 4}, {"Fresas": 1}]}, "M_Almuerzo": {"alimentos": [{"Cacahuetes": 1}, {"Melón": 1}]}, "M_Comida": {"alimentos": [{"Alubias": 5}, {"Patatas": 2}, {"Esparragos": 3}, {"Platano": 4}]}, "M_Merienda": {"alimentos": [{"Pistachos": 1}, {"Mandarina": 3}]}, "M_Cena": {"alimentos": [{"Lentejas": 2}, {"Patatas": 2}, {"Calabacín": 3}, {"Naranja": 2}]},
+      "X_Desayuno": {"alimentos": [{"Leche": 3}, {"Avena": 1}, {"Uvas": 1}]}, "X_Almuerzo": {"alimentos": [{"Galletas": 4}, {"Manzana": 3}]}, "X_Comida": {"alimentos": [{"Garbanzos": 3}, {"Pasta": 3}, {"Aguacate": 3}, {"Sandía": 5}]}, "X_Merienda": {"alimentos": [{"Nueces": 3}, {"Manzana": 3}]}, "X_Cena": {"alimentos": [{"Garbanzos": 3}, {"Pasta": 3}, {"Calabacín": 3}, {"Naranja": 2}]},
+      "J_Desayuno": {"alimentos": [{"Leche": 3}, {"Galletas": 4}, {"Fresas": 1}]}, "J_Almuerzo": {"alimentos": [{"Anacardos": 3}, {"Platano": 4}]}, "J_Comida": {"alimentos": [{"Lentejas": 2}, {"Patatas": 2}, {"Puerro": 3}, {"Manzana": 3}]}, "J_Merienda": {"alimentos": [{"Nueces": 3}, {"Fresas": 1}]}, "J_Cena": {"alimentos": [{"Garbanzos": 3}, {"Patatas": 2}, {"Esparragos": 3}, {"Uvas": 1}]},
+      "V_Desayuno": {"alimentos": [{"Leche": 3}, {"Cereales": 3}, {"Pera": 4}]}, "V_Almuerzo": {"alimentos": [{"Pipas": 2}, {"Uvas": 1}]}, "V_Comida": {"alimentos": [{"Guisantes": 2}, {"Boniato": 1}, {"Aguacate": 3}, {"Fresas": 1}]}, "V_Merienda": {"alimentos": [{"Pistachos": 1}, {"Sandía": 5}]}, "V_Cena": {"alimentos": [{"Lentejas": 2}, {"Arroz": 2}, {"Zanahoria": 2}, {"Mandarina": 3}]},
+      "S_Desayuno": {"alimentos": [{"Leche": 3}, {"Galletas": 4}, {"Sandía": 5}]}, "S_Almuerzo": {"alimentos": [{"Anacardos": 3}, {"Uvas": 1}]}, "S_Comida": {"alimentos": [{"Guisantes": 2}, {"Arroz": 2}, {"Judias Verdes": 1}, {"Pera": 4}]}, "S_Merienda": {"alimentos": [{"Pipas": 2}, {"Mandarina": 3}]}, "S_Cena": {"alimentos": [{"Guisantes": 2}, {"Arroz": 2}, {"Tomate": 1}, {"Naranja": 2}]},
+      "D_Desayuno": {"alimentos": [{"Leche": 3}, {"Cereales": 3}, {"Melón": 1}]}, "D_Almuerzo": {"alimentos": [{"Anacardos": 3}, {"Uvas": 1}]}, "D_Comida": {"alimentos": [{"Guisantes": 2}, {"Quinoa": 2}, {"Aguacate": 3}, {"Mandarina": 3}]}, "D_Merienda": {"alimentos": [{"Anacardos": 3}, {"Uvas": 1}]}, "D_Cena": {"alimentos": [{"Guisantes": 2}, {"Boniato": 1}, {"Zanahoria": 2}, {"Melón": 1}]}
+    },
+    "tabla_json": {
+      "L_Desayuno": "Leche (201g)\nPan (83g)\nNaranja (207g)", "L_Almuerzo": "Pipas (7g)\nMelón (644g)", "L_Comida": "Guisantes (241g)\nArroz (90g)\nLechuga (407g)\nNaranja (155g)", "L_Merienda": "Anacardos (8g)\nUvas (252g)", "L_Cena": "Alubias (59g)\nArroz (90g)\nPimientos (225g)\nUvas (94g)",
+      "M_Desayuno": "Leche (201g)\nGalletas (49g)\nFresas (241g)", "M_Almuerzo": "Cacahuetes (8g)\nMelón (644g)", "M_Comida": "Alubias (59g)\nPatatas (446g)\nEsparragos (272g)\nPlatano (69g)", "M_Merienda": "Pistachos (7g)\nMandarina (434g)", "M_Cena": "Lentejas (56g)\nPatatas (446g)\nCalabacín (383g)\nNaranja (155g)",
+      "X_Desayuno": "Leche (201g)\nAvena (59g)\nUvas (126g)", "X_Almuerzo": "Galletas (25g)\nManzana (217g)", "X_Comida": "Garbanzos (52g)\nPasta (91g)\nAguacate (46g)\nSandía (233g)", "X_Merienda": "Nueces (7g)\nManzana (348g)", "X_Cena": "Garbanzos (52g)\nPasta (91g)\nCalabacín (383g)\nNaranja (155g)",
+      "J_Desayuno": "Leche (201g)\nGalletas (49g)\nFresas (241g)", "J_Almuerzo": "Anacardos (8g)\nPlatano (185g)", "J_Comida": "Lentejas (56g)\nPatatas (446g)\nPuerro (155g)\nManzana (130g)", "J_Merienda": "Nueces (7g)\nFresas (483g)", "J_Cena": "Garbanzos (52g)\nPatatas (446g)\nEsparragos (272g)\nUvas (94g)",
+      "V_Desayuno": "Leche (201g)\nCereales (57g)\nPera (193g)", "V_Almuerzo": "Pipas (7g)\nUvas (252g)", "V_Comida": "Guisantes (241g)\nBoniato (323g)\nAguacate (46g)\nFresas (181g)", "V_Merienda": "Pistachos (7g)\nSandía (621g)", "V_Cena": "Lentejas (56g)\nArroz (90g)\nZanahoria (176g)\nMandarina (163g)",
+      "S_Desayuno": "Leche (201g)\nGalletas (49g)\nSandía (310g)", "S_Almuerzo": "Anacardos (8g)\nUvas (252g)", "S_Comida": "Guisantes (241g)\nArroz (90g)\nJudias Verdes (217g)\nPera (145g)", "S_Merienda": "Pipas (7g)\nMandarina (434g)", "S_Cena": "Guisantes (241g)\nArroz (90g)\nTomate (343g)\nNaranja (155g)",
+      "D_Desayuno": "Leche (201g)\nCereales (57g)\nMelón (322g)", "D_Almuerzo": "Anacardos (8g)\nUvas (252g)", "D_Comida": "Guisantes (241g)\nQuinoa (89g)\nAguacate (46g)\nMandarina (163g)", "D_Merienda": "Anacardos (8g)\nUvas (252g)", "D_Cena": "Guisantes (241g)\nBoniato (323g)\nZanahoria (176g)\nMelón (241g)"
+    }
+  },
+  {
+    "perfil": "P6",
+    "email": "p6@test.com",
+    "objetivo": "ganar",
+    "alergias": "ninguna",
+    "gustos": {"Pollo": 4, "Huevos": 5, "Merluza": 5, "Salmón": 3, "Ternera": 2, "Sardinas": 4, "Boquerones": 1, "Bacalao": 2, "Pavo": 5, "Cerdo": 4, "Guisantes": 4, "Lentejas": 3, "Garbanzos": 2, "Alubias": 5, "Pan": 5, "Arroz": 5, "Pasta": 1, "Patatas": 4, "Quinoa": 4, "Boniato": 2, "Avena": 2, "Galletas": 4, "Cereales": 3, "Leche": 1, "Yogur": 4, "Queso": 2, "Tomate": 3, "Lechuga": 2, "Pimientos": 5, "Calabacín": 5, "Repollo": 2, "Zanahoria": 1, "Judias Verdes": 2, "Berenjena": 1, "Puerro": 3, "Esparragos": 2, "Aguacate": 1, "Nueces": 2, "Almendras": 4, "Pistachos": 5, "Cacahuetes": 1, "Anacardos": 4, "Pipas": 5, "Naranja": 2, "Platano": 4, "Manzana": 5, "Pera": 2, "Fresas": 4, "Uvas": 4, "Sandía": 2, "Melón": 3, "Mandarina": 5},
+    "gustos_promedio": 3.17,
+    "run": 1,
+    "nodos_generados": 35,
+    "num_alimentos_unicos": 42,
+    "alimentos_unicos": "",
+    "menu_json": {
+      "L_Desayuno": {"alimentos": [{"Huevos": 5}, {"Galletas": 4}, {"Naranja": 2}]}, "L_Almuerzo": {"alimentos": [{"Queso": 2}, {"Pan": 5}, {"Mandarina": 5}]}, "L_Comida": {"alimentos": [{"Lentejas": 3}, {"Patatas": 4}, {"Judias Verdes": 2}, {"Melón": 3}]}, "L_Merienda": {"alimentos": [{"Pipas": 5}, {"Platano": 4}]}, "L_Cena": {"alimentos": [{"Ternera": 2}, {"Quinoa": 4}, {"Esparragos": 2}, {"Mandarina": 5}]},
+      "M_Desayuno": {"alimentos": [{"Queso": 2}, {"Pan": 5}, {"Naranja": 2}]}, "M_Almuerzo": {"alimentos": [{"Anacardos": 4}, {"Naranja": 2}]}, "M_Comida": {"alimentos": [{"Cerdo": 4}, {"Quinoa": 4}, {"Zanahoria": 1}, {"Melón": 3}]}, "M_Merienda": {"alimentos": [{"Galletas": 4}, {"Melón": 3}]}, "M_Cena": {"alimentos": [{"Alubias": 5}, {"Patatas": 4}, {"Berenjena": 1}, {"Platano": 4}]},
+      "X_Desayuno": {"alimentos": [{"Huevos": 5}, {"Yogur": 4}, {"Cereales": 3}, {"Uvas": 4}]}, "X_Almuerzo": {"alimentos": [{"Pipas": 5}, {"Pera": 2}]}, "X_Comida": {"alimentos": [{"Garbanzos": 2}, {"Patatas": 4}, {"Lechuga": 2}, {"Manzana": 5}]}, "X_Merienda": {"alimentos": [{"Nueces": 2}, {"Sandía": 2}]}, "X_Cena": {"alimentos": [{"Cerdo": 4}, {"Boniato": 2}, {"Zanahoria": 1}, {"Melón": 3}]},
+      "J_Desayuno": {"alimentos": [{"Queso": 2}, {"Pan": 5}, {"Sandía": 2}]}, "J_Almuerzo": {"alimentos": [{"Cacahuetes": 1}, {"Fresas": 4}]}, "J_Comida": {"alimentos": [{"Pollo": 4}, {"Quinoa": 4}, {"Judias Verdes": 2}, {"Manzana": 5}]}, "J_Merienda": {"alimentos": [{"Pistachos": 5}, {"Fresas": 4}]}, "J_Cena": {"alimentos": [{"Pavo": 5}, {"Patatas": 4}, {"Lechuga": 2}, {"Fresas": 4}]},
+      "V_Desayuno": {"alimentos": [{"Queso": 2}, {"Pan": 5}, {"Naranja": 2}]}, "V_Almuerzo": {"alimentos": [{"Almendras": 4}, {"Naranja": 2}]}, "V_Comida": {"alimentos": [{"Boquerones": 1}, {"Patatas": 4}, {"Berenjena": 1}, {"Fresas": 4}]}, "V_Merienda": {"alimentos": [{"Yogur": 4}, {"Pan": 5}, {"Mandarina": 5}]}, "V_Cena": {"alimentos": [{"Guisantes": 4}, {"Pasta": 1}, {"Lechuga": 2}, {"Manzana": 5}]},
+      "S_Desayuno": {"alimentos": [{"Queso": 2}, {"Pan": 5}, {"Platano": 4}]}, "S_Almuerzo": {"alimentos": [{"Galletas": 4}, {"Sandía": 2}]}, "S_Comida": {"alimentos": [{"Boquerones": 1}, {"Quinoa": 4}, {"Zanahoria": 1}, {"Mandarina": 5}]}, "S_Merienda": {"alimentos": [{"Pipas": 5}, {"Manzana": 5}]}, "S_Cena": {"alimentos": [{"Pollo": 4}, {"Arroz": 5}, {"Aguacate": 1}, {"Uvas": 4}]},
+      "D_Desayuno": {"alimentos": [{"Leche": 1}, {"Cereales": 3}, {"Platano": 4}]}, "D_Almuerzo": {"alimentos": [{"Cacahuetes": 1}, {"Naranja": 2}]}, "D_Comida": {"alimentos": [{"Ternera": 2}, {"Arroz": 5}, {"Zanahoria": 1}, {"Platano": 4}]}, "D_Merienda": {"alimentos": [{"Yogur": 4}, {"Pan": 5}, {"Uvas": 4}]}, "D_Cena": {"alimentos": [{"Cerdo": 4}, {"Boniato": 2}, {"Zanahoria": 1}, {"Naranja": 2}]}
+    },
+    "tabla_json": {
+      "L_Desayuno": "Huevos (91g)\nGalletas (78g)\nNaranja (488g)", "L_Almuerzo": "Queso (27g)\nPan (98g)\nMandarina (384g)", "L_Comida": "Lentejas (49g)\nPatatas (585g)\nJudias Verdes (427g)\nMelón (474g)", "L_Merienda": "Pipas (26g)\nPlatano (382g)", "L_Cena": "Ternera (130g)\nQuinoa (116g)\nEsparragos (534g)\nMandarina (320g)",
+      "M_Desayuno": "Queso (36g)\nPan (131g)\nNaranja (488g)", "M_Almuerzo": "Anacardos (27g)\nNaranja (854g)", "M_Comida": "Cerdo (109g)\nQuinoa (116g)\nZanahoria (346g)\nMelón (474g)", "M_Merienda": "Galletas (58g)\nMelón (949g)", "M_Cena": "Alubias (52g)\nPatatas (585g)\nBerenjena (557g)\nPlatano (136g)",
+      "X_Desayuno": "Huevos (91g)\nYogur (224g)\nCereales (90g)\nUvas (99g)", "X_Almuerzo": "Pipas (26g)\nPera (797g)", "X_Comida": "Garbanzos (46g)\nPatatas (585g)\nLechuga (801g)\nManzana (256g)", "X_Merienda": "Nueces (25g)\nSandía (1281g)", "X_Cena": "Cerdo (109g)\nBoniato (423g)\nZanahoria (346g)\nMelón (474g)",
+      "J_Desayuno": "Queso (36g)\nPan (131g)\nSandía (732g)", "J_Almuerzo": "Cacahuetes (27g)\nFresas (996g)", "J_Comida": "Pollo (104g)\nQuinoa (116g)\nJudias Verdes (427g)\nManzana (256g)", "J_Merienda": "Pistachos (26g)\nFresas (996g)", "J_Cena": "Pavo (163g)\nPatatas (585g)\nLechuga (801g)\nFresas (356g)",
+      "V_Desayuno": "Queso (36g)\nPan (131g)\nNaranja (488g)", "V_Almuerzo": "Almendras (25g)\nNaranja (854g)", "V_Comida": "Boquerones (120g)\nPatatas (585g)\nBerenjena (557g)\nFresas (356g)", "V_Merienda": "Yogur (168g)\nPan (98g)\nMandarina (384g)", "V_Cena": "Guisantes (211g)\nPasta (119g)\nLechuga (801g)\nManzana (256g)",
+      "S_Desayuno": "Queso (36g)\nPan (131g)\nPlatano (218g)", "S_Almuerzo": "Galletas (58g)\nSandía (915g)", "S_Comida": "Boquerones (120g)\nQuinoa (116g)\nZanahoria (346g)\nMandarina (320g)", "S_Merienda": "Pipas (26g)\nManzana (717g)", "S_Cena": "Pollo (104g)\nArroz (117g)\nAguacate (91g)\nUvas (186g)",
+      "D_Desayuno": "Leche (210g)\nCereales (90g)\nPlatano (218g)", "D_Almuerzo": "Cacahuetes (27g)\nNaranja (854g)", "D_Comida": "Ternera (130g)\nArroz (117g)\nZanahoria (346g)\nPlatano (136g)", "D_Merienda": "Yogur (168g)\nPan (98g)\nUvas (223g)", "D_Cena": "Cerdo (109g)\nBoniato (423g)\nZanahoria (346g)\nNaranja (305g)"
+    }
+  },
+  {
+    "perfil": "P6",
+    "email": "p6@test.com",
+    "objetivo": "ganar",
+    "alergias": "ninguna",
+    "gustos": {"Pollo": 4, "Huevos": 5, "Merluza": 5, "Salmón": 3, "Ternera": 2, "Sardinas": 4, "Boquerones": 1, "Bacalao": 2, "Pavo": 5, "Cerdo": 4, "Guisantes": 4, "Lentejas": 3, "Garbanzos": 2, "Alubias": 5, "Pan": 5, "Arroz": 5, "Pasta": 1, "Patatas": 4, "Quinoa": 4, "Boniato": 2, "Avena": 2, "Galletas": 4, "Cereales": 3, "Leche": 1, "Yogur": 4, "Queso": 2, "Tomate": 3, "Lechuga": 2, "Pimientos": 5, "Calabacín": 5, "Repollo": 2, "Zanahoria": 1, "Judias Verdes": 2, "Berenjena": 1, "Puerro": 3, "Esparragos": 2, "Aguacate": 1, "Nueces": 2, "Almendras": 4, "Pistachos": 5, "Cacahuetes": 1, "Anacardos": 4, "Pipas": 5, "Naranja": 2, "Platano": 4, "Manzana": 5, "Pera": 2, "Fresas": 4, "Uvas": 4, "Sandía": 2, "Melón": 3, "Mandarina": 5},
+    "gustos_promedio": 3.17,
+    "run": 2,
+    "nodos_generados": 35,
+    "num_alimentos_unicos": 44,
+    "alimentos_unicos": "",
+    "menu_json": {
+      "L_Desayuno": {"alimentos": [{"Leche": 1}, {"Cereales": 3}, {"Fresas": 4}]}, "L_Almuerzo": {"alimentos": [{"Yogur": 4}, {"Avena": 2}, {"Uvas": 4}]}, "L_Comida": {"alimentos": [{"Ternera": 2}, {"Quinoa": 4}, {"Pimientos": 5}, {"Pera": 2}]}, "L_Merienda": {"alimentos": [{"Pistachos": 5}, {"Uvas": 4}]}, "L_Cena": {"alimentos": [{"Huevos": 5}, {"Quinoa": 4}, {"Judias Verdes": 2}, {"Pera": 2}]},
+      "M_Desayuno": {"alimentos": [{"Yogur": 4}, {"Pan": 5}, {"Naranja": 2}]}, "M_Almuerzo": {"alimentos": [{"Galletas": 4}, {"Manzana": 5}]}, "M_Comida": {"alimentos": [{"Salmón": 3}, {"Boniato": 2}, {"Puerro": 3}, {"Melón": 3}]}, "M_Merienda": {"alimentos": [{"Pipas": 5}, {"Platano": 4}]}, "M_Cena": {"alimentos": [{"Huevos": 5}, {"Quinoa": 4}, {"Calabacín": 5}, {"Platano": 4}]},
+      "X_Desayuno": {"alimentos": [{"Huevos": 5}, {"Avena": 2}, {"Mandarina": 5}]}, "X_Almuerzo": {"alimentos": [{"Cacahuetes": 1}, {"Uvas": 4}]}, "X_Comida": {"alimentos": [{"Boquerones": 1}, {"Patatas": 4}, {"Aguacate": 1}, {"Pera": 2}]}, "X_Merienda": {"alimentos": [{"Cacahuetes": 1}, {"Mandarina": 5}]}, "X_Cena": {"alimentos": [{"Cerdo": 4}, {"Arroz": 5}, {"Esparragos": 2}, {"Melón": 3}]},
+      "J_Desayuno": {"alimentos": [{"Yogur": 4}, {"Pan": 5}, {"Melón": 3}]}, "J_Almuerzo": {"alimentos": [{"Pistachos": 5}, {"Mandarina": 5}]}, "J_Comida": {"alimentos": [{"Alubias": 5}, {"Patatas": 4}, {"Tomate": 3}, {"Uvas": 4}]}, "J_Merienda": {"alimentos": [{"Yogur": 4}, {"Avena": 2}, {"Pera": 2}]}, "J_Cena": {"alimentos": [{"Pavo": 5}, {"Boniato": 2}, {"Esparragos": 2}, {"Platano": 4}]},
+      "V_Desayuno": {"alimentos": [{"Leche": 1}, {"Avena": 2}, {"Platano": 4}]}, "V_Almuerzo": {"alimentos": [{"Pistachos": 5}, {"Platano": 4}]}, "V_Comida": {"alimentos": [{"Pollo": 4}, {"Arroz": 5}, {"Tomate": 3}, {"Fresas": 4}]}, "V_Merienda": {"alimentos": [{"Galletas": 4}, {"Fresas": 4}]}, "V_Cena": {"alimentos": [{"Salmón": 3}, {"Pasta": 1}, {"Aguacate": 1}, {"Pera": 2}]},
+      "S_Desayuno": {"alimentos": [{"Leche": 1}, {"Cereales": 3}, {"Platano": 4}]}, "S_Almuerzo": {"alimentos": [{"Almendras": 4}, {"Melón": 3}]}, "S_Comida": {"alimentos": [{"Cerdo": 4}, {"Pasta": 1}, {"Berenjena": 1}, {"Platano": 4}]}, "S_Merienda": {"alimentos": [{"Galletas": 4}, {"Uvas": 4}]}, "S_Cena": {"alimentos": [{"Huevos": 5}, {"Patatas": 4}, {"Zanahoria": 1}, {"Mandarina": 5}]},
+      "D_Desayuno": {"alimentos": [{"Yogur": 4}, {"Cereales": 3}, {"Melón": 3}]}, "D_Almuerzo": {"alimentos": [{"Pipas": 5}, {"Manzana": 5}]}, "D_Comida": {"alimentos": [{"Sardinas": 4}, {"Patatas": 4}, {"Lechuga": 2}, {"Sandía": 2}]}, "D_Merienda": {"alimentos": [{"Anacardos": 4}, {"Pera": 2}]}, "D_Cena": {"alimentos": [{"Pavo": 5}, {"Quinoa": 4}, {"Zanahoria": 1}, {"Naranja": 2}]}
+    },
+    "tabla_json": {
+      "L_Desayuno": "Leche (210g)\nCereales (90g)\nFresas (569g)", "L_Almuerzo": "Yogur (168g)\nAvena (70g)\nUvas (223g)", "L_Comida": "Ternera (130g)\nQuinoa (116g)\nPimientos (442g)\nPera (285g)", "L_Merienda": "Pistachos (26g)\nUvas (520g)", "L_Cena": "Huevos (114g)\nQuinoa (116g)\nJudias Verdes (427g)\nPera (285g)",
+      "M_Desayuno": "Yogur (224g)\nPan (131g)\nNaranja (488g)", "M_Almuerzo": "Galletas (58g)\nManzana (512g)", "M_Comida": "Salmón (94g)\nBoniato (423g)\nPuerro (305g)\nMelón (474g)", "M_Merienda": "Pipas (26g)\nPlatano (382g)", "M_Cena": "Huevos (114g)\nQuinoa (116g)\nCalabacín (753g)\nPlatano (136g)",
+      "X_Desayuno": "Huevos (91g)\nAvena (93g)\nMandarina (512g)", "X_Almuerzo": "Cacahuetes (27g)\nUvas (520g)", "X_Comida": "Boquerones (120g)\nPatatas (585g)\nAguacate (91g)\nPera (285g)", "X_Merienda": "Cacahuetes (27g)\nMandarina (897g)", "X_Cena": "Cerdo (109g)\nArroz (117g)\nEsparragos (534g)\nMelón (474g)",
+      "J_Desayuno": "Yogur (224g)\nPan (131g)\nMelón (759g)", "J_Almuerzo": "Pistachos (26g)\nMandarina (897g)", "J_Comida": "Alubias (52g)\nPatatas (585g)\nTomate (674g)\nUvas (186g)", "J_Merienda": "Yogur (168g)\nAvena (70g)\nPera (342g)", "J_Cena": "Pavo (163g)\nBoniato (423g)\nEsparragos (534g)\nPlatano (136g)",
+      "V_Desayuno": "Leche (210g)\nAvena (93g)\nPlatano (218g)", "V_Almuerzo": "Pistachos (26g)\nPlatano (382g)", "V_Comida": "Pollo (104g)\nArroz (117g)\nTomate (674g)\nFresas (356g)", "V_Merienda": "Galletas (58g)\nFresas (712g)", "V_Cena": "Salmón (94g)\nPasta (119g)\nAguacate (91g)\nPera (285g)",
+      "S_Desayuno": "Leche (210g)\nCereales (90g)\nPlatano (218g)", "S_Almuerzo": "Almendras (25g)\nMelón (1328g)", "S_Comida": "Cerdo (109g)\nPasta (119g)\nBerenjena (557g)\nPlatano (136g)", "S_Merienda": "Galletas (58g)\nUvas (371g)", "S_Cena": "Huevos (114g)\nPatatas (585g)\nZanahoria (346g)\nMandarina (320g)",
+      "D_Desayuno": "Yogur (224g)\nCereales (90g)\nMelón (759g)", "D_Almuerzo": "Pipas (26g)\nManzana (717g)", "D_Comida": "Sardinas (112g)\nPatatas (585g)\nLechuga (801g)\nSandía (457g)", "D_Merienda": "Anacardos (27g)\nPera (797g)", "D_Cena": "Pavo (163g)\nQuinoa (116g)\nZanahoria (346g)\nNaranja (305g)"
+    }
+  },
+  {
+    "perfil": "P6",
+    "email": "p6@test.com",
+    "objetivo": "ganar",
+    "alergias": "ninguna",
+    "gustos": {"Pollo": 4, "Huevos": 5, "Merluza": 5, "Salmón": 3, "Ternera": 2, "Sardinas": 4, "Boquerones": 1, "Bacalao": 2, "Pavo": 5, "Cerdo": 4, "Guisantes": 4, "Lentejas": 3, "Garbanzos": 2, "Alubias": 5, "Pan": 5, "Arroz": 5, "Pasta": 1, "Patatas": 4, "Quinoa": 4, "Boniato": 2, "Avena": 2, "Galletas": 4, "Cereales": 3, "Leche": 1, "Yogur": 4, "Queso": 2, "Tomate": 3, "Lechuga": 2, "Pimientos": 5, "Calabacín": 5, "Repollo": 2, "Zanahoria": 1, "Judias Verdes": 2, "Berenjena": 1, "Puerro": 3, "Esparragos": 2, "Aguacate": 1, "Nueces": 2, "Almendras": 4, "Pistachos": 5, "Cacahuetes": 1, "Anacardos": 4, "Pipas": 5, "Naranja": 2, "Platano": 4, "Manzana": 5, "Pera": 2, "Fresas": 4, "Uvas": 4, "Sandía": 2, "Melón": 3, "Mandarina": 5},
+    "gustos_promedio": 3.17,
+    "run": 3,
+    "nodos_generados": 35,
+    "num_alimentos_unicos": 41,
+    "alimentos_unicos": "",
+    "menu_json": {
+      "L_Desayuno": {"alimentos": [{"Huevos": 5}, {"Galletas": 4}, {"Sandía": 2}]}, "L_Almuerzo": {"alimentos": [{"Galletas": 4}, {"Fresas": 4}]}, "L_Comida": {"alimentos": [{"Boquerones": 1}, {"Quinoa": 4}, {"Repollo": 2}, {"Uvas": 4}]}, "L_Merienda": {"alimentos": [{"Pipas": 5}, {"Naranja": 2}]}, "L_Cena": {"alimentos": [{"Bacalao": 2}, {"Pasta": 1}, {"Repollo": 2}, {"Manzana": 5}]},
+      "M_Desayuno": {"alimentos": [{"Queso": 2}, {"Pan": 5}, {"Melón": 3}]}, "M_Almuerzo": {"alimentos": [{"Anacardos": 4}, {"Pera": 2}]}, "M_Comida": {"alimentos": [{"Garbanzos": 2}, {"Patatas": 4}, {"Pimientos": 5}, {"Sandía": 2}]}, "M_Merienda": {"alimentos": [{"Pipas": 5}, {"Uvas": 4}]}, "M_Cena": {"alimentos": [{"Boquerones": 1}, {"Patatas": 4}, {"Pimientos": 5}, {"Melón": 3}]},
+      "X_Desayuno": {"alimentos": [{"Yogur": 4}, {"Avena": 2}, {"Fresas": 4}]}, "X_Almuerzo": {"alimentos": [{"Almendras": 4}, {"Platano": 4}]}, "X_Comida": {"alimentos": [{"Boquerones": 1}, {"Quinoa": 4}, {"Zanahoria": 1}, {"Naranja": 2}]}, "X_Merienda": {"alimentos": [{"Yogur": 4}, {"Avena": 2}, {"Platano": 4}]}, "X_Cena": {"alimentos": [{"Ternera": 2}, {"Pasta": 1}, {"Tomate": 3}, {"Platano": 4}]},
+      "J_Desayuno": {"alimentos": [{"Yogur": 4}, {"Pan": 5}, {"Sandía": 2}]}, "J_Almuerzo": {"alimentos": [{"Nueces": 2}, {"Mandarina": 5}]}, "J_Comida": {"alimentos": [{"Salmón": 3}, {"Quinoa": 4}, {"Pimientos": 5}, {"Mandarina": 5}]}, "J_Merienda": {"alimentos": [{"Almendras": 4}, {"Melón": 3}]}, "J_Cena": {"alimentos": [{"Huevos": 5}, {"Quinoa": 4}, {"Puerro": 3}, {"Naranja": 2}]},
+      "V_Desayuno": {"alimentos": [{"Huevos": 5}, {"Cereales": 3}, {"Naranja": 2}]}, "V_Almuerzo": {"alimentos": [{"Galletas": 4}, {"Naranja": 2}]}, "V_Comida": {"alimentos": [{"Cerdo": 4}, {"Boniato": 2}, {"Zanahoria": 1}, {"Uvas": 4}]}, "V_Merienda": {"alimentos": [{"Pipas": 5}, {"Platano": 4}]}, "V_Cena": {"alimentos": [{"Cerdo": 4}, {"Arroz": 5}, {"Aguacate": 1}, {"Fresas": 4}]},
+      "S_Desayuno": {"alimentos": [{"Yogur": 4}, {"Avena": 2}, {"Pera": 2}]}, "S_Almuerzo": {"alimentos": [{"Pipas": 5}, {"Mandarina": 5}]}, "S_Comida": {"alimentos": [{"Salmón": 3}, {"Quinoa": 4}, {"Esparragos": 2}, {"Fresas": 4}]}, "S_Merienda": {"alimentos": [{"Almendras": 4}, {"Mandarina": 5}]}, "S_Cena": {"alimentos": [{"Huevos": 5}, {"Patatas": 4}, {"Lechuga": 2}, {"Mandarina": 5}]},
+      "D_Desayuno": {"alimentos": [{"Queso": 2}, {"Pan": 5}, {"Platano": 4}]}, "D_Almuerzo": {"alimentos": [{"Pistachos": 5}, {"Pera": 2}]}, "D_Comida": {"alimentos": [{"Merluza": 5}, {"Patatas": 4}, {"Aguacate": 1}, {"Melón": 3}]}, "D_Merienda": {"alimentos": [{"Yogur": 4}, {"Avena": 2}, {"Melón": 3}]}, "D_Cena": {"alimentos": [{"Huevos": 5}, {"Boniato": 2}, {"Zanahoria": 1}, {"Sandía": 2}]}
+    },
+    "tabla_json": {
+      "L_Desayuno": "Huevos (91g)\nGalletas (78g)\nSandía (732g)", "L_Almuerzo": "Galletas (58g)\nFresas (712g)", "L_Comida": "Boquerones (120g)\nQuinoa (116g)\nRepollo (457g)\nUvas (186g)", "L_Merienda": "Pipas (26g)\nNaranja (854g)", "L_Cena": "Bacalao (231g)\nPasta (119g)\nRepollo (457g)\nManzana (256g)",
+      "M_Desayuno": "Queso (36g)\nPan (131g)\nMelón (759g)", "M_Almuerzo": "Anacardos (27g)\nPera (797g)", "M_Comida": "Garbanzos (46g)\nPatatas (585g)\nPimientos (442g)\nSandía (457g)", "M_Merienda": "Pipas (26g)\nUvas (520g)", "M_Cena": "Boquerones (120g)\nPatatas (585g)\nPimientos (442g)\nMelón (474g)",
+      "X_Desayuno": "Yogur (224g)\nAvena (93g)\nFresas (569g)", "X_Almuerzo": "Almendras (25g)\nPlatano (382g)", "X_Comida": "Boquerones (120g)\nQuinoa (116g)\nZanahoria (346g)\nNaranja (305g)", "X_Merienda": "Yogur (168g)\nAvena (70g)\nPlatano (164g)", "X_Cena": "Ternera (130g)\nPasta (119g)\nTomate (674g)\nPlatano (136g)",
+      "J_Desayuno": "Yogur (224g)\nPan (131g)\nSandía (732g)", "J_Almuerzo": "Nueces (25g)\nMandarina (897g)", "J_Comida": "Salmón (94g)\nQuinoa (116g)\nPimientos (442g)\nMandarina (320g)", "J_Merienda": "Almendras (25g)\nMelón (1328g)", "J_Cena": "Huevos (114g)\nQuinoa (116g)\nPuerro (305g)\nNaranja (305g)",
+      "V_Desayuno": "Huevos (91g)\nCereales (90g)\nNaranja (488g)", "V_Almuerzo": "Galletas (58g)\nNaranja (610g)", "V_Comida": "Cerdo (109g)\nBoniato (423g)\nZanahoria (346g)\nUvas (186g)", "V_Merienda": "Pipas (26g)\nPlatano (382g)", "V_Cena": "Cerdo (109g)\nArroz (117g)\nAguacate (91g)\nFresas (356g)",
+      "S_Desayuno": "Yogur (224g)\nAvena (93g)\nPera (455g)", "S_Almuerzo": "Pipas (26g)\nMandarina (897g)", "S_Comida": "Salmón (94g)\nQuinoa (116g)\nEsparragos (534g)\nFresas (356g)", "S_Merienda": "Almendras (25g)\nMandarina (897g)", "S_Cena": "Huevos (114g)\nPatatas (585g)\nLechuga (801g)\nMandarina (320g)",
+      "D_Desayuno": "Queso (36g)\nPan (131g)\nPlatano (218g)", "D_Almuerzo": "Pistachos (26g)\nPera (797g)", "D_Comida": "Merluza (192g)\nPatatas (585g)\nAguacate (91g)\nMelón (474g)", "D_Merienda": "Yogur (168g)\nAvena (70g)\nMelón (569g)", "D_Cena": "Huevos (114g)\nBoniato (423g)\nZanahoria (346g)\nSandía (457g)"
+    }
+  },
+  {
+    "perfil": "P7",
+    "email": "p7@test.com",
+    "objetivo": "ganar",
+    "alergias": "HUE",
+    "gustos": {"Pollo": 3, "Merluza": 2, "Salmón": 5, "Ternera": 5, "Sardinas": 5, "Boquerones": 5, "Bacalao": 3, "Pavo": 3, "Cerdo": 3, "Guisantes": 2, "Lentejas": 2, "Garbanzos": 4, "Alubias": 4, "Pan": 1, "Arroz": 4, "Pasta": 1, "Patatas": 1, "Quinoa": 2, "Boniato": 1, "Avena": 5, "Galletas": 5, "Cereales": 1, "Leche": 3, "Yogur": 3, "Queso": 5, "Tomate": 1, "Lechuga": 3, "Pimientos": 3, "Calabacín": 4, "Repollo": 2, "Zanahoria": 2, "Judias Verdes": 1, "Berenjena": 2, "Puerro": 2, "Esparragos": 1, "Aguacate": 2, "Nueces": 4, "Almendras": 3, "Pistachos": 4, "Cacahuetes": 2, "Anacardos": 3, "Pipas": 5, "Naranja": 2, "Platano": 2, "Manzana": 4, "Pera": 1, "Fresas": 1, "Uvas": 1, "Sandía": 3, "Melón": 4, "Mandarina": 1},
+    "gustos_promedio": 2.76,
+    "run": 1,
+    "nodos_generados": 35,
+    "num_alimentos_unicos": 42,
+    "alimentos_unicos": "",
+    "menu_json": {
+      "L_Desayuno": {"alimentos": [{"Leche": 3}, {"Cereales": 1}, {"Platano": 2}]}, "L_Almuerzo": {"alimentos": [{"Galletas": 5}, {"Fresas": 1}]}, "L_Comida": {"alimentos": [{"Sardinas": 5}, {"Boniato": 1}, {"Pimientos": 3}, {"Manzana": 4}]}, "L_Merienda": {"alimentos": [{"Almendras": 3}, {"Fresas": 1}]}, "L_Cena": {"alimentos": [{"Sardinas": 5}, {"Patatas": 1}, {"Aguacate": 2}, {"Fresas": 1}]},
+      "M_Desayuno": {"alimentos": [{"Yogur": 3}, {"Avena": 5}, {"Fresas": 1}]}, "M_Almuerzo": {"alimentos": [{"Yogur": 3}, {"Avena": 5}, {"Pera": 1}]}, "M_Comida": {"alimentos": [{"Garbanzos": 4}, {"Patatas": 1}, {"Repollo": 2}, {"Uvas": 1}]}, "M_Merienda": {"alimentos": [{"Queso": 5}, {"Pan": 1}, {"Platano": 2}]}, "M_Cena": {"alimentos": [{"Pollo": 3}, {"Quinoa": 2}, {"Esparragos": 1}, {"Manzana": 4}]},
+      "X_Desayuno": {"alimentos": [{"Yogur": 3}, {"Avena": 5}, {"Uvas": 1}]}, "X_Almuerzo": {"alimentos": [{"Yogur": 3}, {"Pan": 1}, {"Fresas": 1}]}, "X_Comida": {"alimentos": [{"Salmón": 5}, {"Boniato": 1}, {"Esparragos": 1}, {"Sandía": 3}]}, "X_Merienda": {"alimentos": [{"Anacardos": 3}, {"Mandarina": 1}]}, "X_Cena": {"alimentos": [{"Salmón": 5}, {"Patatas": 1}, {"Calabacín": 4}, {"Melón": 4}]},
+      "J_Desayuno": {"alimentos": [{"Yogur": 3}, {"Avena": 5}, {"Naranja": 2}]}, "J_Almuerzo": {"alimentos": [{"Nueces": 4}, {"Fresas": 1}]}, "J_Comida": {"alimentos": [{"Bacalao": 3}, {"Pasta": 1}, {"Repollo": 2}, {"Platano": 2}]}, "J_Merienda": {"alimentos": [{"Nueces": 4}, {"Melón": 4}]}, "J_Cena": {"alimentos": [{"Alubias": 4}, {"Arroz": 4}, {"Puerro": 2}, {"Fresas": 1}]},
+      "V_Desayuno": {"alimentos": [{"Queso": 5}, {"Pan": 1}, {"Naranja": 2}]}, "V_Almuerzo": {"alimentos": [{"Pipas": 5}, {"Uvas": 1}]}, "V_Comida": {"alimentos": [{"Merluza": 2}, {"Quinoa": 2}, {"Esparragos": 1}, {"Manzana": 4}]}, "V_Merienda": {"alimentos": [{"Queso": 5}, {"Pan": 1}, {"Pera": 1}]}, "V_Cena": {"alimentos": [{"Cerdo": 3}, {"Pasta": 1}, {"Aguacate": 2}, {"Naranja": 2}]},
+      "S_Desayuno": {"alimentos": [{"Queso": 5}, {"Pan": 1}, {"Pera": 1}]}, "S_Almuerzo": {"alimentos": [{"Galletas": 5}, {"Pera": 1}]}, "S_Comida": {"alimentos": [{"Bacalao": 3}, {"Arroz": 4}, {"Esparragos": 1}, {"Fresas": 1}]}, "S_Merienda": {"alimentos": [{"Cacahuetes": 2}, {"Manzana": 4}]}, "S_Cena": {"alimentos": [{"Salmón": 5}, {"Patatas": 1}, {"Pimientos": 3}, {"Uvas": 1}]},
+      "D_Desayuno": {"alimentos": [{"Leche": 3}, {"Avena": 5}, {"Manzana": 4}]}, "D_Almuerzo": {"alimentos": [{"Galletas": 5}, {"Manzana": 4}]}, "D_Comida": {"alimentos": [{"Garbanzos": 4}, {"Patatas": 1}, {"Berenjena": 2}, {"Naranja": 2}]}, "D_Merienda": {"alimentos": [{"Pipas": 5}, {"Manzana": 4}]}, "D_Cena": {"alimentos": [{"Cerdo": 3}, {"Pasta": 1}, {"Lechuga": 3}, {"Pera": 1}]}
+    },
+    "tabla_json": {
+      "L_Desayuno": "Leche (126g)\nCereales (54g)\nPlatano (131g)", "L_Almuerzo": "Galletas (35g)\nFresas (427g)", "L_Comida": "Sardinas (67g)\nBoniato (253g)\nPimientos (265g)\nManzana (154g)", "L_Merienda": "Almendras (15g)\nFresas (597g)", "L_Cena": "Sardinas (67g)\nPatatas (351g)\nAguacate (54g)\nFresas (213g)",
+      "M_Desayuno": "Yogur (134g)\nAvena (56g)\nFresas (341g)", "M_Almuerzo": "Yogur (101g)\nAvena (42g)\nPera (205g)", "M_Comida": "Garbanzos (27g)\nPatatas (351g)\nRepollo (274g)\nUvas (111g)", "M_Merienda": "Queso (16g)\nPan (59g)\nPlatano (98g)", "M_Cena": "Pollo (62g)\nQuinoa (70g)\nEsparragos (320g)\nManzana (154g)",
+      "X_Desayuno": "Yogur (134g)\nAvena (56g)\nUvas (178g)", "X_Almuerzo": "Yogur (101g)\nPan (59g)\nFresas (256g)", "X_Comida": "Salmón (56g)\nBoniato (253g)\nEsparragos (320g)\nSandía (274g)", "X_Merienda": "Anacardos (16g)\nMandarina (538g)", "X_Cena": "Salmón (56g)\nPatatas (351g)\nCalabacín (452g)\nMelón (284g)",
+      "J_Desayuno": "Yogur (134g)\nAvena (56g)\nNaranja (293g)", "J_Almuerzo": "Nueces (15g)\nFresas (597g)", "J_Comida": "Bacalao (138g)\nPasta (71g)\nRepollo (274g)\nPlatano (82g)", "J_Merienda": "Nueces (15g)\nMelón (797g)", "J_Cena": "Alubias (31g)\nArroz (70g)\nPuerro (183g)\nFresas (213g)",
+      "V_Desayuno": "Queso (22g)\nPan (78g)\nNaranja (293g)", "V_Almuerzo": "Pipas (16g)\nUvas (312g)", "V_Comida": "Merluza (115g)\nQuinoa (70g)\nEsparragos (320g)\nManzana (154g)", "V_Merienda": "Queso (16g)\nPan (59g)\nPera (205g)", "V_Cena": "Cerdo (66g)\nPasta (71g)\nAguacate (54g)\nNaranja (183g)",
+      "S_Desayuno": "Queso (22g)\nPan (78g)\nPera (273g)", "S_Almuerzo": "Galletas (35g)\nPera (341g)", "S_Comida": "Bacalao (138g)\nArroz (70g)\nEsparragos (320g)\nFresas (213g)", "S_Merienda": "Cacahuetes (16g)\nManzana (430g)", "S_Cena": "Salmón (56g)\nPatatas (351g)\nPimientos (265g)\nUvas (111g)",
+      "D_Desayuno": "Leche (126g)\nAvena (56g)\nManzana (246g)", "D_Almuerzo": "Galletas (35g)\nManzana (307g)", "D_Comida": "Garbanzos (27g)\nPatatas (351g)\nBerenjena (334g)\nNaranja (183g)", "D_Merienda": "Pipas (16g)\nManzana (430g)", "D_Cena": "Cerdo (66g)\nPasta (71g)\nLechuga (480g)\nPera (171g)"
+    }
+  },
+  {
+    "perfil": "P7",
+    "email": "p7@test.com",
+    "objetivo": "ganar",
+    "alergias": "HUE",
+    "gustos": {"Pollo": 3, "Merluza": 2, "Salmón": 5, "Ternera": 5, "Sardinas": 5, "Boquerones": 5, "Bacalao": 3, "Pavo": 3, "Cerdo": 3, "Guisantes": 2, "Lentejas": 2, "Garbanzos": 4, "Alubias": 4, "Pan": 1, "Arroz": 4, "Pasta": 1, "Patatas": 1, "Quinoa": 2, "Boniato": 1, "Avena": 5, "Galletas": 5, "Cereales": 1, "Leche": 3, "Yogur": 3, "Queso": 5, "Tomate": 1, "Lechuga": 3, "Pimientos": 3, "Calabacín": 4, "Repollo": 2, "Zanahoria": 2, "Judias Verdes": 1, "Berenjena": 2, "Puerro": 2, "Esparragos": 1, "Aguacate": 2, "Nueces": 4, "Almendras": 3, "Pistachos": 4, "Cacahuetes": 2, "Anacardos": 3, "Pipas": 5, "Naranja": 2, "Platano": 2, "Manzana": 4, "Pera": 1, "Fresas": 1, "Uvas": 1, "Sandía": 3, "Melón": 4, "Mandarina": 1},
+    "gustos_promedio": 2.76,
+    "run": 2,
+    "nodos_generados": 35,
+    "num_alimentos_unicos": 42,
+    "alimentos_unicos": "",
+    "menu_json": {
+      "L_Desayuno": {"alimentos": [{"Queso": 5}, {"Pan": 1}, {"Manzana": 4}]}, "L_Almuerzo": {"alimentos": [{"Anacardos": 3}, {"Fresas": 1}]}, "L_Comida": {"alimentos": [{"Pollo": 3}, {"Quinoa": 2}, {"Repollo": 2}, {"Sandía": 3}]}, "L_Merienda": {"alimentos": [{"Galletas": 5}, {"Mandarina": 1}]}, "L_Cena": {"alimentos": [{"Cerdo": 3}, {"Boniato": 1}, {"Lechuga": 3}, {"Sandía": 3}]},
+      "M_Desayuno": {"alimentos": [{"Queso": 5}, {"Pan": 1}, {"Sandía": 3}]}, "M_Almuerzo": {"alimentos": [{"Yogur": 3}, {"Cereales": 1}, {"Uvas": 1}]}, "M_Comida": {"alimentos": [{"Boquerones": 5}, {"Boniato": 1}, {"Aguacate": 2}, {"Uvas": 1}]}, "M_Merienda": {"alimentos": [{"Anacardos": 3}, {"Naranja": 2}]}, "M_Cena": {"alimentos": [{"Guisantes": 2}, {"Patatas": 1}, {"Tomate": 1}, {"Melón": 4}]},
+      "X_Desayuno": {"alimentos": [{"Leche": 3}, {"Avena": 5}, {"Fresas": 1}]}, "X_Almuerzo": {"alimentos": [{"Yogur": 3}, {"Cereales": 1}, {"Platano": 2}]}, "X_Comida": {"alimentos": [{"Pavo": 3}, {"Pasta": 1}, {"Lechuga": 3}, {"Sandía": 3}]}, "X_Merienda": {"alimentos": [{"Yogur": 3}, {"Galletas": 5}, {"Platano": 2}]}, "X_Cena": {"alimentos": [{"Bacalao": 3}, {"Pasta": 1}, {"Aguacate": 2}, {"Fresas": 1}]},
+      "J_Desayuno": {"alimentos": [{"Leche": 3}, {"Pan": 1}, {"Manzana": 4}]}, "J_Almuerzo": {"alimentos": [{"Queso": 5}, {"Pan": 1}, {"Naranja": 2}]}, "J_Comida": {"alimentos": [{"Salmón": 5}, {"Patatas": 1}, {"Calabacín": 4}, {"Platano": 2}]}, "J_Merienda": {"alimentos": [{"Galletas": 5}, {"Pera": 1}]}, "J_Cena": {"alimentos": [{"Bacalao": 3}, {"Pasta": 1}, {"Aguacate": 2}, {"Melón": 4}]},
+      "V_Desayuno": {"alimentos": [{"Leche": 3}, {"Galletas": 5}, {"Platano": 2}]}, "V_Almuerzo": {"alimentos": [{"Cacahuetes": 2}, {"Mandarina": 1}]}, "V_Comida": {"alimentos": [{"Sardinas": 5}, {"Arroz": 4}, {"Pimientos": 3}, {"Naranja": 2}]}, "V_Merienda": {"alimentos": [{"Queso": 5}, {"Pan": 1}, {"Uvas": 1}]}, "V_Cena": {"alimentos": [{"Guisantes": 2}, {"Pasta": 1}, {"Berenjena": 2}, {"Platano": 2}]},
+      "S_Desayuno": {"alimentos": [{"Leche": 3}, {"Cereales": 1}, {"Naranja": 2}]}, "S_Almuerzo": {"alimentos": [{"Queso": 5}, {"Pan": 1}, {"Melón": 4}]}, "S_Comida": {"alimentos": [{"Pavo": 3}, {"Pasta": 1}, {"Judias Verdes": 1}, {"Platano": 2}]}, "S_Merienda": {"alimentos": [{"Queso": 5}, {"Pan": 1}, {"Fresas": 1}]}, "S_Cena": {"alimentos": [{"Ternera": 5}, {"Patatas": 1}, {"Berenjena": 2}, {"Sandía": 3}]},
+      "D_Desayuno": {"alimentos": [{"Yogur": 3}, {"Pan": 1}, {"Fresas": 1}]}, "D_Almuerzo": {"alimentos": [{"Nueces": 4}, {"Sandía": 3}]}, "D_Comida": {"alimentos": [{"Garbanzos": 4}, {"Patatas": 1}, {"Repollo": 2}, {"Mandarina": 1}]}, "D_Merienda": {"alimentos": [{"Anacardos": 3}, {"Melón": 4}]}, "D_Cena": {"alimentos": [{"Cerdo": 3}, {"Pasta": 1}, {"Aguacate": 2}, {"Fresas": 1}]}
+    },
+    "tabla_json": {
+      "L_Desayuno": "Queso (22g)\nPan (78g)\nManzana (246g)", "L_Almuerzo": "Anacardos (16g)\nFresas (597g)", "L_Comida": "Pollo (62g)\nQuinoa (70g)\nRepollo (274g)\nSandía (274g)", "L_Merienda": "Galletas (35g)\nMandarina (384g)", "L_Cena": "Cerdo (66g)\nBoniato (253g)\nLechuga (480g)\nSandía (274g)",
+      "M_Desayuno": "Queso (22g)\nPan (78g)\nSandía (439g)", "M_Almuerzo": "Yogur (101g)\nCereales (41g)\nUvas (134g)", "M_Comida": "Boquerones (72g)\nBoniato (253g)\nAguacate (54g)\nUvas (111g)", "M_Merienda": "Anacardos (16g)\nNaranja (512g)", "M_Cena": "Guisantes (126g)\nPatatas (351g)\nTomate (404g)\nMelón (284g)",
+      "X_Desayuno": "Leche (126g)\nAvena (56g)\nFresas (341g)", "X_Almuerzo": "Yogur (101g)\nCereales (41g)\nPlatano (98g)", "X_Comida": "Pavo (98g)\nPasta (71g)\nLechuga (480g)\nSandía (274g)", "X_Merienda": "Yogur (101g)\nGalletas (35g)\nPlatano (98g)", "X_Cena": "Bacalao (138g)\nPasta (71g)\nAguacate (54g)\nFresas (213g)",
+      "J_Desayuno": "Leche (126g)\nPan (78g)\nManzana (246g)", "J_Almuerzo": "Queso (16g)\nPan (59g)\nNaranja (219g)", "J_Comida": "Salmón (56g)\nPatatas (351g)\nCalabacín (452g)\nPlatano (82g)", "J_Merienda": "Galletas (35g)\nPera (341g)", "J_Cena": "Bacalao (138g)\nPasta (71g)\nAguacate (54g)\nMelón (284g)",
+      "V_Desayuno": "Leche (126g)\nGalletas (47g)\nPlatano (131g)", "V_Almuerzo": "Cacahuetes (16g)\nMandarina (538g)", "V_Comida": "Sardinas (67g)\nArroz (70g)\nPimientos (265g)\nNaranja (183g)", "V_Merienda": "Queso (16g)\nPan (59g)\nUvas (134g)", "V_Cena": "Guisantes (126g)\nPasta (71g)\nBerenjena (334g)\nPlatano (82g)",
+      "S_Desayuno": "Leche (126g)\nCereales (54g)\nNaranja (293g)", "S_Almuerzo": "Queso (16g)\nPan (59g)\nMelón (341g)", "S_Comida": "Pavo (98g)\nPasta (71g)\nJudias Verdes (256g)\nPlatano (82g)", "S_Merienda": "Queso (16g)\nPan (59g)\nFresas (256g)", "S_Cena": "Ternera (78g)\nPatatas (351g)\nBerenjena (334g)\nSandía (274g)",
+      "D_Desayuno": "Yogur (134g)\nPan (78g)\nFresas (341g)", "D_Almuerzo": "Nueces (15g)\nSandía (768g)", "D_Comida": "Garbanzos (27g)\nPatatas (351g)\nRepollo (274g)\nMandarina (192g)", "D_Merienda": "Anacardos (16g)\nMelón (797g)", "D_Cena": "Cerdo (66g)\nPasta (71g)\nAguacate (54g)\nFresas (213g)"
+    }
+  },
+  {
+    "perfil": "P7",
+    "email": "p7@test.com",
+    "objetivo": "ganar",
+    "alergias": "HUE",
+    "gustos": {"Pollo": 3, "Merluza": 2, "Salmón": 5, "Ternera": 5, "Sardinas": 5, "Boquerones": 5, "Bacalao": 3, "Pavo": 3, "Cerdo": 3, "Guisantes": 2, "Lentejas": 2, "Garbanzos": 4, "Alubias": 4, "Pan": 1, "Arroz": 4, "Pasta": 1, "Patatas": 1, "Quinoa": 2, "Boniato": 1, "Avena": 5, "Galletas": 5, "Cereales": 1, "Leche": 3, "Yogur": 3, "Queso": 5, "Tomate": 1, "Lechuga": 3, "Pimientos": 3, "Calabacín": 4, "Repollo": 2, "Zanahoria": 2, "Judias Verdes": 1, "Berenjena": 2, "Puerro": 2, "Esparragos": 1, "Aguacate": 2, "Nueces": 4, "Almendras": 3, "Pistachos": 4, "Cacahuetes": 2, "Anacardos": 3, "Pipas": 5, "Naranja": 2, "Platano": 2, "Manzana": 4, "Pera": 1, "Fresas": 1, "Uvas": 1, "Sandía": 3, "Melón": 4, "Mandarina": 1},
+    "gustos_promedio": 2.76,
+    "run": 3,
+    "nodos_generados": 35,
+    "num_alimentos_unicos": 41,
+    "alimentos_unicos": "",
+    "menu_json": {
+      "L_Desayuno": {"alimentos": [{"Leche": 3}, {"Galletas": 5}, {"Uvas": 1}]}, "L_Almuerzo": {"alimentos": [{"Galletas": 5}, {"Uvas": 1}]}, "L_Comida": {"alimentos": [{"Bacalao": 3}, {"Boniato": 1}, {"Puerro": 2}, {"Manzana": 4}]}, "L_Merienda": {"alimentos": [{"Pipas": 5}, {"Uvas": 1}]}, "L_Cena": {"alimentos": [{"Merluza": 2}, {"Boniato": 1}, {"Pimientos": 3}, {"Platano": 2}]},
+      "M_Desayuno": {"alimentos": [{"Yogur": 3}, {"Galletas": 5}, {"Sandía": 3}]}, "M_Almuerzo": {"alimentos": [{"Nueces": 4}, {"Uvas": 1}]}, "M_Comida": {"alimentos": [{"Pavo": 3}, {"Arroz": 4}, {"Pimientos": 3}, {"Naranja": 2}]}, "M_Merienda": {"alimentos": [{"Cacahuetes": 2}, {"Pera": 1}]}, "M_Cena": {"alimentos": [{"Boquerones": 5}, {"Arroz": 4}, {"Puerro": 2}, {"Platano": 2}]},
+      "X_Desayuno": {"alimentos": [{"Leche": 3}, {"Pan": 1}, {"Melón": 4}]}, "X_Almuerzo": {"alimentos": [{"Pistachos": 4}, {"Melón": 4}]}, "X_Comida": {"alimentos": [{"Merluza": 2}, {"Arroz": 4}, {"Tomate": 1}, {"Melón": 4}]}, "X_Merienda": {"alimentos": [{"Yogur": 3}, {"Pan": 1}, {"Platano": 2}]}, "X_Cena": {"alimentos": [{"Sardinas": 5}, {"Arroz": 4}, {"Calabacín": 4}, {"Uvas": 1}]},
+      "J_Desayuno": {"alimentos": [{"Queso": 5}, {"Pan": 1}, {"Fresas": 1}]}, "J_Almuerzo": {"alimentos": [{"Yogur": 3}, {"Cereales": 1}, {"Pera": 1}]}, "J_Comida": {"alimentos": [{"Salmón": 5}, {"Pasta": 1}, {"Pimientos": 3}, {"Manzana": 4}]}, "J_Merienda": {"alimentos": [{"Pistachos": 4}, {"Naranja": 2}]}, "J_Cena": {"alimentos": [{"Pollo": 3}, {"Arroz": 4}, {"Judias Verdes": 1}, {"Naranja": 2}]},
+      "V_Desayuno": {"alimentos": [{"Leche": 3}, {"Avena": 5}, {"Fresas": 1}]}, "V_Almuerzo": {"alimentos": [{"Nueces": 4}, {"Uvas": 1}]}, "V_Comida": {"alimentos": [{"Boquerones": 5}, {"Quinoa": 2}, {"Puerro": 2}, {"Naranja": 2}]}, "V_Merienda": {"alimentos": [{"Anacardos": 3}, {"Melón": 4}]}, "V_Cena": {"alimentos": [{"Salmón": 5}, {"Quinoa": 2}, {"Aguacate": 2}, {"Platano": 2}]},
+      "S_Desayuno": {"alimentos": [{"Queso": 5}, {"Pan": 1}, {"Sandía": 3}]}, "S_Almuerzo": {"alimentos": [{"Yogur": 3}, {"Avena": 5}, {"Pera": 1}]}, "S_Comida": {"alimentos": [{"Sardinas": 5}, {"Pasta": 1}, {"Zanahoria": 2}, {"Platano": 2}]}, "S_Merienda": {"alimentos": [{"Anacardos": 3}, {"Uvas": 1}]}, "S_Cena": {"alimentos": [{"Guisantes": 2}, {"Pasta": 1}, {"Zanahoria": 2}, {"Pera": 1}]},
+      "D_Desayuno": {"alimentos": [{"Leche": 3}, {"Cereales": 1}, {"Fresas": 1}]}, "D_Almuerzo": {"alimentos": [{"Cacahuetes": 2}, {"Mandarina": 1}]}, "D_Comida": {"alimentos": [{"Lentejas": 2}, {"Arroz": 4}, {"Calabacín": 4}, {"Uvas": 1}]}, "D_Merienda": {"alimentos": [{"Anacardos": 3}, {"Sandía": 3}]}, "D_Cena": {"alimentos": [{"Lentejas": 2}, {"Arroz": 4}, {"Puerro": 2}, {"Melón": 4}]}
+    },
+    "tabla_json": {
+      "L_Desayuno": "Leche (126g)\nGalletas (47g)\nUvas (178g)", "L_Almuerzo": "Galletas (35g)\nUvas (223g)", "L_Comida": "Bacalao (138g)\nBoniato (253g)\nPuerro (183g)\nManzana (154g)", "L_Merienda": "Pipas (16g)\nUvas (312g)", "L_Cena": "Merluza (115g)\nBoniato (253g)\nPimientos (265g)\nPlatano (82g)",
+      "M_Desayuno": "Yogur (134g)\nGalletas (47g)\nSandía (439g)", "M_Almuerzo": "Nueces (15g)\nUvas (312g)", "M_Comida": "Pavo (98g)\nArroz (70g)\nPimientos (265g)\nNaranja (183g)", "M_Merienda": "Cacahuetes (16g)\nPera (478g)", "M_Cena": "Boquerones (72g)\nArroz (70g)\nPuerro (183g)\nPlatano (82g)",
+      "X_Desayuno": "Leche (126g)\nPan (78g)\nMelón (455g)", "X_Almuerzo": "Pistachos (16g)\nMelón (797g)", "X_Comida": "Merluza (115g)\nArroz (70g)\nTomate (404g)\nMelón (284g)", "X_Merienda": "Yogur (101g)\nPan (59g)\nPlatano (98g)", "X_Cena": "Sardinas (67g)\nArroz (70g)\nCalabacín (452g)\nUvas (111g)",
+      "J_Desayuno": "Queso (22g)\nPan (78g)\nFresas (341g)", "J_Almuerzo": "Yogur (101g)\nCereales (41g)\nPera (205g)", "J_Comida": "Salmón (56g)\nPasta (71g)\nPimientos (265g)\nManzana (154g)", "J_Merienda": "Pistachos (16g)\nNaranja (512g)", "J_Cena": "Pollo (62g)\nArroz (70g)\nJudias Verdes (256g)\nNaranja (183g)",
+      "V_Desayuno": "Leche (126g)\nAvena (56g)\nFresas (341g)", "V_Almuerzo": "Nueces (15g)\nUvas (312g)", "V_Comida": "Boquerones (72g)\nQuinoa (70g)\nPuerro (183g)\nNaranja (183g)", "V_Merienda": "Anacardos (16g)\nMelón (797g)", "V_Cena": "Salmón (56g)\nQuinoa (70g)\nAguacate (54g)\nPlatano (82g)",
+      "S_Desayuno": "Queso (22g)\nPan (78g)\nSandía (439g)", "S_Almuerzo": "Yogur (101g)\nAvena (42g)\nPera (205g)", "S_Comida": "Sardinas (67g)\nPasta (71g)\nZanahoria (208g)\nPlatano (82g)", "S_Merienda": "Anacardos (16g)\nUvas (312g)", "S_Cena": "Guisantes (126g)\nPasta (71g)\nZanahoria (208g)\nPera (171g)",
+      "D_Desayuno": "Leche (126g)\nCereales (54g)\nFresas (341g)", "D_Almuerzo": "Cacahuetes (16g)\nMandarina (538g)", "D_Comida": "Lentejas (29g)\nArroz (70g)\nCalabacín (452g)\nUvas (111g)", "D_Merienda": "Anacardos (16g)\nSandía (768g)", "D_Cena": "Lentejas (29g)\nArroz (70g)\nPuerro (183g)\nMelón (284g)"
+    }
+  },
+  {
+    "perfil": "P8",
+    "email": "p8@test.com",
+    "objetivo": "ganar",
+    "alergias": "ninguna",
+    "gustos": {"Pollo": 4, "Huevos": 4, "Merluza": 1, "Salmón": 3, "Ternera": 3, "Sardinas": 5, "Boquerones": 4, "Bacalao": 4, "Pavo": 5, "Cerdo": 1, "Guisantes": 5, "Lentejas": 1, "Garbanzos": 3, "Alubias": 4, "Pan": 3, "Arroz": 1, "Pasta": 2, "Patatas": 4, "Quinoa": 1, "Boniato": 5, "Avena": 3, "Galletas": 5, "Cereales": 3, "Leche": 2, "Yogur": 3, "Queso": 5, "Tomate": 3, "Lechuga": 5, "Pimientos": 3, "Calabacín": 5, "Repollo": 1, "Zanahoria": 4, "Judias Verdes": 2, "Berenjena": 3, "Puerro": 5, "Esparragos": 4, "Aguacate": 2, "Nueces": 1, "Almendras": 4, "Pistachos": 3, "Cacahuetes": 4, "Anacardos": 5, "Pipas": 4, "Naranja": 3, "Platano": 2, "Manzana": 1, "Pera": 5, "Fresas": 2, "Uvas": 5, "Sandía": 2, "Melón": 2, "Mandarina": 2},
+    "gustos_promedio": 3.19,
+    "run": 1,
+    "nodos_generados": 35,
+    "num_alimentos_unicos": 43,
+    "alimentos_unicos": "",
+    "menu_json": {
+      "L_Desayuno": {"alimentos": [{"Yogur": 3}, {"Pan": 3}, {"Manzana": 1}]}, "L_Almuerzo": {"alimentos": [{"Anacardos": 5}, {"Fresas": 2}]}, "L_Comida": {"alimentos": [{"Pollo": 4}, {"Pasta": 2}, {"Calabacín": 5}, {"Sandía": 2}]}, "L_Merienda": {"alimentos": [{"Galletas": 5}, {"Manzana": 1}]}, "L_Cena": {"alimentos": [{"Pollo": 4}, {"Arroz": 1}, {"Pimientos": 3}, {"Sandía": 2}]},
+      "M_Desayuno": {"alimentos": [{"Huevos": 4}, {"Galletas": 5}, {"Naranja": 3}]}, "M_Almuerzo": {"alimentos": [{"Cacahuetes": 4}, {"Manzana": 1}]}, "M_Comida": {"alimentos": [{"Alubias": 4}, {"Patatas": 4}, {"Calabacín": 5}, {"Naranja": 3}]}, "M_Merienda": {"alimentos": [{"Queso": 5}, {"Pan": 3}, {"Uvas": 5}]}, "M_Cena": {"alimentos": [{"Boquerones": 4}, {"Patatas": 4}, {"Zanahoria": 4}, {"Melón": 2}]},
+      "X_Desayuno": {"alimentos": [{"Leche": 2}, {"Galletas": 5}, {"Sandía": 2}]}, "X_Almuerzo": {"alimentos": [{"Pistachos": 3}, {"Fresas": 2}]}, "X_Comida": {"alimentos": [{"Lentejas": 1}, {"Patatas": 4}, {"Esparragos": 4}, {"Sandía": 2}]}, "X_Merienda": {"alimentos": [{"Yogur": 3}, {"Galletas": 5}, {"Mandarina": 2}]}, "X_Cena": {"alimentos": [{"Bacalao": 4}, {"Boniato": 5}, {"Pimientos": 3}, {"Pera": 5}]},
+      "J_Desayuno": {"alimentos": [{"Leche": 2}, {"Pan": 3}, {"Manzana": 1}]}, "J_Almuerzo": {"alimentos": [{"Anacardos": 5}, {"Platano": 2}]}, "J_Comida": {"alimentos": [{"Cerdo": 1}, {"Patatas": 4}, {"Puerro": 5}, {"Melón": 2}]}, "J_Merienda": {"alimentos": [{"Yogur": 3}, {"Cereales": 3}, {"Melón": 2}]}, "J_Cena": {"alimentos": [{"Huevos": 4}, {"Patatas": 4}, {"Tomate": 3}, {"Fresas": 2}]},
+      "V_Desayuno": {"alimentos": [{"Queso": 5}, {"Pan": 3}, {"Manzana": 1}]}, "V_Almuerzo": {"alimentos": [{"Yogur": 3}, {"Galletas": 5}, {"Mandarina": 2}]}, "V_Comida": {"alimentos": [{"Pollo": 4}, {"Boniato": 5}, {"Lechuga": 5}, {"Pera": 5}]}, "V_Merienda": {"alimentos": [{"Anacardos": 5}, {"Pera": 5}]}, "V_Cena": {"alimentos": [{"Sardinas": 5}, {"Quinoa": 1}, {"Esparragos": 4}, {"Platano": 2}]},
+      "S_Desayuno": {"alimentos": [{"Leche": 2}, {"Cereales": 3}, {"Manzana": 1}]}, "S_Almuerzo": {"alimentos": [{"Pistachos": 3}, {"Pera": 5}]}, "S_Comida": {"alimentos": [{"Garbanzos": 3}, {"Pasta": 2}, {"Lechuga": 5}, {"Mandarina": 2}]}, "S_Merienda": {"alimentos": [{"Cacahuetes": 4}, {"Melón": 2}]}, "S_Cena": {"alimentos": [{"Pollo": 4}, {"Boniato": 5}, {"Judias Verdes": 2}, {"Platano": 2}]},
+      "D_Desayuno": {"alimentos": [{"Huevos": 4}, {"Cereales": 3}, {"Platano": 2}]}, "D_Almuerzo": {"alimentos": [{"Almendras": 4}, {"Naranja": 3}]}, "D_Comida": {"alimentos": [{"Guisantes": 5}, {"Arroz": 1}, {"Lechuga": 5}, {"Platano": 2}]}, "D_Merienda": {"alimentos": [{"Nueces": 1}, {"Pera": 5}]}, "D_Cena": {"alimentos": [{"Huevos": 4}, {"Boniato": 5}, {"Calabacín": 5}, {"Fresas": 2}]}
+    },
+    "tabla_json": {
+      "L_Desayuno": "Yogur (146g)\nPan (85g)\nManzana (267g)", "L_Almuerzo": "Anacardos (17g)\nFresas (648g)", "L_Comida": "Pollo (67g)\nPasta (77g)\nCalabacín (490g)\nSandía (298g)", "L_Merienda": "Galletas (38g)\nManzana (334g)", "L_Cena": "Pollo (67g)\nArroz (76g)\nPimientos (288g)\nSandía (298g)",
+      "M_Desayuno": "Huevos (59g)\nGalletas (51g)\nNaranja (318g)", "M_Almuerzo": "Cacahuetes (18g)\nManzana (467g)", "M_Comida": "Alubias (34g)\nPatatas (381g)\nCalabacín (490g)\nNaranja (199g)", "M_Merienda": "Queso (18g)\nPan (64g)\nUvas (145g)", "M_Cena": "Boquerones (78g)\nPatatas (381g)\nZanahoria (225g)\nMelón (309g)",
+      "X_Desayuno": "Leche (137g)\nGalletas (51g)\nSandía (476g)", "X_Almuerzo": "Pistachos (17g)\nFresas (648g)", "X_Comida": "Lentejas (32g)\nPatatas (381g)\nEsparragos (347g)\nSandía (298g)", "X_Merienda": "Yogur (109g)\nGalletas (38g)\nMandarina (250g)", "X_Cena": "Bacalao (150g)\nBoniato (275g)\nPimientos (288g)\nPera (185g)",
+      "J_Desayuno": "Leche (137g)\nPan (85g)\nManzana (267g)", "J_Almuerzo": "Anacardos (17g)\nPlatano (248g)", "J_Comida": "Cerdo (71g)\nPatatas (381g)\nPuerro (199g)\nMelón (309g)", "J_Merienda": "Yogur (109g)\nCereales (44g)\nMelón (371g)", "J_Cena": "Huevos (74g)\nPatatas (381g)\nTomate (439g)\nFresas (232g)",
+      "V_Desayuno": "Queso (23g)\nPan (85g)\nManzana (267g)", "V_Almuerzo": "Yogur (109g)\nGalletas (38g)\nMandarina (250g)", "V_Comida": "Pollo (67g)\nBoniato (275g)\nLechuga (521g)\nPera (185g)", "V_Merienda": "Anacardos (17g)\nPera (519g)", "V_Cena": "Sardinas (73g)\nQuinoa (76g)\nEsparragos (347g)\nPlatano (89g)",
+      "S_Desayuno": "Leche (137g)\nCereales (59g)\nManzana (267g)", "S_Almuerzo": "Pistachos (17g)\nPera (519g)", "S_Comida": "Garbanzos (30g)\nPasta (77g)\nLechuga (521g)\nMandarina (208g)", "S_Merienda": "Cacahuetes (18g)\nMelón (865g)", "S_Cena": "Pollo (67g)\nBoniato (275g)\nJudias Verdes (278g)\nPlatano (89g)",
+      "D_Desayuno": "Huevos (59g)\nCereales (59g)\nPlatano (142g)", "D_Almuerzo": "Almendras (17g)\nNaranja (556g)", "D_Comida": "Guisantes (137g)\nArroz (76g)\nLechuga (521g)\nPlatano (89g)", "D_Merienda": "Nueces (16g)\nPera (519g)", "D_Cena": "Huevos (74g)\nBoniato (275g)\nCalabacín (490g)\nFresas (232g)"
+    }
+  },
+  {
+    "perfil": "P8",
+    "email": "p8@test.com",
+    "objetivo": "ganar",
+    "alergias": "ninguna",
+    "gustos": {"Pollo": 4, "Huevos": 4, "Merluza": 1, "Salmón": 3, "Ternera": 3, "Sardinas": 5, "Boquerones": 4, "Bacalao": 4, "Pavo": 5, "Cerdo": 1, "Guisantes": 5, "Lentejas": 1, "Garbanzos": 3, "Alubias": 4, "Pan": 3, "Arroz": 1, "Pasta": 2, "Patatas": 4, "Quinoa": 1, "Boniato": 5, "Avena": 3, "Galletas": 5, "Cereales": 3, "Leche": 2, "Yogur": 3, "Queso": 5, "Tomate": 3, "Lechuga": 5, "Pimientos": 3, "Calabacín": 5, "Repollo": 1, "Zanahoria": 4, "Judias Verdes": 2, "Berenjena": 3, "Puerro": 5, "Esparragos": 4, "Aguacate": 2, "Nueces": 1, "Almendras": 4, "Pistachos": 3, "Cacahuetes": 4, "Anacardos": 5, "Pipas": 4, "Naranja": 3, "Platano": 2, "Manzana": 1, "Pera": 5, "Fresas": 2, "Uvas": 5, "Sandía": 2, "Melón": 2, "Mandarina": 2},
+    "gustos_promedio": 3.19,
+    "run": 2,
+    "nodos_generados": 35,
+    "num_alimentos_unicos": 42,
+    "alimentos_unicos": "",
+    "menu_json": {
+      "L_Desayuno": {"alimentos": [{"Huevos": 4}, {"Leche": 2}, {"Avena": 3}, {"Uvas": 5}]}, "L_Almuerzo": {"alimentos": [{"Yogur": 3}, {"Galletas": 5}, {"Platano": 2}]}, "L_Comida": {"alimentos": [{"Huevos": 4}, {"Quinoa": 1}, {"Pimientos": 3}, {"Platano": 2}]}, "L_Merienda": {"alimentos": [{"Nueces": 1}, {"Mandarina": 2}]}, "L_Cena": {"alimentos": [{"Merluza": 1}, {"Pasta": 2}, {"Judias Verdes": 2}, {"Mandarina": 2}]},
+      "M_Desayuno": {"alimentos": [{"Yogur": 3}, {"Galletas": 5}, {"Platano": 2}]}, "M_Almuerzo": {"alimentos": [{"Nueces": 1}, {"Uvas": 5}]}, "M_Comida": {"alimentos": [{"Huevos": 4}, {"Boniato": 5}, {"Repollo": 1}, {"Mandarina": 2}]}, "M_Merienda": {"alimentos": [{"Nueces": 1}, {"Naranja": 3}]}, "M_Cena": {"alimentos": [{"Pollo": 4}, {"Boniato": 5}, {"Tomate": 3}, {"Sandía": 2}]},
+      "X_Desayuno": {"alimentos": [{"Huevos": 4}, {"Leche": 2}, {"Avena": 3}, {"Fresas": 2}]}, "X_Almuerzo": {"alimentos": [{"Anacardos": 5}, {"Naranja": 3}]}, "X_Comida": {"alimentos": [{"Bacalao": 4}, {"Pasta": 2}, {"Lechuga": 5}, {"Melón": 2}]}, "X_Merienda": {"alimentos": [{"Pipas": 4}, {"Manzana": 1}]}, "X_Cena": {"alimentos": [{"Pollo": 4}, {"Quinoa": 1}, {"Judias Verdes": 2}, {"Manzana": 1}]},
+      "J_Desayuno": {"alimentos": [{"Huevos": 4}, {"Cereales": 3}, {"Sandía": 2}]}, "J_Almuerzo": {"alimentos": [{"Anacardos": 5}, {"Uvas": 5}]}, "J_Comida": {"alimentos": [{"Salmón": 3}, {"Pasta": 2}, {"Berenjena": 3}, {"Melón": 2}]}, "J_Merienda": {"alimentos": [{"Nueces": 1}, {"Pera": 5}]}, "J_Cena": {"alimentos": [{"Sardinas": 5}, {"Patatas": 4}, {"Judias Verdes": 2}, {"Fresas": 2}]},
+      "V_Desayuno": {"alimentos": [{"Huevos": 4}, {"Leche": 2}, {"Cereales": 3}, {"Manzana": 1}]}, "V_Almuerzo": {"alimentos": [{"Pistachos": 3}, {"Uvas": 5}]}, "V_Comida": {"alimentos": [{"Sardinas": 5}, {"Quinoa": 1}, {"Lechuga": 5}, {"Pera": 5}]}, "V_Merienda": {"alimentos": [{"Pistachos": 3}, {"Mandarina": 2}]}, "V_Cena": {"alimentos": [{"Bacalao": 4}, {"Arroz": 1}, {"Puerro": 5}, {"Manzana": 1}]},
+      "S_Desayuno": {"alimentos": [{"Queso": 5}, {"Pan": 3}, {"Uvas": 5}]}, "S_Almuerzo": {"alimentos": [{"Queso": 5}, {"Pan": 3}, {"Fresas": 2}]}, "S_Comida": {"alimentos": [{"Pavo": 5}, {"Arroz": 1}, {"Lechuga": 5}, {"Pera": 5}]}, "S_Merienda": {"alimentos": [{"Galletas": 5}, {"Platano": 2}]}, "S_Cena": {"alimentos": [{"Pollo": 4}, {"Arroz": 1}, {"Zanahoria": 4}, {"Pera": 5}]},
+      "D_Desayuno": {"alimentos": [{"Yogur": 3}, {"Pan": 3}, {"Pera": 5}]}, "D_Almuerzo": {"alimentos": [{"Pipas": 4}, {"Pera": 5}]}, "D_Comida": {"alimentos": [{"Alubias": 4}, {"Patatas": 4}, {"Pimientos": 3}, {"Naranja": 3}]}, "D_Merienda": {"alimentos": [{"Pistachos": 3}, {"Melón": 2}]}, "D_Cena": {"alimentos": [{"Garbanzos": 3}, {"Patatas": 4}, {"Puerro": 5}, {"Melón": 2}]}
+    },
+    "tabla_json": {
+      "L_Desayuno": "Huevos (59g)\nLeche (137g)\nAvena (61g)\nUvas (64g)", "L_Almuerzo": "Yogur (109g)\nGalletas (38g)\nPlatano (106g)", "L_Comida": "Huevos (74g)\nQuinoa (76g)\nPimientos (288g)\nPlatano (89g)", "L_Merienda": "Nueces (16g)\nMandarina (584g)", "L_Cena": "Merluza (125g)\nPasta (77g)\nJudias Verdes (278g)\nMandarina (208g)",
+      "M_Desayuno": "Yogur (146g)\nGalletas (51g)\nPlatano (142g)", "M_Almuerzo": "Nueces (16g)\nUvas (338g)", "M_Comida": "Huevos (74g)\nBoniato (275g)\nRepollo (298g)\nMandarina (208g)", "M_Merienda": "Nueces (16g)\nNaranja (556g)", "M_Cena": "Pollo (67g)\nBoniato (275g)\nTomate (439g)\nSandía (298g)",
+      "X_Desayuno": "Huevos (59g)\nLeche (137g)\nAvena (61g)\nFresas (124g)", "X_Almuerzo": "Anacardos (17g)\nNaranja (556g)", "X_Comida": "Bacalao (150g)\nPasta (77g)\nLechuga (521g)\nMelón (309g)", "X_Merienda": "Pipas (17g)\nManzana (467g)", "X_Cena": "Pollo (67g)\nQuinoa (76g)\nJudias Verdes (278g)\nManzana (167g)",
+      "J_Desayuno": "Huevos (59g)\nCereales (59g)\nSandía (476g)", "J_Almuerzo": "Anacardos (17g)\nUvas (338g)", "J_Comida": "Salmón (61g)\nPasta (77g)\nBerenjena (363g)\nMelón (309g)", "J_Merienda": "Nueces (16g)\nPera (519g)", "J_Cena": "Sardinas (73g)\nPatatas (381g)\nJudias Verdes (278g)\nFresas (232g)",
+      "V_Desayuno": "Huevos (59g)\nLeche (137g)\nCereales (59g)\nManzana (89g)", "V_Almuerzo": "Pistachos (17g)\nUvas (338g)", "V_Comida": "Sardinas (73g)\nQuinoa (76g)\nLechuga (521g)\nPera (185g)", "V_Merienda": "Pistachos (17g)\nMandarina (584g)", "V_Cena": "Bacalao (150g)\nArroz (76g)\nPuerro (199g)\nManzana (167g)",
+      "S_Desayuno": "Queso (23g)\nPan (85g)\nUvas (193g)", "S_Almuerzo": "Queso (18g)\nPan (64g)\nFresas (278g)", "S_Comida": "Pavo (106g)\nArroz (76g)\nLechuga (521g)\nPera (185g)", "S_Merienda": "Galletas (38g)\nPlatano (177g)", "S_Cena": "Pollo (67g)\nArroz (76g)\nZanahoria (225g)\nPera (185g)",
+      "D_Desayuno": "Yogur (146g)\nPan (85g)\nPera (296g)", "D_Almuerzo": "Pipas (17g)\nPera (519g)", "D_Comida": "Alubias (34g)\nPatatas (381g)\nPimientos (288g)\nNaranja (199g)", "D_Merienda": "Pistachos (17g)\nMelón (865g)", "D_Cena": "Garbanzos (30g)\nPatatas (381g)\nPuerro (199g)\nMelón (309g)"
+    }
+  },
+  {
+    "perfil": "P8",
+    "email": "p8@test.com",
+    "objetivo": "ganar",
+    "alergias": "ninguna",
+    "gustos": {"Pollo": 4, "Huevos": 4, "Merluza": 1, "Salmón": 3, "Ternera": 3, "Sardinas": 5, "Boquerones": 4, "Bacalao": 4, "Pavo": 5, "Cerdo": 1, "Guisantes": 5, "Lentejas": 1, "Garbanzos": 3, "Alubias": 4, "Pan": 3, "Arroz": 1, "Pasta": 2, "Patatas": 4, "Quinoa": 1, "Boniato": 5, "Avena": 3, "Galletas": 5, "Cereales": 3, "Leche": 2, "Yogur": 3, "Queso": 5, "Tomate": 3, "Lechuga": 5, "Pimientos": 3, "Calabacín": 5, "Repollo": 1, "Zanahoria": 4, "Judias Verdes": 2, "Berenjena": 3, "Puerro": 5, "Esparragos": 4, "Aguacate": 2, "Nueces": 1, "Almendras": 4, "Pistachos": 3, "Cacahuetes": 4, "Anacardos": 5, "Pipas": 4, "Naranja": 3, "Platano": 2, "Manzana": 1, "Pera": 5, "Fresas": 2, "Uvas": 5, "Sandía": 2, "Melón": 2, "Mandarina": 2},
+    "gustos_promedio": 3.19,
+    "run": 3,
+    "nodos_generados": 35,
+    "num_alimentos_unicos": 44,
+    "alimentos_unicos": "",
+    "menu_json": {
+      "L_Desayuno": {"alimentos": [{"Leche": 2}, {"Pan": 3}, {"Fresas": 2}]}, "L_Almuerzo": {"alimentos": [{"Anacardos": 5}, {"Sandía": 2}]}, "L_Comida": {"alimentos": [{"Huevos": 4}, {"Patatas": 4}, {"Lechuga": 5}, {"Sandía": 2}]}, "L_Merienda": {"alimentos": [{"Nueces": 1}, {"Melón": 2}]}, "L_Cena": {"alimentos": [{"Garbanzos": 3}, {"Patatas": 4}, {"Puerro": 5}, {"Sandía": 2}]},
+      "M_Desayuno": {"alimentos": [{"Yogur": 3}, {"Pan": 3}, {"Melón": 2}]}, "M_Almuerzo": {"alimentos": [{"Pipas": 4}, {"Platano": 2}]}, "M_Comida": {"alimentos": [{"Garbanzos": 3}, {"Patatas": 4}, {"Zanahoria": 4}, {"Mandarina": 2}]}, "M_Merienda": {"alimentos": [{"Pistachos": 3}, {"Uvas": 5}]}, "M_Cena": {"alimentos": [{"Alubias": 4}, {"Patatas": 4}, {"Repollo": 1}, {"Melón": 2}]},
+      "X_Desayuno": {"alimentos": [{"Leche": 2}, {"Avena": 3}, {"Sandía": 2}]}, "X_Almuerzo": {"alimentos": [{"Almendras": 4}, {"Pera": 5}]}, "X_Comida": {"alimentos": [{"Merluza": 1}, {"Patatas": 4}, {"Calabacín": 5}, {"Platano": 2}]}, "X_Merienda": {"alimentos": [{"Queso": 5}, {"Pan": 3}, {"Naranja": 3}]}, "X_Cena": {"alimentos": [{"Lentejas": 1}, {"Arroz": 1}, {"Judias Verdes": 2}, {"Naranja": 3}]},
+      "J_Desayuno": {"alimentos": [{"Huevos": 4}, {"Yogur": 3}, {"Avena": 3}, {"Platano": 2}]}, "J_Almuerzo": {"alimentos": [{"Anacardos": 5}, {"Naranja": 3}]}, "J_Comida": {"alimentos": [{"Bacalao": 4}, {"Pasta": 2}, {"Lechuga": 5}, {"Melón": 2}]}, "J_Merienda": {"alimentos": [{"Pipas": 4}, {"Fresas": 2}]}, "J_Cena": {"alimentos": [{"Sardinas": 5}, {"Arroz": 1}, {"Esparragos": 4}, {"Sandía": 2}]},
+      "V_Desayuno": {"alimentos": [{"Queso": 5}, {"Pan": 3}, {"Melón": 2}]}, "V_Almuerzo": {"alimentos": [{"Cacahuetes": 4}, {"Pera": 5}]}, "V_Comida": {"alimentos": [{"Pollo": 4}, {"Patatas": 4}, {"Berenjena": 3}, {"Sandía": 2}]}, "V_Merienda": {"alimentos": [{"Nueces": 1}, {"Melón": 2}]}, "V_Cena": {"alimentos": [{"Alubias": 4}, {"Patatas": 4}, {"Judias Verdes": 2}, {"Pera": 5}]},
+      "S_Desayuno": {"alimentos": [{"Yogur": 3}, {"Galletas": 5}, {"Melón": 2}]}, "S_Almuerzo": {"alimentos": [{"Cacahuetes": 4}, {"Platano": 2}]}, "S_Comida": {"alimentos": [{"Boquerones": 4}, {"Quinoa": 1}, {"Tomate": 3}, {"Mandarina": 2}]}, "S_Merienda": {"alimentos": [{"Cacahuetes": 4}, {"Mandarina": 2}]}, "S_Cena": {"alimentos": [{"Garbanzos": 3}, {"Patatas": 4}, {"Aguacate": 2}, {"Pera": 5}]},
+      "D_Desayuno": {"alimentos": [{"Leche": 2}, {"Avena": 3}, {"Naranja": 3}]}, "D_Almuerzo": {"alimentos": [{"Pistachos": 3}, {"Pera": 5}]}, "D_Comida": {"alimentos": [{"Guisantes": 5}, {"Arroz": 1}, {"Lechuga": 5}, {"Fresas": 2}]}, "D_Merienda": {"alimentos": [{"Pipas": 4}, {"Platano": 2}]}, "D_Cena": {"alimentos": [{"Bacalao": 4}, {"Patatas": 4}, {"Puerro": 5}, {"Platano": 2}]}
+    },
+    "tabla_json": {
+      "L_Desayuno": "Leche (137g)\nPan (85g)\nFresas (371g)", "L_Almuerzo": "Anacardos (17g)\nSandía (834g)", "L_Comida": "Huevos (74g)\nPatatas (381g)\nLechuga (521g)\nSandía (298g)", "L_Merienda": "Nueces (16g)\nMelón (865g)", "L_Cena": "Garbanzos (30g)\nPatatas (381g)\nPuerro (199g)\nSandía (298g)",
+      "M_Desayuno": "Yogur (146g)\nPan (85g)\nMelón (494g)", "M_Almuerzo": "Pipas (17g)\nPlatano (248g)", "M_Comida": "Garbanzos (30g)\nPatatas (381g)\nZanahoria (225g)\nMandarina (208g)", "M_Merienda": "Pistachos (17g)\nUvas (338g)", "M_Cena": "Alubias (34g)\nPatatas (381g)\nRepollo (298g)\nMelón (309g)",
+      "X_Desayuno": "Leche (137g)\nAvena (61g)\nSandía (476g)", "X_Almuerzo": "Almendras (17g)\nPera (519g)", "X_Comida": "Merluza (125g)\nPatatas (381g)\nCalabacín (490g)\nPlatano (89g)", "X_Merienda": "Queso (18g)\nPan (64g)\nNaranja (238g)", "X_Cena": "Lentejas (32g)\nArroz (76g)\nJudias Verdes (278g)\nNaranja (199g)",
+      "J_Desayuno": "Huevos (59g)\nYogur (146g)\nAvena (61g)\nPlatano (47g)", "J_Almuerzo": "Anacardos (17g)\nNaranja (556g)", "J_Comida": "Bacalao (150g)\nPasta (77g)\nLechuga (521g)\nMelón (309g)", "J_Merienda": "Pipas (17g)\nFresas (648g)", "J_Cena": "Sardinas (73g)\nArroz (76g)\nEsparragos (347g)\nSandía (298g)",
+      "V_Desayuno": "Queso (23g)\nPan (85g)\nMelón (494g)", "V_Almuerzo": "Cacahuetes (18g)\nPera (519g)", "V_Comida": "Pollo (67g)\nPatatas (381g)\nBerenjena (363g)\nSandía (298g)", "V_Merienda": "Nueces (16g)\nMelón (865g)", "V_Cena": "Alubias (34g)\nPatatas (381g)\nJudias Verdes (278g)\nPera (185g)",
+      "S_Desayuno": "Yogur (146g)\nGalletas (51g)\nMelón (494g)", "S_Almuerzo": "Cacahuetes (18g)\nPlatano (248g)", "S_Comida": "Boquerones (78g)\nQuinoa (76g)\nTomate (439g)\nMandarina (208g)", "S_Merienda": "Cacahuetes (18g)\nMandarina (584g)", "S_Cena": "Garbanzos (30g)\nPatatas (381g)\nAguacate (59g)\nPera (185g)",
+      "D_Desayuno": "Leche (137g)\nAvena (61g)\nNaranja (318g)", "D_Almuerzo": "Pistachos (17g)\nPera (519g)", "D_Comida": "Guisantes (137g)\nArroz (76g)\nLechuga (521g)\nFresas (232g)", "D_Merienda": "Pipas (17g)\nPlatano (248g)", "D_Cena": "Bacalao (150g)\nPatatas (381g)\nPuerro (199g)\nPlatano (89g)"
+    }
+  },
+  {
+    "perfil": "P9",
+    "email": "p9@test.com",
+    "objetivo": "perder",
+    "alergias": "ninguna",
+    "gustos": {"Pollo": 3, "Huevos": 4, "Merluza": 2, "Salmón": 1, "Ternera": 4, "Sardinas": 5, "Boquerones": 2, "Bacalao": 5, "Pavo": 4, "Cerdo": 1, "Guisantes": 4, "Lentejas": 5, "Garbanzos": 4, "Alubias": 5, "Pan": 5, "Arroz": 1, "Pasta": 2, "Patatas": 1, "Quinoa": 4, "Boniato": 2, "Avena": 2, "Galletas": 5, "Cereales": 5, "Leche": 4, "Yogur": 2, "Queso": 5, "Tomate": 3, "Lechuga": 3, "Pimientos": 1, "Calabacín": 3, "Repollo": 2, "Zanahoria": 5, "Judias Verdes": 3, "Berenjena": 3, "Puerro": 2, "Esparragos": 5, "Aguacate": 1, "Nueces": 3, "Almendras": 2, "Pistachos": 5, "Cacahuetes": 4, "Anacardos": 2, "Pipas": 2, "Naranja": 5, "Platano": 3, "Manzana": 3, "Pera": 3, "Fresas": 3, "Uvas": 5, "Sandía": 4, "Melón": 4, "Mandarina": 3},
+    "gustos_promedio": 3.25,
+    "run": 1,
+    "nodos_generados": 35,
+    "num_alimentos_unicos": 42,
+    "alimentos_unicos": "",
+    "menu_json": {
+      "L_Desayuno": {"alimentos": [{"Queso": 5}, {"Pan": 5}, {"Manzana": 3}]}, "L_Almuerzo": {"alimentos": [{"Yogur": 2}, {"Pan": 5}, {"Fresas": 3}]}, "L_Comida": {"alimentos": [{"Pavo": 4}, {"Arroz": 1}, {"Zanahoria": 5}, {"Platano": 3}]}, "L_Merienda": {"alimentos": [{"Pistachos": 5}, {"Fresas": 3}]}, "L_Cena": {"alimentos": [{"Ternera": 4}, {"Arroz": 1}, {"Esparragos": 5}, {"Sandía": 4}]},
+      "M_Desayuno": {"alimentos": [{"Yogur": 2}, {"Avena": 2}, {"Mandarina": 3}]}, "M_Almuerzo": {"alimentos": [{"Anacardos": 2}, {"Manzana": 3}]}, "M_Comida": {"alimentos": [{"Guisantes": 4}, {"Patatas": 1}, {"Calabacín": 3}, {"Uvas": 5}]}, "M_Merienda": {"alimentos": [{"Galletas": 5}, {"Melón": 4}]}, "M_Cena": {"alimentos": [{"Garbanzos": 4}, {"Pasta": 2}, {"Repollo": 2}, {"Melón": 4}]},
+      "X_Desayuno": {"alimentos": [{"Yogur": 2}, {"Cereales": 5}, {"Fresas": 3}]}, "X_Almuerzo": {"alimentos": [{"Almendras": 2}, {"Naranja": 5}]}, "X_Comida": {"alimentos": [{"Cerdo": 1}, {"Pasta": 2}, {"Esparragos": 5}, {"Fresas": 3}]}, "X_Merienda": {"alimentos": [{"Pipas": 2}, {"Pera": 3}]}, "X_Cena": {"alimentos": [{"Salmón": 1}, {"Boniato": 2}, {"Puerro": 2}, {"Platano": 3}]},
+      "J_Desayuno": {"alimentos": [{"Leche": 4}, {"Cereales": 5}, {"Melón": 4}]}, "J_Almuerzo": {"alimentos": [{"Almendras": 2}, {"Pera": 3}]}, "J_Comida": {"alimentos": [{"Huevos": 4}, {"Boniato": 2}, {"Tomate": 3}, {"Platano": 3}]}, "J_Merienda": {"alimentos": [{"Galletas": 5}, {"Fresas": 3}]}, "J_Cena": {"alimentos": [{"Ternera": 4}, {"Pasta": 2}, {"Esparragos": 5}, {"Platano": 3}]},
+      "V_Desayuno": {"alimentos": [{"Leche": 4}, {"Pan": 5}, {"Uvas": 5}]}, "V_Almuerzo": {"alimentos": [{"Almendras": 2}, {"Manzana": 3}]}, "V_Comida": {"alimentos": [{"Pollo": 3}, {"Boniato": 2}, {"Esparragos": 5}, {"Manzana": 3}]}, "V_Merienda": {"alimentos": [{"Galletas": 5}, {"Uvas": 5}]}, "V_Cena": {"alimentos": [{"Pavo": 4}, {"Boniato": 2}, {"Calabacín": 3}, {"Manzana": 3}]},
+      "S_Desayuno": {"alimentos": [{"Leche": 4}, {"Pan": 5}, {"Sandía": 4}]}, "S_Almuerzo": {"alimentos": [{"Pipas": 2}, {"Uvas": 5}]}, "S_Comida": {"alimentos": [{"Lentejas": 5}, {"Patatas": 1}, {"Esparragos": 5}, {"Mandarina": 3}]}, "S_Merienda": {"alimentos": [{"Pistachos": 5}, {"Uvas": 5}]}, "S_Cena": {"alimentos": [{"Alubias": 5}, {"Patatas": 1}, {"Tomate": 3}, {"Naranja": 5}]},
+      "D_Desayuno": {"alimentos": [{"Leche": 4}, {"Avena": 2}, {"Sandía": 4}]}, "D_Almuerzo": {"alimentos": [{"Galletas": 5}, {"Fresas": 3}]}, "D_Comida": {"alimentos": [{"Pollo": 3}, {"Pasta": 2}, {"Repollo": 2}, {"Pera": 3}]}, "D_Merienda": {"alimentos": [{"Anacardos": 2}, {"Manzana": 3}]}, "D_Cena": {"alimentos": [{"Merluza": 2}, {"Quinoa": 4}, {"Zanahoria": 5}, {"Uvas": 5}]}
+    },
+    "tabla_json": {
+      "L_Desayuno": "Queso (53g)\nPan (77g)\nManzana (201g)", "L_Almuerzo": "Yogur (165g)\nPan (39g)\nFresas (140g)", "L_Comida": "Pavo (288g)\nArroz (83g)\nZanahoria (204g)\nPlatano (80g)", "L_Merienda": "Pistachos (8g)\nFresas (559g)", "L_Cena": "Ternera (230g)\nArroz (83g)\nEsparragos (314g)\nSandía (270g)",
+      "M_Desayuno": "Yogur (330g)\nAvena (55g)\nMandarina (252g)", "M_Almuerzo": "Anacardos (9g)\nManzana (403g)", "M_Comida": "Guisantes (373g)\nPatatas (414g)\nCalabacín (444g)\nUvas (109g)", "M_Merienda": "Galletas (23g)\nMelón (559g)", "M_Cena": "Garbanzos (81g)\nPasta (84g)\nRepollo (270g)\nMelón (280g)",
+      "X_Desayuno": "Yogur (330g)\nCereales (53g)\nFresas (280g)", "X_Almuerzo": "Almendras (8g)\nNaranja (479g)", "X_Comida": "Cerdo (194g)\nPasta (84g)\nEsparragos (314g)\nFresas (210g)", "X_Merienda": "Pipas (9g)\nPera (447g)", "X_Cena": "Salmón (166g)\nBoniato (299g)\nPuerro (180g)\nPlatano (80g)",
+      "J_Desayuno": "Leche (310g)\nCereales (53g)\nMelón (373g)", "J_Almuerzo": "Almendras (8g)\nPera (447g)", "J_Comida": "Huevos (201g)\nBoniato (299g)\nTomate (397g)\nPlatano (80g)", "J_Merienda": "Galletas (23g)\nFresas (419g)", "J_Cena": "Ternera (230g)\nPasta (84g)\nEsparragos (314g)\nPlatano (80g)",
+      "V_Desayuno": "Leche (310g)\nPan (77g)\nUvas (146g)", "V_Almuerzo": "Almendras (8g)\nManzana (403g)", "V_Comida": "Pollo (183g)\nBoniato (299g)\nEsparragos (314g)\nManzana (151g)", "V_Merienda": "Galletas (23g)\nUvas (219g)", "V_Cena": "Pavo (288g)\nBoniato (299g)\nCalabacín (444g)\nManzana (151g)",
+      "S_Desayuno": "Leche (310g)\nPan (77g)\nSandía (359g)", "S_Almuerzo": "Pipas (9g)\nUvas (292g)", "S_Comida": "Lentejas (86g)\nPatatas (414g)\nEsparragos (314g)\nMandarina (189g)", "S_Merienda": "Pistachos (8g)\nUvas (292g)", "S_Cena": "Alubias (91g)\nPatatas (414g)\nTomate (397g)\nNaranja (180g)",
+      "D_Desayuno": "Leche (310g)\nAvena (55g)\nSandía (359g)", "D_Almuerzo": "Galletas (23g)\nFresas (419g)", "D_Comida": "Pollo (183g)\nPasta (84g)\nRepollo (270g)\nPera (168g)", "D_Merienda": "Anacardos (9g)\nManzana (403g)", "D_Cena": "Merluza (339g)\nQuinoa (82g)\nZanahoria (204g)\nUvas (109g)"
+    }
+  },
+  {
+    "perfil": "P9",
+    "email": "p9@test.com",
+    "objetivo": "perder",
+    "alergias": "ninguna",
+    "gustos": {"Pollo": 3, "Huevos": 4, "Merluza": 2, "Salmón": 1, "Ternera": 4, "Sardinas": 5, "Boquerones": 2, "Bacalao": 5, "Pavo": 4, "Cerdo": 1, "Guisantes": 4, "Lentejas": 5, "Garbanzos": 4, "Alubias": 5, "Pan": 5, "Arroz": 1, "Pasta": 2, "Patatas": 1, "Quinoa": 4, "Boniato": 2, "Avena": 2, "Galletas": 5, "Cereales": 5, "Leche": 4, "Yogur": 2, "Queso": 5, "Tomate": 3, "Lechuga": 3, "Pimientos": 1, "Calabacín": 3, "Repollo": 2, "Zanahoria": 5, "Judias Verdes": 3, "Berenjena": 3, "Puerro": 2, "Esparragos": 5, "Aguacate": 1, "Nueces": 3, "Almendras": 2, "Pistachos": 5, "Cacahuetes": 4, "Anacardos": 2, "Pipas": 2, "Naranja": 5, "Platano": 3, "Manzana": 3, "Pera": 3, "Fresas": 3, "Uvas": 5, "Sandía": 4, "Melón": 4, "Mandarina": 3},
+    "gustos_promedio": 3.25,
+    "run": 2,
+    "nodos_generados": 35,
+    "num_alimentos_unicos": 41,
+    "alimentos_unicos": "",
+    "menu_json": {
+      "L_Desayuno": {"alimentos": [{"Huevos": 4}, {"Avena": 2}, {"Fresas": 3}]}, "L_Almuerzo": {"alimentos": [{"Galletas": 5}, {"Fresas": 3}]}, "L_Comida": {"alimentos": [{"Sardinas": 5}, {"Quinoa": 4}, {"Tomate": 3}, {"Naranja": 5}]}, "L_Merienda": {"alimentos": [{"Nueces": 3}, {"Sandía": 4}]}, "L_Cena": {"alimentos": [{"Sardinas": 5}, {"Patatas": 1}, {"Tomate": 3}, {"Mandarina": 3}]},
+      "M_Desayuno": {"alimentos": [{"Leche": 4}, {"Galletas": 5}, {"Fresas": 3}]}, "M_Almuerzo": {"alimentos": [{"Nueces": 3}, {"Naranja": 5}]}, "M_Comida": {"alimentos": [{"Garbanzos": 4}, {"Patatas": 1}, {"Lechuga": 3}, {"Sandía": 4}]}, "M_Merienda": {"alimentos": [{"Pistachos": 5}, {"Platano": 3}]}, "M_Cena": {"alimentos": [{"Sardinas": 5}, {"Pasta": 2}, {"Tomate": 3}, {"Melón": 4}]},
+      "X_Desayuno": {"alimentos": [{"Leche": 4}, {"Avena": 2}, {"Sandía": 4}]}, "X_Almuerzo": {"alimentos": [{"Queso": 5}, {"Pan": 5}, {"Uvas": 5}]}, "X_Comida": {"alimentos": [{"Salmón": 1}, {"Pasta": 2}, {"Zanahoria": 5}, {"Naranja": 5}]}, "X_Merienda": {"alimentos": [{"Anacardos": 2}, {"Uvas": 5}]}, "X_Cena": {"alimentos": [{"Cerdo": 1}, {"Patatas": 1}, {"Pimientos": 1}, {"Sandía": 4}]},
+      "J_Desayuno": {"alimentos": [{"Queso": 5}, {"Pan": 5}, {"Sandía": 4}]}, "J_Almuerzo": {"alimentos": [{"Nueces": 3}, {"Mandarina": 3}]}, "J_Comida": {"alimentos": [{"Boquerones": 2}, {"Patatas": 1}, {"Zanahoria": 5}, {"Pera": 3}]}, "J_Merienda": {"alimentos": [{"Yogur": 2}, {"Avena": 2}, {"Sandía": 4}]}, "J_Cena": {"alimentos": [{"Boquerones": 2}, {"Patatas": 1}, {"Aguacate": 1}, {"Naranja": 5}]},
+      "V_Desayuno": {"alimentos": [{"Yogur": 2}, {"Pan": 5}, {"Naranja": 5}]}, "V_Almuerzo": {"alimentos": [{"Anacardos": 2}, {"Sandía": 4}]}, "V_Comida": {"alimentos": [{"Bacalao": 5}, {"Arroz": 1}, {"Tomate": 3}, {"Pera": 3}]}, "V_Merienda": {"alimentos": [{"Pipas": 2}, {"Uvas": 5}]}, "V_Cena": {"alimentos": [{"Salmón": 1}, {"Boniato": 2}, {"Lechuga": 3}, {"Manzana": 3}]},
+      "S_Desayuno": {"alimentos": [{"Yogur": 2}, {"Galletas": 5}, {"Manzana": 3}]}, "S_Almuerzo": {"alimentos": [{"Pipas": 2}, {"Mandarina": 3}]}, "S_Comida": {"alimentos": [{"Huevos": 4}, {"Boniato": 2}, {"Tomate": 3}, {"Fresas": 3}]}, "S_Merienda": {"alimentos": [{"Nueces": 3}, {"Naranja": 5}]}, "S_Cena": {"alimentos": [{"Pollo": 3}, {"Quinoa": 4}, {"Berenjena": 3}, {"Naranja": 5}]},
+      "D_Desayuno": {"alimentos": [{"Queso": 5}, {"Pan": 5}, {"Uvas": 5}]}, "D_Almuerzo": {"alimentos": [{"Pistachos": 5}, {"Melón": 4}]}, "D_Comida": {"alimentos": [{"Alubias": 5}, {"Arroz": 1}, {"Lechuga": 3}, {"Melón": 4}]}, "D_Merienda": {"alimentos": [{"Pistachos": 5}, {"Mandarina": 3}]}, "D_Cena": {"alimentos": [{"Merluza": 2}, {"Pasta": 2}, {"Calabacín": 3}, {"Uvas": 5}]}
+    },
+    "tabla_json": {
+      "L_Desayuno": "Huevos (134g)\nAvena (55g)\nFresas (280g)", "L_Almuerzo": "Galletas (23g)\nFresas (419g)", "L_Comida": "Sardinas (197g)\nQuinoa (82g)\nTomate (397g)\nNaranja (180g)", "L_Merienda": "Nueces (8g)\nSandía (719g)", "L_Cena": "Sardinas (197g)\nPatatas (414g)\nTomate (397g)\nMandarina (189g)",
+      "M_Desayuno": "Leche (310g)\nGalletas (46g)\nFresas (280g)", "M_Almuerzo": "Nueces (8g)\nNaranja (479g)", "M_Comida": "Garbanzos (81g)\nPatatas (414g)\nLechuga (472g)\nSandía (270g)", "M_Merienda": "Pistachos (8g)\nPlatano (214g)", "M_Cena": "Sardinas (197g)\nPasta (84g)\nTomate (397g)\nMelón (280g)",
+      "X_Desayuno": "Leche (310g)\nAvena (55g)\nSandía (359g)", "X_Almuerzo": "Queso (26g)\nPan (39g)\nUvas (73g)", "X_Comida": "Salmón (166g)\nPasta (84g)\nZanahoria (204g)\nNaranja (180g)", "X_Merienda": "Anacardos (9g)\nUvas (292g)", "X_Cena": "Cerdo (194g)\nPatatas (414g)\nPimientos (260g)\nSandía (270g)",
+      "J_Desayuno": "Queso (53g)\nPan (77g)\nSandía (359g)", "J_Almuerzo": "Nueces (8g)\nMandarina (503g)", "J_Comida": "Boquerones (213g)\nPatatas (414g)\nZanahoria (204g)\nPera (168g)", "J_Merienda": "Yogur (165g)\nAvena (27g)\nSandía (180g)", "J_Cena": "Boquerones (213g)\nPatatas (414g)\nAguacate (54g)\nNaranja (180g)",
+      "V_Desayuno": "Yogur (330g)\nPan (77g)\nNaranja (240g)", "V_Almuerzo": "Anacardos (9g)\nSandía (719g)", "V_Comida": "Bacalao (408g)\nArroz (83g)\nTomate (397g)\nPera (168g)", "V_Merienda": "Pipas (9g)\nUvas (292g)", "V_Cena": "Salmón (166g)\nBoniato (299g)\nLechuga (472g)\nManzana (151g)",
+      "S_Desayuno": "Yogur (330g)\nGalletas (46g)\nManzana (201g)", "S_Almuerzo": "Pipas (9g)\nMandarina (503g)", "S_Comida": "Huevos (201g)\nBoniato (299g)\nTomate (397g)\nFresas (210g)", "S_Merienda": "Nueces (8g)\nNaranja (479g)", "S_Cena": "Pollo (183g)\nQuinoa (82g)\nBerenjena (328g)\nNaranja (180g)",
+      "D_Desayuno": "Queso (53g)\nPan (77g)\nUvas (146g)", "D_Almuerzo": "Pistachos (8g)\nMelón (745g)", "D_Comida": "Alubias (91g)\nArroz (83g)\nLechuga (472g)\nMelón (280g)", "D_Merienda": "Pistachos (8g)\nMandarina (503g)", "D_Cena": "Merluza (339g)\nPasta (84g)\nCalabacín (444g)\nUvas (109g)"
+    }
+  },
+  {
+    "perfil": "P9",
+    "email": "p9@test.com",
+    "objetivo": "perder",
+    "alergias": "ninguna",
+    "gustos": {"Pollo": 3, "Huevos": 4, "Merluza": 2, "Salmón": 1, "Ternera": 4, "Sardinas": 5, "Boquerones": 2, "Bacalao": 5, "Pavo": 4, "Cerdo": 1, "Guisantes": 4, "Lentejas": 5, "Garbanzos": 4, "Alubias": 5, "Pan": 5, "Arroz": 1, "Pasta": 2, "Patatas": 1, "Quinoa": 4, "Boniato": 2, "Avena": 2, "Galletas": 5, "Cereales": 5, "Leche": 4, "Yogur": 2, "Queso": 5, "Tomate": 3, "Lechuga": 3, "Pimientos": 1, "Calabacín": 3, "Repollo": 2, "Zanahoria": 5, "Judias Verdes": 3, "Berenjena": 3, "Puerro": 2, "Esparragos": 5, "Aguacate": 1, "Nueces": 3, "Almendras": 2, "Pistachos": 5, "Cacahuetes": 4, "Anacardos": 2, "Pipas": 2, "Naranja": 5, "Platano": 3, "Manzana": 3, "Pera": 3, "Fresas": 3, "Uvas": 5, "Sandía": 4, "Melón": 4, "Mandarina": 3},
+    "gustos_promedio": 3.25,
+    "run": 3,
+    "nodos_generados": 35,
+    "num_alimentos_unicos": 40,
+    "alimentos_unicos": "",
+    "menu_json": {
+      "L_Desayuno": {"alimentos": [{"Yogur": 2}, {"Galletas": 5}, {"Manzana": 3}]}, "L_Almuerzo": {"alimentos": [{"Anacardos": 2}, {"Sandía": 4}]}, "L_Comida": {"alimentos": [{"Bacalao": 5}, {"Boniato": 2}, {"Tomate": 3}, {"Platano": 3}]}, "L_Merienda": {"alimentos": [{"Galletas": 5}, {"Melón": 4}]}, "L_Cena": {"alimentos": [{"Guisantes": 4}, {"Boniato": 2}, {"Zanahoria": 5}, {"Manzana": 3}]},
+      "M_Desayuno": {"alimentos": [{"Queso": 5}, {"Pan": 5}, {"Manzana": 3}]}, "M_Almuerzo": {"alimentos": [{"Queso": 5}, {"Pan": 5}, {"Sandía": 4}]}, "M_Comida": {"alimentos": [{"Cerdo": 1}, {"Quinoa": 4}, {"Tomate": 3}, {"Manzana": 3}]}, "M_Merienda": {"alimentos": [{"Anacardos": 2}, {"Pera": 3}]}, "M_Cena": {"alimentos": [{"Ternera": 4}, {"Arroz": 1}, {"Judias Verdes": 3}, {"Mandarina": 3}]},
+      "X_Desayuno": {"alimentos": [{"Yogur": 2}, {"Avena": 2}, {"Melón": 4}]}, "X_Almuerzo": {"alimentos": [{"Pipas": 2}, {"Mandarina": 3}]}, "X_Comida": {"alimentos": [{"Huevos": 4}, {"Boniato": 2}, {"Calabacín": 3}, {"Melón": 4}]}, "X_Merienda": {"alimentos": [{"Anacardos": 2}, {"Mandarina": 3}]}, "X_Cena": {"alimentos": [{"Salmón": 1}, {"Quinoa": 4}, {"Puerro": 2}, {"Mandarina": 3}]},
+      "J_Desayuno": {"alimentos": [{"Leche": 4}, {"Pan": 5}, {"Platano": 3}]}, "J_Almuerzo": {"alimentos": [{"Almendras": 2}, {"Melón": 4}]}, "J_Comida": {"alimentos": [{"Pollo": 3}, {"Quinoa": 4}, {"Pimientos": 1}, {"Sandía": 4}]}, "J_Merienda": {"alimentos": [{"Pipas": 2}, {"Melón": 4}]}, "J_Cena": {"alimentos": [{"Ternera": 4}, {"Pasta": 2}, {"Calabacín": 3}, {"Mandarina": 3}]},
+      "V_Desayuno": {"alimentos": [{"Yogur": 2}, {"Cereales": 5}, {"Platano": 3}]}, "V_Almuerzo": {"alimentos": [{"Galletas": 5}, {"Manzana": 3}]}, "V_Comida": {"alimentos": [{"Guisantes": 4}, {"Quinoa": 4}, {"Esparragos": 5}, {"Uvas": 5}]}, "V_Merienda": {"alimentos": [{"Cacahuetes": 4}, {"Platano": 3}]}, "V_Cena": {"alimentos": [{"Lentejas": 5}, {"Arroz": 1}, {"Puerro": 2}, {"Uvas": 5}]},
+      "S_Desayuno": {"alimentos": [{"Yogur": 2}, {"Avena": 2}, {"Fresas": 3}]}, "S_Almuerzo": {"alimentos": [{"Anacardos": 2}, {"Melón": 4}]}, "S_Comida": {"alimentos": [{"Cerdo": 1}, {"Pasta": 2}, {"Esparragos": 5}, {"Pera": 3}]}, "S_Merienda": {"alimentos": [{"Pipas": 2}, {"Naranja": 5}]}, "S_Cena": {"alimentos": [{"Pollo": 3}, {"Arroz": 1}, {"Pimientos": 1}, {"Melón": 4}]},
+      "D_Desayuno": {"alimentos": [{"Leche": 4}, {"Galletas": 5}, {"Uvas": 5}]}, "D_Almuerzo": {"alimentos": [{"Queso": 5}, {"Pan": 5}, {"Uvas": 5}]}, "D_Comida": {"alimentos": [{"Garbanzos": 4}, {"Pasta": 2}, {"Puerro": 2}, {"Mandarina": 3}]}, "D_Merienda": {"alimentos": [{"Pipas": 2}, {"Pera": 3}]}, "D_Cena": {"alimentos": [{"Pollo": 3}, {"Boniato": 2}, {"Tomate": 3}, {"Naranja": 5}]}
+    },
+    "tabla_json": {
+      "L_Desayuno": "Yogur (330g)\nGalletas (46g)\nManzana (201g)", "L_Almuerzo": "Anacardos (9g)\nSandía (719g)", "L_Comida": "Bacalao (408g)\nBoniato (299g)\nTomate (397g)\nPlatano (80g)", "L_Merienda": "Galletas (23g)\nMelón (559g)", "L_Cena": "Guisantes (373g)\nBoniato (299g)\nZanahoria (204g)\nManzana (151g)",
+      "M_Desayuno": "Queso (53g)\nPan (77g)\nManzana (201g)", "M_Almuerzo": "Queso (26g)\nPan (39g)\nSandía (180g)", "M_Comida": "Cerdo (194g)\nQuinoa (82g)\nTomate (397g)\nManzana (151g)", "M_Merienda": "Anacardos (9g)\nPera (447g)", "M_Cena": "Ternera (230g)\nArroz (83g)\nJudias Verdes (252g)\nMandarina (189g)",
+      "X_Desayuno": "Yogur (330g)\nAvena (55g)\nMelón (373g)", "X_Almuerzo": "Pipas (9g)\nMandarina (503g)", "X_Comida": "Huevos (201g)\nBoniato (299g)\nCalabacín (444g)\nMelón (280g)", "X_Merienda": "Anacardos (9g)\nMandarina (503g)", "X_Cena": "Salmón (166g)\nQuinoa (82g)\nPuerro (180g)\nMandarina (189g)",
+      "J_Desayuno": "Leche (310g)\nPan (77g)\nPlatano (107g)", "J_Almuerzo": "Almendras (8g)\nMelón (745g)", "J_Comida": "Pollo (183g)\nQuinoa (82g)\nPimientos (260g)\nSandía (270g)", "J_Merienda": "Pipas (9g)\nMelón (745g)", "J_Cena": "Ternera (230g)\nPasta (84g)\nCalabacín (444g)\nMandarina (189g)",
+      "V_Desayuno": "Yogur (330g)\nCereales (53g)\nPlatano (107g)", "V_Almuerzo": "Galletas (23g)\nManzana (302g)", "V_Comida": "Guisantes (373g)\nQuinoa (82g)\nEsparragos (314g)\nUvas (109g)", "V_Merienda": "Cacahuetes (9g)\nPlatano (214g)", "V_Cena": "Lentejas (86g)\nArroz (83g)\nPuerro (180g)\nUvas (109g)",
+      "S_Desayuno": "Yogur (330g)\nAvena (55g)\nFresas (280g)", "S_Almuerzo": "Anacardos (9g)\nMelón (745g)", "S_Comida": "Cerdo (194g)\nPasta (84g)\nEsparragos (314g)\nPera (168g)", "S_Merienda": "Pipas (9g)\nNaranja (479g)", "S_Cena": "Pollo (183g)\nArroz (83g)\nPimientos (260g)\nMelón (280g)",
+      "D_Desayuno": "Leche (310g)\nGalletas (46g)\nUvas (146g)", "D_Almuerzo": "Queso (26g)\nPan (39g)\nUvas (73g)", "D_Comida": "Garbanzos (81g)\nPasta (84g)\nPuerro (180g)\nMandarina (189g)", "D_Merienda": "Pipas (9g)\nPera (447g)", "D_Cena": "Pollo (183g)\nBoniato (299g)\nTomate (397g)\nNaranja (180g)"
+    }
+  },
+  {
+    "perfil": "P10",
+    "email": "p10@test.com",
+    "objetivo": "perder",
+    "alergias": "PES;API",
+    "gustos": {"Pollo": 4, "Huevos": 3, "Ternera": 5, "Pavo": 3, "Cerdo": 3, "Guisantes": 3, "Lentejas": 3, "Garbanzos": 5, "Alubias": 1, "Pan": 1, "Arroz": 4, "Pasta": 5, "Patatas": 5, "Quinoa": 3, "Boniato": 2, "Avena": 2, "Galletas": 4, "Cereales": 1, "Leche": 4, "Yogur": 2, "Queso": 3, "Tomate": 2, "Lechuga": 5, "Pimientos": 5, "Calabacín": 3, "Repollo": 2, "Zanahoria": 4, "Judias Verdes": 4, "Berenjena": 5, "Puerro": 4, "Esparragos": 1, "Aguacate": 2, "Nueces": 3, "Almendras": 3, "Pistachos": 3, "Cacahuetes": 5, "Anacardos": 5, "Pipas": 2, "Naranja": 5, "Platano": 3, "Manzana": 3, "Pera": 3, "Fresas": 2, "Uvas": 1, "Sandía": 4, "Melón": 5, "Mandarina": 4},
+    "gustos_promedio": 3.28,
+    "run": 1,
+    "nodos_generados": 35,
+    "num_alimentos_unicos": 40,
+    "alimentos_unicos": "",
+    "menu_json": {
+      "L_Desayuno": {"alimentos": [{"Huevos": 3}, {"Avena": 2}, {"Naranja": 5}]}, "L_Almuerzo": {"alimentos": [{"Queso": 3}, {"Pan": 1}, {"Fresas": 2}]}, "L_Comida": {"alimentos": [{"Huevos": 3}, {"Pasta": 5}, {"Berenjena": 5}, {"Platano": 3}]}, "L_Merienda": {"alimentos": [{"Pistachos": 3}, {"Manzana": 3}]}, "L_Cena": {"alimentos": [{"Garbanzos": 5}, {"Patatas": 5}, {"Judias Verdes": 4}, {"Sandía": 4}]},
+      "M_Desayuno": {"alimentos": [{"Yogur": 2}, {"Galletas": 4}, {"Pera": 3}]}, "M_Almuerzo": {"alimentos": [{"Pistachos": 3}, {"Manzana": 3}]}, "M_Comida": {"alimentos": [{"Lentejas": 3}, {"Arroz": 4}, {"Lechuga": 5}, {"Pera": 3}]}, "M_Merienda": {"alimentos": [{"Nueces": 3}, {"Uvas": 1}]}, "M_Cena": {"alimentos": [{"Garbanzos": 5}, {"Patatas": 5}, {"Esparragos": 1}, {"Pera": 3}]},
+      "X_Desayuno": {"alimentos": [{"Queso": 3}, {"Pan": 1}, {"Sandía": 4}]}, "X_Almuerzo": {"alimentos": [{"Pipas": 2}, {"Sandía": 4}]}, "X_Comida": {"alimentos": [{"Garbanzos": 5}, {"Pasta": 5}, {"Aguacate": 2}, {"Melón": 5}]}, "X_Merienda": {"alimentos": [{"Nueces": 3}, {"Naranja": 5}]}, "X_Cena": {"alimentos": [{"Guisantes": 3}, {"Pasta": 5}, {"Esparragos": 1}, {"Fresas": 2}]},
+      "J_Desayuno": {"alimentos": [{"Leche": 4}, {"Pan": 1}, {"Sandía": 4}]}, "J_Almuerzo": {"alimentos": [{"Almendras": 3}, {"Fresas": 2}]}, "J_Comida": {"alimentos": [{"Cerdo": 3}, {"Pasta": 5}, {"Berenjena": 5}, {"Uvas": 1}]}, "J_Merienda": {"alimentos": [{"Yogur": 2}, {"Avena": 2}, {"Mandarina": 4}]}, "J_Cena": {"alimentos": [{"Huevos": 3}, {"Boniato": 2}, {"Repollo": 2}, {"Pera": 3}]},
+      "V_Desayuno": {"alimentos": [{"Leche": 4}, {"Cereales": 1}, {"Pera": 3}]}, "V_Almuerzo": {"alimentos": [{"Galletas": 4}, {"Pera": 3}]}, "V_Comida": {"alimentos": [{"Pollo": 4}, {"Patatas": 5}, {"Zanahoria": 4}, {"Melón": 5}]}, "V_Merienda": {"alimentos": [{"Almendras": 3}, {"Fresas": 2}]}, "V_Cena": {"alimentos": [{"Pollo": 4}, {"Pasta": 5}, {"Berenjena": 5}, {"Pera": 3}]},
+      "S_Desayuno": {"alimentos": [{"Yogur": 2}, {"Pan": 1}, {"Sandía": 4}]}, "S_Almuerzo": {"alimentos": [{"Pistachos": 3}, {"Fresas": 2}]}, "S_Comida": {"alimentos": [{"Ternera": 5}, {"Arroz": 4}, {"Judias Verdes": 4}, {"Naranja": 5}]}, "S_Merienda": {"alimentos": [{"Galletas": 4}, {"Platano": 3}]}, "S_Cena": {"alimentos": [{"Cerdo": 3}, {"Arroz": 4}, {"Judias Verdes": 4}, {"Platano": 3}]},
+      "D_Desayuno": {"alimentos": [{"Queso": 3}, {"Pan": 1}, {"Pera": 3}]}, "D_Almuerzo": {"alimentos": [{"Pipas": 2}, {"Mandarina": 4}]}, "D_Comida": {"alimentos": [{"Cerdo": 3}, {"Quinoa": 3}, {"Esparragos": 1}, {"Fresas": 2}]}, "D_Merienda": {"alimentos": [{"Almendras": 3}, {"Naranja": 5}]}, "D_Cena": {"alimentos": [{"Alubias": 1}, {"Patatas": 5}, {"Zanahoria": 4}, {"Melón": 5}]}
+    },
+    "tabla_json": {
+      "L_Desayuno": "Huevos (79g)\nAvena (32g)\nNaranja (142g)", "L_Almuerzo": "Queso (16g)\nPan (23g)\nFresas (83g)", "L_Comida": "Huevos (119g)\nPasta (50g)\nBerenjena (194g)\nPlatano (48g)", "L_Merienda": "Pistachos (5g)\nManzana (238g)", "L_Cena": "Garbanzos (48g)\nPatatas (245g)\nJudias Verdes (149g)\nSandía (160g)",
+      "M_Desayuno": "Yogur (195g)\nGalletas (27g)\nPera (132g)", "M_Almuerzo": "Pistachos (5g)\nManzana (238g)", "M_Comida": "Lentejas (51g)\nArroz (49g)\nLechuga (279g)\nPera (99g)", "M_Merienda": "Nueces (5g)\nUvas (173g)", "M_Cena": "Garbanzos (48g)\nPatatas (245g)\nEsparragos (186g)\nPera (99g)",
+      "X_Desayuno": "Queso (31g)\nPan (46g)\nSandía (213g)", "X_Almuerzo": "Pipas (5g)\nSandía (426g)", "X_Comida": "Garbanzos (48g)\nPasta (50g)\nAguacate (32g)\nMelón (166g)", "X_Merienda": "Nueces (5g)\nNaranja (284g)", "X_Cena": "Guisantes (221g)\nPasta (50g)\nEsparragos (186g)\nFresas (124g)",
+      "J_Desayuno": "Leche (183g)\nPan (46g)\nSandía (213g)", "J_Almuerzo": "Almendras (5g)\nFresas (331g)", "J_Comida": "Cerdo (115g)\nPasta (50g)\nBerenjena (194g)\nUvas (65g)", "J_Merienda": "Yogur (98g)\nAvena (16g)\nMandarina (74g)", "J_Cena": "Huevos (119g)\nBoniato (177g)\nRepollo (160g)\nPera (99g)",
+      "V_Desayuno": "Leche (183g)\nCereales (32g)\nPera (132g)", "V_Almuerzo": "Galletas (14g)\nPera (199g)", "V_Comida": "Pollo (108g)\nPatatas (245g)\nZanahoria (121g)\nMelón (166g)", "V_Merienda": "Almendras (5g)\nFresas (331g)", "V_Cena": "Pollo (108g)\nPasta (50g)\nBerenjena (194g)\nPera (99g)",
+      "S_Desayuno": "Yogur (195g)\nPan (46g)\nSandía (213g)", "S_Almuerzo": "Pistachos (5g)\nFresas (331g)", "S_Comida": "Ternera (136g)\nArroz (49g)\nJudias Verdes (149g)\nNaranja (106g)", "S_Merienda": "Galletas (14g)\nPlatano (95g)", "S_Cena": "Cerdo (115g)\nArroz (49g)\nJudias Verdes (149g)\nPlatano (48g)",
+      "D_Desayuno": "Queso (31g)\nPan (46g)\nPera (132g)", "D_Almuerzo": "Pipas (5g)\nMandarina (298g)", "D_Comida": "Cerdo (115g)\nQuinoa (49g)\nEsparragos (186g)\nFresas (124g)", "D_Merienda": "Almendras (5g)\nNaranja (284g)", "D_Cena": "Alubias (54g)\nPatatas (245g)\nZanahoria (121g)\nMelón (166g)"
+    }
+  },
+  {
+    "perfil": "P10",
+    "email": "p10@test.com",
+    "objetivo": "perder",
+    "alergias": "PES;API",
+    "gustos": {"Pollo": 4, "Huevos": 3, "Ternera": 5, "Pavo": 3, "Cerdo": 3, "Guisantes": 3, "Lentejas": 3, "Garbanzos": 5, "Alubias": 1, "Pan": 1, "Arroz": 4, "Pasta": 5, "Patatas": 5, "Quinoa": 3, "Boniato": 2, "Avena": 2, "Galletas": 4, "Cereales": 1, "Leche": 4, "Yogur": 2, "Queso": 3, "Tomate": 2, "Lechuga": 5, "Pimientos": 5, "Calabacín": 3, "Repollo": 2, "Zanahoria": 4, "Judias Verdes": 4, "Berenjena": 5, "Puerro": 4, "Esparragos": 1, "Aguacate": 2, "Nueces": 3, "Almendras": 3, "Pistachos": 3, "Cacahuetes": 5, "Anacardos": 5, "Pipas": 2, "Naranja": 5, "Platano": 3, "Manzana": 3, "Pera": 3, "Fresas": 2, "Uvas": 1, "Sandía": 4, "Melón": 5, "Mandarina": 4},
+    "gustos_promedio": 3.28,
+    "run": 2,
+    "nodos_generados": 35,
+    "num_alimentos_unicos": 44,
+    "alimentos_unicos": "",
+    "menu_json": {
+      "L_Desayuno": {"alimentos": [{"Huevos": 3}, {"Cereales": 1}, {"Pera": 3}]}, "L_Almuerzo": {"alimentos": [{"Yogur": 2}, {"Galletas": 4}, {"Sandía": 4}]}, "L_Comida": {"alimentos": [{"Cerdo": 3}, {"Pasta": 5}, {"Pimientos": 5}, {"Uvas": 1}]}, "L_Merienda": {"alimentos": [{"Pipas": 2}, {"Naranja": 5}]}, "L_Cena": {"alimentos": [{"Ternera": 5}, {"Arroz": 4}, {"Calabacín": 3}, {"Uvas": 1}]},
+      "M_Desayuno": {"alimentos": [{"Yogur": 2}, {"Galletas": 4}, {"Uvas": 1}]}, "M_Almuerzo": {"alimentos": [{"Nueces": 3}, {"Fresas": 2}]}, "M_Comida": {"alimentos": [{"Pollo": 4}, {"Arroz": 4}, {"Tomate": 2}, {"Melón": 5}]}, "M_Merienda": {"alimentos": [{"Anacardos": 5}, {"Melón": 5}]}, "M_Cena": {"alimentos": [{"Cerdo": 3}, {"Arroz": 4}, {"Zanahoria": 4}, {"Mandarina": 4}]},
+      "X_Desayuno": {"alimentos": [{"Leche": 4}, {"Pan": 1}, {"Pera": 3}]}, "X_Almuerzo": {"alimentos": [{"Yogur": 2}, {"Avena": 2}, {"Melón": 5}]}, "X_Comida": {"alimentos": [{"Guisantes": 3}, {"Pasta": 5}, {"Tomate": 2}, {"Mandarina": 4}]}, "X_Merienda": {"alimentos": [{"Pistachos": 3}, {"Uvas": 1}]}, "X_Cena": {"alimentos": [{"Garbanzos": 5}, {"Patatas": 5}, {"Berenjena": 5}, {"Uvas": 1}]},
+      "J_Desayuno": {"alimentos": [{"Huevos": 3}, {"Leche": 4}, {"Pan": 1}, {"Pera": 3}]}, "J_Almuerzo": {"alimentos": [{"Pistachos": 3}, {"Naranja": 5}]}, "J_Comida": {"alimentos": [{"Lentejas": 3}, {"Patatas": 5}, {"Judias Verdes": 4}, {"Platano": 3}]}, "J_Merienda": {"alimentos": [{"Cacahuetes": 5}, {"Sandía": 4}]}, "J_Cena": {"alimentos": [{"Alubias": 1}, {"Patatas": 5}, {"Pimientos": 5}, {"Fresas": 2}]},
+      "V_Desayuno": {"alimentos": [{"Huevos": 3}, {"Yogur": 2}, {"Avena": 2}, {"Fresas": 2}]}, "V_Almuerzo": {"alimentos": [{"Cacahuetes": 5}, {"Manzana": 3}]}, "V_Comida": {"alimentos": [{"Alubias": 1}, {"Arroz": 4}, {"Zanahoria": 4}, {"Naranja": 5}]}, "V_Merienda": {"alimentos": [{"Queso": 3}, {"Pan": 1}, {"Pera": 3}]}, "V_Cena": {"alimentos": [{"Lentejas": 3}, {"Patatas": 5}, {"Puerro": 4}, {"Manzana": 3}]},
+      "S_Desayuno": {"alimentos": [{"Queso": 3}, {"Pan": 1}, {"Fresas": 2}]}, "S_Almuerzo": {"alimentos": [{"Pistachos": 3}, {"Naranja": 5}]}, "S_Comida": {"alimentos": [{"Ternera": 5}, {"Pasta": 5}, {"Esparragos": 1}, {"Pera": 3}]}, "S_Merienda": {"alimentos": [{"Almendras": 3}, {"Melón": 5}]}, "S_Cena": {"alimentos": [{"Huevos": 3}, {"Quinoa": 3}, {"Repollo": 2}, {"Melón": 5}]},
+      "D_Desayuno": {"alimentos": [{"Huevos": 3}, {"Avena": 2}, {"Naranja": 5}]}, "D_Almuerzo": {"alimentos": [{"Queso": 3}, {"Pan": 1}, {"Fresas": 2}]}, "D_Comida": {"alimentos": [{"Pollo": 4}, {"Arroz": 4}, {"Aguacate": 2}, {"Pera": 3}]}, "D_Merienda": {"alimentos": [{"Cacahuetes": 5}, {"Naranja": 5}]}, "D_Cena": {"alimentos": [{"Cerdo": 3}, {"Quinoa": 3}, {"Judias Verdes": 4}, {"Pera": 3}]}
+    },
+    "tabla_json": {
+      "L_Desayuno": "Huevos (79g)\nCereales (32g)\nPera (132g)", "L_Almuerzo": "Yogur (98g)\nGalletas (14g)\nSandía (106g)", "L_Comida": "Cerdo (115g)\nPasta (50g)\nPimientos (154g)\nUvas (65g)", "L_Merienda": "Pipas (5g)\nNaranja (284g)", "L_Cena": "Ternera (136g)\nArroz (49g)\nCalabacín (263g)\nUvas (65g)",
+      "M_Desayuno": "Yogur (195g)\nGalletas (27g)\nUvas (86g)", "M_Almuerzo": "Nueces (5g)\nFresas (331g)", "M_Comida": "Pollo (108g)\nArroz (49g)\nTomate (235g)\nMelón (166g)", "M_Merienda": "Anacardos (5g)\nMelón (441g)", "M_Cena": "Cerdo (115g)\nArroz (49g)\nZanahoria (121g)\nMandarina (112g)",
+      "X_Desayuno": "Leche (183g)\nPan (46g)\nPera (132g)", "X_Almuerzo": "Yogur (98g)\nAvena (16g)\nMelón (110g)", "X_Comida": "Guisantes (221g)\nPasta (50g)\nTomate (235g)\nMandarina (112g)", "X_Merienda": "Pistachos (5g)\nUvas (173g)", "X_Cena": "Garbanzos (48g)\nPatatas (245g)\nBerenjena (194g)\nUvas (65g)",
+      "J_Desayuno": "Huevos (79g)\nLeche (183g)\nPan (46g)\nPera (-132g)", "J_Almuerzo": "Pistachos (5g)\nNaranja (284g)", "J_Comida": "Lentejas (51g)\nPatatas (245g)\nJudias Verdes (149g)\nPlatano (48g)", "J_Merienda": "Cacahuetes (5g)\nSandía (426g)", "J_Cena": "Alubias (54g)\nPatatas (245g)\nPimientos (154g)\nFresas (124g)",
+      "V_Desayuno": "Huevos (79g)\nYogur (195g)\nAvena (32g)\nFresas (-166g)", "V_Almuerzo": "Cacahuetes (5g)\nManzana (238g)", "V_Comida": "Alubias (54g)\nArroz (49g)\nZanahoria (121g)\nNaranja (106g)", "V_Merienda": "Queso (16g)\nPan (23g)\nPera (66g)", "V_Cena": "Lentejas (51g)\nPatatas (245g)\nPuerro (106g)\nManzana (89g)",
+      "S_Desayuno": "Queso (31g)\nPan (46g)\nFresas (166g)", "S_Almuerzo": "Pistachos (5g)\nNaranja (284g)", "S_Comida": "Ternera (136g)\nPasta (50g)\nEsparragos (186g)\nPera (99g)", "S_Merienda": "Almendras (5g)\nMelón (441g)", "S_Cena": "Huevos (119g)\nQuinoa (49g)\nRepollo (160g)\nMelón (166g)",
+      "D_Desayuno": "Huevos (79g)\nAvena (32g)\nNaranja (142g)", "D_Almuerzo": "Queso (16g)\nPan (23g)\nFresas (83g)", "D_Comida": "Pollo (108g)\nArroz (49g)\nAguacate (32g)\nPera (99g)", "D_Merienda": "Cacahuetes (5g)\nNaranja (284g)", "D_Cena": "Cerdo (115g)\nQuinoa (49g)\nJudias Verdes (149g)\nPera (99g)"
+    }
+  },
+  {
+    "perfil": "P10",
+    "email": "p10@test.com",
+    "objetivo": "perder",
+    "alergias": "PES;API",
+    "gustos": {"Pollo": 4, "Huevos": 3, "Ternera": 5, "Pavo": 3, "Cerdo": 3, "Guisantes": 3, "Lentejas": 3, "Garbanzos": 5, "Alubias": 1, "Pan": 1, "Arroz": 4, "Pasta": 5, "Patatas": 5, "Quinoa": 3, "Boniato": 2, "Avena": 2, "Galletas": 4, "Cereales": 1, "Leche": 4, "Yogur": 2, "Queso": 3, "Tomate": 2, "Lechuga": 5, "Pimientos": 5, "Calabacín": 3, "Repollo": 2, "Zanahoria": 4, "Judias Verdes": 4, "Berenjena": 5, "Puerro": 4, "Esparragos": 1, "Aguacate": 2, "Nueces": 3, "Almendras": 3, "Pistachos": 3, "Cacahuetes": 5, "Anacardos": 5, "Pipas": 2, "Naranja": 5, "Platano": 3, "Manzana": 3, "Pera": 3, "Fresas": 2, "Uvas": 1, "Sandía": 4, "Melón": 5, "Mandarina": 4},
+    "gustos_promedio": 3.28,
+    "run": 3,
+    "nodos_generados": 35,
+    "num_alimentos_unicos": 42,
+    "alimentos_unicos": "",
+    "menu_json": {
+      "L_Desayuno": {"alimentos": [{"Leche": 4}, {"Galletas": 4}, {"Fresas": 2}]}, "L_Almuerzo": {"alimentos": [{"Nueces": 3}, {"Mandarina": 4}]}, "L_Comida": {"alimentos": [{"Lentejas": 3}, {"Arroz": 4}, {"Puerro": 4}, {"Platano": 3}]}, "L_Merienda": {"alimentos": [{"Pistachos": 3}, {"Mandarina": 4}]}, "L_Cena": {"alimentos": [{"Lentejas": 3}, {"Arroz": 4}, {"Esparragos": 1}, {"Platano": 3}]},
+      "M_Desayuno": {"alimentos": [{"Leche": 4}, {"Avena": 2}, {"Naranja": 5}]}, "M_Almuerzo": {"alimentos": [{"Nueces": 3}, {"Naranja": 5}]}, "M_Comida": {"alimentos": [{"Alubias": 1}, {"Patatas": 5}, {"Judias Verdes": 4}, {"Uvas": 1}]}, "M_Merienda": {"alimentos": [{"Anacardos": 5}, {"Pera": 3}]}, "M_Cena": {"alimentos": [{"Guisantes": 3}, {"Boniato": 2}, {"Repollo": 2}, {"Pera": 3}]},
+      "X_Desayuno": {"alimentos": [{"Huevos": 3}, {"Yogur": 2}, {"Galletas": 4}, {"Manzana": 3}]}, "X_Almuerzo": {"alimentos": [{"Galletas": 4}, {"Uvas": 1}]}, "X_Comida": {"alimentos": [{"Guisantes": 3}, {"Quinoa": 3}, {"Repollo": 2}, {"Uvas": 1}]}, "X_Merienda": {"alimentos": [{"Pipas": 2}, {"Platano": 3}]}, "X_Cena": {"alimentos": [{"Alubias": 1}, {"Arroz": 4}, {"Pimientos": 5}, {"Melón": 5}]},
+      "J_Desayuno": {"alimentos": [{"Huevos": 3}, {"Leche": 4}, {"Galletas": 4}, {"Mandarina": 4}]}, "J_Almuerzo": {"alimentos": [{"Pistachos": 3}, {"Platano": 3}]}, "J_Comida": {"alimentos": [{"Pollo": 4}, {"Quinoa": 3}, {"Zanahoria": 4}, {"Naranja": 5}]}, "J_Merienda": {"alimentos": [{"Queso": 3}, {"Pan": 1}, {"Platano": 3}]}, "J_Cena": {"alimentos": [{"Pollo": 4}, {"Pasta": 5}, {"Puerro": 4}, {"Melón": 5}]},
+      "V_Desayuno": {"alimentos": [{"Huevos": 3}, {"Cereales": 1}, {"Mandarina": 4}]}, "V_Almuerzo": {"alimentos": [{"Anacardos": 5}, {"Sandía": 4}]}, "V_Comida": {"alimentos": [{"Guisantes": 3}, {"Pasta": 5}, {"Zanahoria": 4}, {"Naranja": 5}]}, "V_Merienda": {"alimentos": [{"Cacahuetes": 5}, {"Mandarina": 4}]}, "V_Cena": {"alimentos": [{"Lentejas": 3}, {"Patatas": 5}, {"Puerro": 4}, {"Uvas": 1}]},
+      "S_Desayuno": {"alimentos": [{"Queso": 3}, {"Pan": 1}, {"Uvas": 1}]}, "S_Almuerzo": {"alimentos": [{"Pistachos": 3}, {"Platano": 3}]}, "S_Comida": {"alimentos": [{"Alubias": 1}, {"Arroz": 4}, {"Lechuga": 5}, {"Pera": 3}]}, "S_Merienda": {"alimentos": [{"Anacardos": 5}, {"Pera": 3}]}, "S_Cena": {"alimentos": [{"Ternera": 5}, {"Arroz": 4}, {"Esparragos": 1}, {"Melón": 5}]},
+      "D_Desayuno": {"alimentos": [{"Huevos": 3}, {"Yogur": 2}, {"Avena": 2}, {"Mandarina": 4}]}, "D_Almuerzo": {"alimentos": [{"Cacahuetes": 5}, {"Mandarina": 4}]}, "D_Comida": {"alimentos": [{"Guisantes": 3}, {"Patatas": 5}, {"Calabacín": 3}, {"Uvas": 1}]}, "D_Merienda": {"alimentos": [{"Anacardos": 5}, {"Sandía": 4}]}, "D_Cena": {"alimentos": [{"Cerdo": 3}, {"Quinoa": 3}, {"Berenjena": 5}, {"Manzana": 3}]}
+    },
+    "tabla_json": {
+      "L_Desayuno": "Leche (183g)\nGalletas (27g)\nFresas (166g)", "L_Almuerzo": "Nueces (5g)\nMandarina (298g)", "L_Comida": "Lentejas (51g)\nArroz (49g)\nPuerro (106g)\nPlatano (48g)", "L_Merienda": "Pistachos (5g)\nMandarina (298g)", "L_Cena": "Lentejas (51g)\nArroz (49g)\nEsparragos (186g)\nPlatano (48g)",
+      "M_Desayuno": "Leche (183g)\nAvena (32g)\nNaranja (142g)", "M_Almuerzo": "Nueces (5g)\nNaranja (284g)", "M_Comida": "Alubias (54g)\nPatatas (245g)\nJudias Verdes (149g)\nUvas (65g)", "M_Merienda": "Anacardos (5g)\nPera (265g)", "M_Cena": "Guisantes (221g)\nBoniato (177g)\nRepollo (160g)\nPera (99g)",
+      "X_Desayuno": "Huevos (79g)\nYogur (195g)\nGalletas (27g)\nManzana (-119g)", "X_Almuerzo": "Galletas (14g)\nUvas (130g)", "X_Comida": "Guisantes (221g)\nQuinoa (49g)\nRepollo (160g)\nUvas (65g)", "X_Merienda": "Pipas (5g)\nPlatano (127g)", "X_Cena": "Alubias (54g)\nArroz (49g)\nPimientos (154g)\nMelón (166g)",
+      "J_Desayuno": "Huevos (79g)\nLeche (183g)\nGalletas (27g)\nMandarina (-149g)", "J_Almuerzo": "Pistachos (5g)\nPlatano (127g)", "J_Comida": "Pollo (108g)\nQuinoa (49g)\nZanahoria (121g)\nNaranja (106g)", "J_Merienda": "Queso (16g)\nPan (23g)\nPlatano (32g)", "J_Cena": "Pollo (108g)\nPasta (50g)\nPuerro (106g)\nMelón (166g)",
+      "V_Desayuno": "Huevos (79g)\nCereales (32g)\nMandarina (149g)", "V_Almuerzo": "Anacardos (5g)\nSandía (426g)", "V_Comida": "Guisantes (221g)\nPasta (50g)\nZanahoria (121g)\nNaranja (106g)", "V_Merienda": "Cacahuetes (5g)\nMandarina (298g)", "V_Cena": "Lentejas (51g)\nPatatas (245g)\nPuerro (106g)\nUvas (65g)",
+      "S_Desayuno": "Queso (31g)\nPan (46g)\nUvas (86g)", "S_Almuerzo": "Pistachos (5g)\nPlatano (127g)", "S_Comida": "Alubias (54g)\nArroz (49g)\nLechuga (279g)\nPera (99g)", "S_Merienda": "Anacardos (5g)\nPera (265g)", "S_Cena": "Ternera (136g)\nArroz (49g)\nEsparragos (186g)\nMelón (166g)",
+      "D_Desayuno": "Huevos (79g)\nYogur (195g)\nAvena (32g)\nMandarina (-149g)", "D_Almuerzo": "Cacahuetes (5g)\nMandarina (298g)", "D_Comida": "Guisantes (221g)\nPatatas (245g)\nCalabacín (263g)\nUvas (65g)", "D_Merienda": "Anacardos (5g)\nSandía (426g)", "D_Cena": "Cerdo (115g)\nQuinoa (49g)\nBerenjena (194g)\nManzana (89g)"
+    }
+  }
+]
