@@ -171,10 +171,8 @@ def calcular_cantidades_alimentos(menu_semanal, alimentos_usuario, datos_usuario
  
     # Definimos las filas (comidas) y mapeamos las letras a días completos
     orden_comidas = ["Desayuno", "Almuerzo", "Comida", "Merienda", "Cena"]
-    mapa_dias = {
-        "L": "Lunes", "M": "Martes", "X": "Miércoles", 
-        "J": "Jueves", "V": "Viernes", "S": "Sábado", "D": "Domingo"
-    }
+    dias_ordenados = ("Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado", "Domingo")
+    mapa_dias = dict(zip(("L", "M", "X", "J", "V", "S", "D"), dias_ordenados))
 
     # Inicializamos la matriz de comidas (Filas)
     matriz_menu = {comida: {} for comida in orden_comidas}
@@ -198,6 +196,7 @@ def calcular_cantidades_alimentos(menu_semanal, alimentos_usuario, datos_usuario
         n_alimentos_comida = len(alimentos)
         nalimento=0
         cal_acumuladas_comida = 0
+        calorias_alimento = 0
         calorias_comida = calorias_diarias * porcentajes_comidas.get(comida_nombre, 0)
         for alimento in alimentos:
             nalimento=nalimento+1
@@ -223,14 +222,16 @@ def calcular_cantidades_alimentos(menu_semanal, alimentos_usuario, datos_usuario
                     )
                 elif calorias_comida > cal_acumuladas_comida and nalimento < n_alimentos_comida:    
                     if nalimento == n_alimentos_comida-1:
-                        calorias_alimento = (calorias_comida - cal_acumuladas_comida)/2  
+                        calorias_alimento = (calorias_comida - cal_acumuladas_comida)/2
                     else:    
                         calorias_alimento = calorias_comida - cal_acumuladas_comida  # Asignamos lo que queda de la comida si no hay macro principal definido
+                else:
+                    calorias_alimento = max(calorias_comida - cal_acumuladas_comida, 0)
                 cal_acumuladas_comida += calorias_alimento
                 cal_acumuladas_dia += calorias_alimento
                 cantidad_gramos = round((calorias_alimento / calorias_100g) * 100)
                 if cantidad_gramos > 250:
-                    cantidad_gramos = 250
+                    cantidad_gramos = 253
                 #st.write(f"Calorías asignadas al ingrediente {alimento}: {calorias_alimento} kcal, Cantidad calculada: {cantidad_gramos} g")
             else:
                 cantidad_gramos = 10000  # Valor por defecto si no se encuentra información nutricional, que no debería ocurrir
@@ -244,10 +245,7 @@ def calcular_cantidades_alimentos(menu_semanal, alimentos_usuario, datos_usuario
         if comida_nombre in matriz_menu:
             matriz_menu[comida_nombre][dia_nombre] = "\n".join(alimentos_formateados)
     
-    # 3. Convertimos a DataFrame y transponemos (.T) 
-    df_menu = pd.DataFrame(matriz_menu).T
-    # Ordenamos las columnas explícitamente para que siga el orden Lunes -> Domingo
-    df_menu = df_menu.reindex(columns=list(mapa_dias.values()))
+    df_menu = pd.DataFrame(matriz_menu, index=dias_ordenados).T
 
     # Dibujamos la tabla en Streamlit
     st.subheader("Plan Nutricional Semanal")
@@ -255,5 +253,8 @@ def calcular_cantidades_alimentos(menu_semanal, alimentos_usuario, datos_usuario
         st.write("⚠️ En este caso la leche es leche vegetal, de tu elección, porque las propiedades son similares y no contiene alérgenos.")
     else:
         None
-
+    if "GLU" in st.session_state.preferencias['alergias']:
+        st.write("⚠️ En este caso los alimentos que contengan cereales, son alimentos sin gluten de tu elección, porque las propiedades son similares y no contienen alérgenos.")
+    else:
+        None
     return df_menu

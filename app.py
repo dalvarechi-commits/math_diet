@@ -33,13 +33,13 @@ if "alimentos" not in st.session_state:
         try:
             with alimentos_path_user.open("r", encoding="utf-8") as f:
                 st.session_state.alimentos_user = json.load(f)
-                st.write(f"✅ Cargado el fichero de alimentos: {alimentos_path_user}")
+                
         except FileNotFoundError:
             with alimentos_path_default.open("r", encoding="utf-8") as f:
                 st.session_state.alimentos = json.load(f)
                 st.session_state.alimentos_user = st.session_state.alimentos
                 
-                st.write(f"✅ Cargado el fichero de alimentos: {alimentos_path_default}")
+                
             # Simulación por si aún no creas el archivo
         except Exception as e:
             st.error(f"Error cargando {alimentos_path_default}: {e}")
@@ -53,7 +53,7 @@ else:
     try:
         with alimentos_path_user.open("r", encoding="utf-8") as f:
             st.session_state.alimentos_user = json.load(f)
-            st.write(f"✅ Cargado el fichero de alimentos: {alimentos_path_user}")
+            
         
         
     except Exception as e:
@@ -152,6 +152,7 @@ with tab1:
             st.session_state.datos = datos_cargados
             st.session_state.preferencias = datos_cargados.get('preferencias')
             st.session_state.objetivo = datos_cargados.get('objetivo')
+            st.session_state.distribucion = menu.calcular_distribucion_nutricional(st.session_state.objetivo)
             objetivo_combo = st.session_state.objetivo
             if objetivo_combo == "ganar_deportista":
                 objetivo_combo = "ganar"
@@ -275,7 +276,13 @@ with tab4:
             st.pyplot(fig2, use_container_width=True)
             menu_aleatorio=grafo.generar_menu_aleatorio(grafo_personalizado, nodo_final="USARIO")
             #st.write("Cantidades de alimentos:")
-            st.write(menu.calcular_cantidades_alimentos(menu_aleatorio, st.session_state.alimentos_user, st.session_state.datos, st.session_state.categorias))
+            tabla_menu = menu.calcular_cantidades_alimentos(
+                menu_aleatorio,
+                st.session_state.alimentos_user,
+                st.session_state.datos,
+                st.session_state.categorias,
+            )
+            st.table(tabla_menu)
         else:
             st.warning('No se pudo generar el grafo. Revisa el archivo de adyacencia.')
 

@@ -9,12 +9,12 @@
   "tmb": 1552.5,
   "GETD": 3105.0,
   "actividad_diaria": "Actividad a nivel profesional",
-  "objetivo": "ganar_deportista",
-  "calorias": 3415.5000000000005,
-  "gramos_proteina": 102.60000000000001,
   "preferencias": {
-    "alergias": []
+    "alergias": [
+      "GLU"
+    ]
   },
+  "objetivo": "ganar_deportista",
   "gustos": {
     "Pollo": 1,
     "Pavo": 5,
