@@ -196,6 +196,7 @@ def calcular_cantidades_alimentos(menu_semanal, alimentos_usuario, datos_usuario
         n_alimentos_comida = len(alimentos)
         nalimento=0
         cal_acumuladas_comida = 0
+        calorias_alimento = 0
         calorias_comida = calorias_diarias * porcentajes_comidas.get(comida_nombre, 0)
         for alimento in alimentos:
             nalimento=nalimento+1
@@ -221,14 +222,16 @@ def calcular_cantidades_alimentos(menu_semanal, alimentos_usuario, datos_usuario
                     )
                 elif calorias_comida > cal_acumuladas_comida and nalimento < n_alimentos_comida:    
                     if nalimento == n_alimentos_comida-1:
-                        calorias_alimento = (calorias_comida - cal_acumuladas_comida)/2  
+                        calorias_alimento = (calorias_comida - cal_acumuladas_comida)/2
                     else:    
                         calorias_alimento = calorias_comida - cal_acumuladas_comida  # Asignamos lo que queda de la comida si no hay macro principal definido
+                else:
+                    calorias_alimento = max(calorias_comida - cal_acumuladas_comida, 0)
                 cal_acumuladas_comida += calorias_alimento
                 cal_acumuladas_dia += calorias_alimento
                 cantidad_gramos = round((calorias_alimento / calorias_100g) * 100)
                 if cantidad_gramos > 250:
-                    cantidad_gramos = 250
+                    cantidad_gramos = 253
                 #st.write(f"Calorías asignadas al ingrediente {alimento}: {calorias_alimento} kcal, Cantidad calculada: {cantidad_gramos} g")
             else:
                 cantidad_gramos = 10000  # Valor por defecto si no se encuentra información nutricional, que no debería ocurrir

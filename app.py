@@ -152,6 +152,7 @@ with tab1:
             st.session_state.datos = datos_cargados
             st.session_state.preferencias = datos_cargados.get('preferencias')
             st.session_state.objetivo = datos_cargados.get('objetivo')
+            st.session_state.distribucion = menu.calcular_distribucion_nutricional(st.session_state.objetivo)
             objetivo_combo = st.session_state.objetivo
             if objetivo_combo == "ganar_deportista":
                 objetivo_combo = "ganar"
