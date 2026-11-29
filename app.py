@@ -134,7 +134,7 @@ def _guardar_datos_usuario():
         "gustos": st.session_state.get("gustos"),
     }
     with open(datos_path, "w", encoding="utf-8") as f:
-        json.dump(user_data, f, ensure_ascii=False, indent=2)
+        json.dump(user_data, f, ensure_ascii=False, indent=2) 
 
 
 tab1, tab2, tab3, tab4 = st.tabs(["Datos Biométricos", "Objetivo Nutricional","Alergias y Restricciones", "Gustos Alimentarios"])
@@ -149,7 +149,7 @@ with tab1:
         if datos_path.exists():
             with open(datos_path, 'r', encoding='utf-8') as f:
                 datos_cargados = json.load(f)
-            st.session_state.datos = datos_cargados
+            st.session_state.datos = datos_cargados 
             st.session_state.preferencias = datos_cargados.get('preferencias')
             st.session_state.objetivo = datos_cargados.get('objetivo')
             st.session_state.distribucion = menu.calcular_distribucion_nutricional(st.session_state.objetivo)
