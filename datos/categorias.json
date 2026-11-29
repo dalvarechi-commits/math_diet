@@ -48,7 +48,7 @@
         },
     "Carne roja":
         {
-            "color": "mistyrose",     
+            "color": "firebrick",
             "macroprincipal": "proteína",
             "capa": 1
         },
@@ -66,7 +66,7 @@
         },
     "Pescado y marisco":
         {
-            "color": "salmon",
+            "color": "deepskyblue",
             "macroprincipal": "proteína",
             "capa": 1
         },
@@ -91,7 +91,7 @@
         },
     "Fuente de carbohidratos desayuno":
         {
-            "color": "wheat",
+            "color": "darkorange",
             "macroprincipal": "carbohidrato",
             "capa": 2
         },
