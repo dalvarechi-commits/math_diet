@@ -156,7 +156,7 @@ def pedirGustos(alimentos, defaults=None):
                     if info.get("categoria") != cat:
                         continue
                     # Obtener el id_bedca del alimento
-                    st.write(f"Valoración actual : {default_gustos.get(alimento_key)}")
+                    #st.write(f"Valoración actual : {default_gustos.get(alimento_key)}")
                     # Intenta cargar del defaults del usuario (puede esta bajo alimento_key), luego la valoracion actual, si no, 3
                     default_val = info.get('valoracion_usuario')
                     if default_val is None:
