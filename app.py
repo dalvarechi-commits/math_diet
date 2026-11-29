@@ -251,13 +251,14 @@ with tab4:
         _guardar_datos_usuario()
     # Botón para procesar o guardar los datos en el archivo
     st.divider()
-    if st.button("Guardar y Actualizar Grafo", type="primary"):
-        with open(Path(__file__).resolve().parent / "datos" / f"alimentos_{st.session_state.datos['email']}.json", "w", encoding="utf-8") as f:
-            json.dump(st.session_state.alimentos_user, f, ensure_ascii=False, indent=2)
-            #st.session_state.alimentos = json.load(f)
-            st.markdown(f"✅ Guardado el fichero de alimentos: alimentos_{st.session_state.datos['email']}.json")
+    if st.session_state.datos_completados and st.session_state.preferencias_completadas and st.session_state.objetivo_completado:
+        if st.button("Guardar y Actualizar Grafo", type="primary"):
+            with open(Path(__file__).resolve().parent / "datos" / f"alimentos_{st.session_state.datos['email']}.json", "w", encoding="utf-8") as f:
+                json.dump(st.session_state.alimentos_user, f, ensure_ascii=False, indent=2)
+                #st.session_state.alimentos = json.load(f)
+                st.markdown(f"✅ Guardado el fichero de alimentos: alimentos_{st.session_state.datos['email']}.json")
 
-        st.success("¡Objeto 'alimentos' actualizado y guardado con éxito!")
+            st.success("¡Objeto 'alimentos' actualizado y guardado con éxito!")
 
   
         fig = grafo.pintarGrafo()
