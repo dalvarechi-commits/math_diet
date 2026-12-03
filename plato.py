@@ -2,23 +2,26 @@ import streamlit as st
 import plotly.graph_objects as go
 
 def dibujar_plato(objetivo):
-    
+    datos = st.session_state.get("datos")
+    if not isinstance(datos, dict) or not datos:
+        st.error("⚠️ Antes de dibujar el plato, completa el formulario de datos biometricos.")
+        return
 
     st.caption("Ajustado según los principios de la International Society of Sports Nutrition (ISSN) y Harvard.")
 
    
-    sexo = st.session_state.datos.get("sexo", "Mujer")
-    edad = st.session_state.datos.get("edad", 25)
-    peso = st.session_state.datos.get("peso", 60.0)
-    altura = st.session_state.datos.get("altura", 165)
+    sexo = datos.get("sexo", "Mujer")
+    edad = datos.get("edad", 25)
+    peso = datos.get("peso", 60.0)
+    altura = datos.get("altura", 165)
 
-    actividad = st.session_state.datos.get("actividad_diaria", "Sedentario (Poco o nada de ejercicio)")
+    actividad = datos.get("actividad_diaria", "Sedentario (Poco o nada de ejercicio)")
 
    # objetivo = st.session_state.datos.get("objetivo", "Mantener Peso")
 
  
-    GETD = st.session_state.datos.get("GETD", 2400)  # Valor por defecto si no se encuentra
-    st.write(f"Objetivo Nutricional en plato: {objetivo} y actividad diaria: {actividad}")
+    GETD = datos.get("GETD", 2400)  # Valor por defecto si no se encuentra
+    #st.write(f"Objetivo Nutricional en plato: {objetivo} y actividad diaria: {actividad}")
 
     # Lógica de Distribución Corregida
     if objetivo == "ganar":
@@ -63,9 +66,9 @@ def dibujar_plato(objetivo):
             "Frutas y derivados": 15
         }
         g_prot_kg = 0.8
-    st.session_state.datos["calorias"] = calorias
+    datos["calorias"] = calorias
     gramos_proteina = peso * g_prot_kg
-    st.session_state.datos["gramos_proteina"] = gramos_proteina
+    datos["gramos_proteina"] = gramos_proteina
     colores = ["#2ECC71", "#E42E2E", "#E9E177", "#A367E7FF"]
     col1, col2 = st.columns([1, 1])
 

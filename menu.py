@@ -65,7 +65,7 @@ def calcular_logit_alimento(alimento, alimentos,objetivos=None, distribucion=Non
 
         except (ValueError, TypeError):
                 distribucion_categoria = 1.0  # Valor de respaldo si el dato no es convertible
-                st.write(f"distribucion_categoria error")
+                #st.write(f"distribucion_categoria error")
     try:
         nalimentos_categoria = nalimentos_por_cat(categoria, alimentos)
         peso_base = float(distribucion_categoria)/nalimentos_categoria if nalimentos_categoria != 0 else 1.0
@@ -76,16 +76,17 @@ def calcular_logit_alimento(alimento, alimentos,objetivos=None, distribucion=Non
         peso_base = 1 
     
     
-    p_gust = 1
-        
-    try:
-        p_gust = int(st.query_params.get("tipo"))
-        #st.write(f"Parámetro peso_gusto: {p_gust}")
-    except:
-        p_gust = 1
-        #st.write(f"Parámetro peso_gusto no especificado, usando valor por defecto: {p_gust}")
-        
-    w = p_gust
+    parametro_tipo = st.query_params.get("tipo")
+    if parametro_tipo is None:
+        w = 1.0
+    else:
+        try:
+            w = float(parametro_tipo)
+        except (TypeError, ValueError) as error:
+            raise ValueError("El parámetro tipo debe ser un número entre 0 y 1.") from error
+        if not math.isfinite(w) or not 0 <= w <= 1:
+            raise ValueError("El parámetro tipo debe estar entre 0 y 1.")
+
     l= 1
 
     

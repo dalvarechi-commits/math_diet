@@ -1,6 +1,7 @@
 from altair import value
 import streamlit as st
 import formulario
+import base64
 import json
 from pathlib import Path
 import matplotlib.pyplot as plt
@@ -11,11 +12,20 @@ import menu
 import plato
 
 
-st.set_page_config(page_title="Math Diet", layout="wide")
+st.set_page_config(page_title="Math Diet", layout="wide") 
+estilos_path = Path(__file__).resolve().parent / "estilos"
+css = (estilos_path / "estilos.css").read_text(encoding="utf-8")
+fondo_base64 = base64.b64encode((estilos_path / "fondo1.jpg").read_bytes()).decode("ascii")
+css = css.replace(
+    "url('./estilos/fondo1.jpg')",
+    f"url('data:image/jpeg;base64,{fondo_base64}')",
+)
+st.markdown(f"<style>{css}</style>", unsafe_allow_html=True)
+
 alimentos_path_user = Path(__file__).resolve().parent / "datos" / f"alimentos.json"        
 alimentos_path_default = Path(__file__).resolve().parent / "datos" / "alimentos.json"
 
-datos_path_user = Path(__file__).resolve().parent / "datos" / f"datosuser.json"
+datos_path_user = Path(__file__).resolve().parent / "datos" / f"datosuser.json" 
 categorias_path = Path(__file__).resolve().parent / "datos" / f"categorias.json"
 
 with categorias_path.open("r", encoding="utf-8") as f:
@@ -171,7 +181,7 @@ with tab1:
             with open(alimentos_path_user, 'r', encoding='utf-8') as f:
               
                 st.session_state.alimentos_user = json.load(f)
-
+ 
             st.success(f"✅ Fichero de alimentos cargado para: {cargar_email}")
         else:
             st.error("No se encontró el fichero de alimentos.")
@@ -201,7 +211,7 @@ with tab2:
     defaults_obj = st.session_state.get('objetivo')
     objetivo_form = formulario.pedirObjetivoNutricional(defaults_obj)
     objetivo_visible = objetivo_form or st.session_state.get('objetivo')
-    st.markdown(f"Objetivo seleccionado: {objetivo_visible if objetivo_visible else 'No establecido'}")
+   # st.markdown(f"Objetivo seleccionado: {objetivo_visible if objetivo_visible else 'No establecido'}")
 
     if objetivo_form:
         st.session_state.objetivo_completado = True
@@ -224,14 +234,9 @@ with tab3:
         st.session_state.preferencias_completadas = True
         st.session_state.preferencias = preferencias
         st.success("✅ Preferencias alimentarias completadas")
-        st.markdown("Alergias alimentarias seleccionadas:")
-        for alergia in preferencias["alergias"]:
-            st.markdown(f"- {preferencias_labels[alergia]}")
+        
         _guardar_datos_usuario()
-    elif st.session_state.preferencias:
-        st.markdown("Alergias alimentarias seleccionadas:")
-        for alergia in st.session_state.preferencias["alergias"]:
-            st.markdown(f"- {preferencias_labels[alergia]}")
+     
     else:
         st.markdown("Completa el formulario de alergias y restricciones alimentarias para ver los resultados.")
     
@@ -251,13 +256,14 @@ with tab4:
         _guardar_datos_usuario()
     # Botón para procesar o guardar los datos en el archivo
     st.divider()
-    if st.button("Guardar y Actualizar Grafo", type="primary"):
-        with open(Path(__file__).resolve().parent / "datos" / f"alimentos_{st.session_state.datos['email']}.json", "w", encoding="utf-8") as f:
-            json.dump(st.session_state.alimentos_user, f, ensure_ascii=False, indent=2)
-            #st.session_state.alimentos = json.load(f)
-            st.markdown(f"✅ Guardado el fichero de alimentos: alimentos_{st.session_state.datos['email']}.json")
+    if st.session_state.datos_completados and st.session_state.preferencias_completadas and st.session_state.objetivo_completado:
+        if st.button("Guardar y Actualizar Grafo", type="primary"):
+            with open(Path(__file__).resolve().parent / "datos" / f"alimentos_{st.session_state.datos['email']}.json", "w", encoding="utf-8") as f:
+                json.dump(st.session_state.alimentos_user, f, ensure_ascii=False, indent=2)
+                #st.session_state.alimentos = json.load(f)
+                st.markdown(f"✅ Guardado el fichero de alimentos: alimentos_{st.session_state.datos['email']}.json")
 
-        st.success("¡Objeto 'alimentos' actualizado y guardado con éxito!")
+            st.success("¡Objeto 'alimentos' actualizado y guardado con éxito!")
 
   
         fig = grafo.pintarGrafo()

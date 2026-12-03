@@ -151,7 +151,7 @@ def pedirGustos(alimentos, defaults=None):
             with st.expander(f"📂 {cat}"):
                 for alimento_key, info in alimentos_filtrados.items():
                     if any(alergeno in info.get("alergenos", []) for alergeno in alergenos_user):
-                        st.write(f"Saltando {info.get('nombre_bedca', alimento_key)} por contener alérgenos del usuario.")
+                       # st.write(f"Saltando {info.get('nombre_bedca', alimento_key)} por contener alérgenos del usuario.")
                         continue  # Saltar alimentos que contengan alérgenos del usuario
                     if info.get("categoria") != cat:
                         continue
