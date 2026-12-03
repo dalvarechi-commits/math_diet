@@ -1,0 +1,349 @@
+/* ==========================================================================
+   1. CONFIGURACIÓN GENERAL Y FONDO
+   ========================================================================== */
+.stApp {
+    background-color: #DEEDF2;
+    background-image:
+        linear-gradient(rgba(255, 255, 255, 0.62), rgba(255, 255, 255, 0.62)),
+        url('./estilos/fondo1.jpg');
+    background-size: cover;
+    color: #0F2C38;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* Fondo uniforme detrás del contenido para conservar el contraste del texto */
+.stApp [data-testid="stAppViewContainer"] .main .block-container {
+    background-color: rgba(255, 255, 255, 0.96);
+    border-radius: 12px;
+}
+
+/* Avisos de error, éxito e información siempre opacos y con texto legible */
+[data-testid="stAlert"] {
+    background-color: #FFFFFF !important;
+    color: #0F2C38 !important;
+    opacity: 1 !important;
+    border: 1px solid #6B8996 !important;
+    border-radius: 8px !important;
+}
+
+[data-testid="stAlert"] [data-testid="stMarkdownContainer"],
+[data-testid="stAlert"] p {
+    color: #0F2C38 !important;
+    opacity: 1 !important;
+}
+
+/* Contenedor principal del formulario para darle contraste sobre el grafo */
+[data-testid="stForm"] {
+    background-color: rgba(255, 255, 255, 0.32);
+    border: 1px solid #B5D5E0;
+    border-radius: 12px;
+    padding: 2rem;
+    box-shadow: 0 8px 24px rgba(35, 119, 154, 0.08);
+    backdrop-filter: blur(4px);
+}
+
+/* Etiquetas (Labels) de todos los campos */
+.stTextInput label, 
+.stNumberInput label, 
+.stSlider label, 
+.stSelectbox label, 
+.stMultiSelect label {
+    color: #0F2C38 !important;
+    font-weight: 600 !important;
+    font-size: 0.95rem !important;
+    margin-bottom: 0.3rem;
+}
+
+/* ==========================================================================
+   2. PESTAÑAS (4 TABS)
+   ========================================================================== */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 8px;
+    background-color: #CBE2EA;
+    padding: 6px;
+    border-radius: 10px;
+    border-bottom: none;
+}
+
+.stTabs [data-baseweb="tab"] {
+    height: 42px;
+    background-color: transparent;
+    border-radius: 6px;
+    color: #16526B;
+    font-weight: 600;
+    border: none;
+    padding: 0 16px;
+    transition: all 0.2s ease;
+}
+
+.stTabs [data-baseweb="tab"]:hover {
+    background-color: rgba(255, 255, 255, 0.5);
+    color: #0F2C38;
+}
+
+/* Pestaña activa */
+.stTabs [aria-selected="true"] {
+    background-color: #23779A !important;
+    color: #FFFFFF !important;
+    box-shadow: 0 2px 6px rgba(35, 119, 154, 0.25);
+}
+
+/* Ocultar la línea roja por defecto de Streamlit debajo de los tabs */
+.stTabs [data-baseweb="tab-highlight"] {
+    display: none;
+}
+
+/* ==========================================================================
+   3. CAMPOS DE TEXTO Y SELECTORES (SINGLE & MULTISELECT)
+   ========================================================================== */
+/* Cajas de input (Text, Selectbox, Multiselect) */
+div[data-baseweb="input"] > div,
+div[data-baseweb="select"] > div {
+    background-color: #FFFFFF !important;
+    border: 1.5px solid #9DC5D4 !important;
+    border-radius: 8px !important;
+    color: #0F2C38 !important;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Foco visible en azul, también en los controles BaseWeb de Streamlit */
+div[data-baseweb="input"]:focus-within > div,
+div[data-baseweb="textarea"]:focus-within > div,
+div[data-baseweb="select"]:focus-within > div,
+div[data-baseweb="input"] > div:focus-within,
+div[data-baseweb="textarea"] > div:focus-within,
+div[data-baseweb="select"] > div:focus-within {
+    border: 1.5px solid #16526B !important;
+    outline: 2px solid #23779A !important;
+    outline-offset: 2px !important;
+    box-shadow: 0 0 0 3px rgba(35, 119, 154, 0.2) !important;
+    
+}
+
+input:focus-visible,
+textarea:focus-visible {
+    outline: 2px solid #23779A !important;
+    outline-offset: 2px !important;
+}
+
+/* Texto dentro de los inputs */
+input {
+    color: #0F2C38 !important;
+}
+
+/* Menú desplegable de los combos */
+ul[data-baseweb="menu"] {
+    background-color: #FFFFFF !important;
+    border: 1px solid #9DC5D4 !important;
+    border-radius: 8px !important;
+}
+
+ul[data-baseweb="menu"] li {
+    color: #0F2C38 !important;
+}
+
+ul[data-baseweb="menu"] li:hover {
+    background-color: #DEEDF2 !important;
+}
+
+/* ==========================================================================
+   4. TAGS EN COMBOS DE SELECCIÓN MÚLTIPLE
+   ========================================================================== */
+span[data-baseweb="tag"] {
+    background-color: #23779A !important;
+    color: #FFFFFF !important;
+    border-radius: 6px !important;
+    padding: 4px 8px !important;
+    font-weight: 500 !important;
+}
+
+/* Icono 'X' para eliminar el tag */
+span[data-baseweb="tag"] svg {
+    fill: #DEEDF2 !important;
+}
+
+span[data-baseweb="tag"] svg:hover {
+    fill: #FFFFFF !important;
+}
+
+/* ==========================================================================
+   5. SLIDERS (CAMPOS NUMÉRICOS)
+   ========================================================================== */
+/* Mantener el gradiente dinámico de Streamlit: azul hasta el valor y claro después */
+div[data-baseweb="slider"] > div > div {
+    background-color: #C2DCE6 !important;
+    height: 6px !important;
+    border-radius: 999px !important;
+}
+
+div[data-baseweb="slider"] div[role="slider"] {
+    background-color: #23779A !important;
+    border: 2.5px solid #FFFFFF !important;
+    box-shadow: 0 2px 6px rgba(15, 44, 56, 0.35) !important;
+}
+
+/* Mostrar siempre los límites; Streamlit normalmente los revela al pasar el cursor */
+[data-testid="stSliderTickBar"] {
+    opacity: 1 !important;
+    visibility: visible !important;
+    color: #0F2C38 !important;
+    transform: translateY(-200%) !important;
+    z-index: 2 !important;
+   
+}
+
+[data-testid="stSliderTickBar"] > * {
+    background: transparent !important;
+    border: 0px solid #0F2C38 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    
+}
+
+/* Valores numéricos (actual, min, max y ticks) */
+div[data-testid="stThumbValue"],
+[data-testid="stSlider"] [data-testid="stMarkdownContainer"] p,
+[data-testid="stSlider"] span {
+    color: #0F2C38 !important;
+    font-weight: 600 !important;
+}
+
+div[data-testid="stThumbValue"] {
+    color: #16526B !important;
+    font-weight: 700 !important;
+}
+
+
+/* ==========================================================================
+   6. BOTONES (ACTIVOS, HOVER Y DESHABILITADOS)
+   ========================================================================== */
+/* Botones normales y de envío de formulario */
+.stButton > button,
+[data-testid="stFormSubmitButton"] > button {
+    background-color: #23779A !important;
+    color: #FFFFFF !important;
+    border: none !important;
+    border-radius: 8px !important;
+    padding: 0.55rem 1.4rem !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.3px;
+    transition: all 0.2s ease !important;
+    box-shadow: 0 3px 8px rgba(35, 119, 154, 0.2);
+}
+
+.stButton > button:hover,
+[data-testid="stFormSubmitButton"] > button:hover {
+    background-color: #16526B !important;
+    transform: translateY(-1px);
+    box-shadow: 0 5px 12px rgba(22, 82, 107, 0.3);
+}
+
+.stButton > button:active,
+[data-testid="stFormSubmitButton"] > button:active {
+    transform: translateY(0px);
+}
+
+/* Botones deshabilitados (disabled=True) */
+.stButton > button:disabled,
+[data-testid="stFormSubmitButton"] > button:disabled {
+    background-color: #D5E4E9 !important;
+    color: #344F5A !important;
+    border: 1px solid #B0CDD8 !important;
+    box-shadow: none !important;
+    cursor: not-allowed !important;
+    transform: none !important;
+}
+
+/* ==========================================================================
+   7. TABLA DE RESULTADOS (st.table y st.dataframe)
+   ========================================================================== */
+/* Contenedor general de tablas */
+[data-testid="stTable"], 
+[data-testid="stDataFrame"] {
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    border: 1px solid #9DC5D4;
+    overflow: hidden;
+    box-shadow: 0 4px 16px rgba(35, 119, 154, 0.08);
+    margin-top: 1.5rem;
+}
+
+/* Cabecera de st.table */
+[data-testid="stTable"] thead tr th {
+    background-color: #23779A !important;
+    color: #FFFFFF !important;
+    font-weight: 600 !important;
+    text-align: left !important;
+    padding: 12px 16px !important;
+    border-bottom: 2px solid #16526B !important;
+}
+
+/* Filas de st.table */
+[data-testid="stTable"] tbody tr td {
+    color: #0F2C38 !important;
+    padding: 10px 16px !important;
+    border-bottom: 1px solid #DEEDF2 !important;
+}
+
+/* Filas alternas (efecto cebra suave) */
+[data-testid="stTable"] tbody tr:nth-child(even) {
+    background-color: #F4F9FB !important;
+}
+
+/* Hover sobre las filas de la tabla */
+[data-testid="stTable"] tbody tr:hover {
+    background-color: #E3F0F5 !important;
+}
+
+/* ==========================================================================
+   8. MENSAJES DE ADVERTENCIA Y VALIDACIÓN (SIN TRANSPARENCIA, FONDO BLANCO)
+   ========================================================================== */
+[data-testid="stAlert"],
+[data-testid="stAlert"] > div,
+div[role="alert"] {
+    background-color: #FFFFFF !important;
+    opacity: 1 !important;
+    backdrop-filter: none !important;
+    border-radius: 8px !important;
+    box-shadow: 0 4px 12px rgba(15, 44, 56, 0.08) !important;
+}
+
+/* Advertencia / Error en fondo blanco con borde y texto de alto contraste */
+[data-testid="stAlert"][data-baseweb="notification"] {
+    background-color: #FFFFFF !important;
+}
+
+[data-testid="stAlert"] p,
+[data-testid="stAlert"] span,
+[data-testid="stAlert"] div[data-testid="stMarkdownContainer"] {
+    color: #0F2C38 !important;
+    background-color: transparent !important;
+    opacity: 1 !important;
+}
+
+/* Borde lateral distintivo manteniendo fondo blanco sólido */
+div[data-baseweb="notification"][kind="warning"],
+[data-testid="stNotification"]:has([data-testid="stAlertContentWarning"]) {
+    background-color: #FFFFFF !important;
+    border-left: 5px solid #B45309 !important;
+}
+
+div[data-baseweb="notification"][kind="error"],
+[data-testid="stNotification"]:has([data-testid="stAlertContentError"]) {
+    background-color: #FFFFFF !important;
+    border-left: 5px solid #B91C1C !important;
+}
+
+div[data-baseweb="notification"][kind="positive"],
+div[data-baseweb="notification"][kind="success"],
+[data-testid="stNotification"]:has([data-testid="stAlertContentSuccess"]) {
+    background-color: #FFFFFF !important;
+    border-left: 5px solid #15803D !important;
+}
+
+div[data-baseweb="notification"][kind="info"],
+[data-testid="stNotification"]:has([data-testid="stAlertContentInfo"]) {
+    background-color: #FFFFFF !important;
+    border-left: 5px solid #23779A !important;
+}
