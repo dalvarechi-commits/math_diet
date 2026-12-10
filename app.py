@@ -7,7 +7,6 @@ from pathlib import Path
 import matplotlib.pyplot as plt
 import grafo
 import networkx as nx
-import os
 import menu
 import plato
 
@@ -276,7 +275,8 @@ with tab4:
         #fig2 = grafo.pintarGrafo('m_adyacencia.csv',st.session_state.alimentos_user, st.session_state.datos['nombre'])
         grafo_personalizado = grafo.podarGrafo(st.session_state.grafo, st.session_state.alimentos_user, st.session_state.get("datos"))
         st.session_state.grafo_personalizado = grafo_personalizado
-        fig2 = grafo.dibujar_grafo(grafo_personalizado, st.session_state.alimentos_user,3) #El valor 3 nos permite aumentar el grosor de las aristas para que se vea mejor en la representación del grafo
+        fig2 = grafo.dibujar_grafo(grafo_personalizado, st.session_state.alimentos_user,3)
+        #El valor 3 nos permite aumentar el grosor de las aristas para que se vea mejor en la representación del grafo
 
         if fig2 is not None:
             st.pyplot(fig2, use_container_width=True)

@@ -233,6 +233,8 @@ def calcular_cantidades_alimentos(menu_semanal, alimentos_usuario, datos_usuario
                 cantidad_gramos = round((calorias_alimento / calorias_100g) * 100)
                 if cantidad_gramos > 250:
                     cantidad_gramos = 253
+                if cantidad_gramos < 30:    
+                    cantidad_gramos = 30
                 #st.write(f"Calorías asignadas al ingrediente {alimento}: {calorias_alimento} kcal, Cantidad calculada: {cantidad_gramos} g")
             else:
                 cantidad_gramos = 10000  # Valor por defecto si no se encuentra información nutricional, que no debería ocurrir
@@ -244,7 +246,7 @@ def calcular_cantidades_alimentos(menu_semanal, alimentos_usuario, datos_usuario
             
         # Guardamos la lista unida por saltos de línea (\n)
         if comida_nombre in matriz_menu:
-            matriz_menu[comida_nombre][dia_nombre] = "\n".join(alimentos_formateados)
+            matriz_menu[comida_nombre][dia_nombre] = "  \n".join(alimentos_formateados)
     
     df_menu = pd.DataFrame(matriz_menu, index=dias_ordenados).T
 
