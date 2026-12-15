@@ -138,38 +138,6 @@
       "lipidos_totales_g": 11.1
     }
   },
-  "Merluza": {
-    "id_bedca": "2950",
-    "nombre_bedca": "Merluza fresca",
-    "categoria": "Pescado y marisco",
-    "valoracion_usuario": 1,
-    "alergenos": [
-      "PES",
-      "VEG"
-    ],
-    "nutricion_por_100g": {
-      "energia_kcal": 89.0,
-      "proteinas_g": 15.9,
-      "hidratos_carbono_g": 0.0,
-      "lipidos_totales_g": 2.8
-    }
-  },
-  "Salmón": {
-    "id_bedca": "2956",
-    "nombre_bedca": "Salmón fresco",
-    "categoria": "Pescado y marisco",
-    "valoracion_usuario": 5,
-    "alergenos": [
-      "PES",
-      "VEG"
-    ],
-    "nutricion_por_100g": {
-      "energia_kcal": 182.0,
-      "proteinas_g": 18.4,
-      "hidratos_carbono_g": 0.0,
-      "lipidos_totales_g": 12.0
-    }
-  },
   "Ternera": {
     "id_bedca": "2715",
     "nombre_bedca": "Carne de ternera magra",
@@ -183,54 +151,6 @@
       "proteinas_g": 20.7,
       "hidratos_carbono_g": 0.0,
       "lipidos_totales_g": 5.4
-    }
-  },
-  "Sardinas": {
-    "id_bedca": "2958",
-    "nombre_bedca": "Sardina",
-    "categoria": "Pescado y marisco",
-    "valoracion_usuario": 5,
-    "alergenos": [
-      "PES",
-      "VEG"
-    ],
-    "nutricion_por_100g": {
-      "energia_kcal": 153.0,
-      "proteinas_g": 17.1,
-      "hidratos_carbono_g": 0.0,
-      "lipidos_totales_g": 9.4
-    }
-  },
-  "Boquerones": {
-    "id_bedca": "2920",
-    "nombre_bedca": "Boquerón",
-    "categoria": "Pescado y marisco",
-    "valoracion_usuario": 1,
-    "alergenos": [
-      "PES",
-      "VEG"
-    ],
-    "nutricion_por_100g": {
-      "energia_kcal": 142.0,
-      "proteinas_g": 17.6,
-      "hidratos_carbono_g": 0.0,
-      "lipidos_totales_g": 8.0
-    }
-  },
-  "Bacalao": {
-    "id_bedca": "2916",
-    "nombre_bedca": "Bacalao fresco",
-    "categoria": "Pescado y marisco",
-    "valoracion_usuario": 1,
-    "alergenos": [
-      "PES",
-      "VEG"
-    ],
-    "nutricion_por_100g": {
-      "energia_kcal": 74.0,
-      "proteinas_g": 17.7,
-      "hidratos_carbono_g": 0.0,
-      "lipidos_totales_g": 0.4
     }
   },
   "Pavo": {
@@ -391,6 +311,21 @@
       "proteinas_g": 1.2,
       "hidratos_carbono_g": 21.5,
       "lipidos_totales_g": 0.6
+    }
+  },
+  "Avena": {
+    "id_bedca": "2120",
+    "nombre_bedca": "Avena en copos",
+    "categoria": "Fuente de carbohidratos desayuno",
+    "valoracion_usuario": 3,
+    "alergenos": [
+      "GLU"
+    ],
+    "nutricion_por_100g": {
+      "energia_kcal": 367.0,
+      "proteinas_g": 12.1,
+      "hidratos_carbono_g": 56.1,
+      "lipidos_totales_g": 7.1
     }
   },
   "Galletas": {
@@ -609,56 +544,11 @@
       "lipidos_totales_g": 12.0
     }
   },
-  "Nueces": {
-    "id_bedca": "2335",
-    "nombre_bedca": "Nuez",
-    "categoria": "Frutos secos",
-    "valoracion_usuario": 3,
-    "alergenos": [
-      "FRU"
-    ],
-    "nutricion_por_100g": {
-      "energia_kcal": 611.0,
-      "proteinas_g": 14.0,
-      "hidratos_carbono_g": 4.4,
-      "lipidos_totales_g": 59.0
-    }
-  },
-  "Almendras": {
-    "id_bedca": "2331",
-    "nombre_bedca": "Almendra",
-    "categoria": "Frutos secos",
-    "valoracion_usuario": 3,
-    "alergenos": [
-      "FRU"
-    ],
-    "nutricion_por_100g": {
-      "energia_kcal": 604.0,
-      "proteinas_g": 20.0,
-      "hidratos_carbono_g": 5.4,
-      "lipidos_totales_g": 53.5
-    }
-  },
-  "Pistachos": {
-    "id_bedca": "2337",
-    "nombre_bedca": "Pistacho",
-    "categoria": "Frutos secos",
-    "valoracion_usuario": 3,
-    "alergenos": [
-      "FRU"
-    ],
-    "nutricion_por_100g": {
-      "energia_kcal": 594.0,
-      "proteinas_g": 17.6,
-      "hidratos_carbono_g": 15.7,
-      "lipidos_totales_g": 49.2
-    }
-  },
   "Cacahuetes": {
     "id_bedca": "2351",
     "nombre_bedca": "Cacahuete",
     "categoria": "Frutos secos",
-    "valoracion_usuario": 3,
+    "valoracion_usuario": 5,
     "alergenos": [
       "CAC"
     ],
@@ -669,26 +559,11 @@
       "lipidos_totales_g": 48.0
     }
   },
-  "Anacardos": {
-    "id_bedca": "2332",
-    "nombre_bedca": "Anacardo",
-    "categoria": "Frutos secos",
-    "valoracion_usuario": 3,
-    "alergenos": [
-      "FRU"
-    ],
-    "nutricion_por_100g": {
-      "energia_kcal": 574.0,
-      "proteinas_g": 17.5,
-      "hidratos_carbono_g": 30.5,
-      "lipidos_totales_g": 42.2
-    }
-  },
   "Pipas": {
     "id_bedca": "2340",
     "nombre_bedca": "Pipas de girasol",
     "categoria": "Frutos secos",
-    "valoracion_usuario": 3,
+    "valoracion_usuario": 2,
     "alergenos": [],
     "nutricion_por_100g": {
       "energia_kcal": 580.0,
@@ -701,7 +576,7 @@
     "id_bedca": "2235",
     "nombre_bedca": "Naranja",
     "categoria": "Frutas y derivados",
-    "valoracion_usuario": 3,
+    "valoracion_usuario": 1,
     "alergenos": [],
     "nutricion_por_100g": {
       "energia_kcal": 42.0,
@@ -727,7 +602,7 @@
     "id_bedca": "2230",
     "nombre_bedca": "Manzana",
     "categoria": "Frutas y derivados",
-    "valoracion_usuario": 3,
+    "valoracion_usuario": 1,
     "alergenos": [],
     "nutricion_por_100g": {
       "energia_kcal": 50.0,

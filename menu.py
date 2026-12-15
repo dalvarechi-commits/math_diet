@@ -65,7 +65,7 @@ def calcular_logit_alimento(alimento, alimentos,objetivos=None, distribucion=Non
 
         except (ValueError, TypeError):
                 distribucion_categoria = 1.0  # Valor de respaldo si el dato no es convertible
-                st.write(f"distribucion_categoria error")
+                #st.write(f"distribucion_categoria error")
     try:
         nalimentos_categoria = nalimentos_por_cat(categoria, alimentos)
         peso_base = float(distribucion_categoria)/nalimentos_categoria if nalimentos_categoria != 0 else 1.0
@@ -76,16 +76,17 @@ def calcular_logit_alimento(alimento, alimentos,objetivos=None, distribucion=Non
         peso_base = 1 
     
     
-    p_gust = 1
-        
-    try:
-        p_gust = int(st.query_params.get("tipo"))
-        #st.write(f"Parámetro peso_gusto: {p_gust}")
-    except:
-        p_gust = 1
-        #st.write(f"Parámetro peso_gusto no especificado, usando valor por defecto: {p_gust}")
-        
-    w = p_gust
+    parametro_tipo = st.query_params.get("tipo")
+    if parametro_tipo is None:
+        w = 1.0
+    else:
+        try:
+            w = float(parametro_tipo)
+        except (TypeError, ValueError) as error:
+            raise ValueError("El parámetro tipo debe ser un número entre 0 y 1.") from error
+        if not math.isfinite(w) or not 0 <= w <= 1:
+            raise ValueError("El parámetro tipo debe estar entre 0 y 1.")
+
     l= 1
 
     
@@ -232,6 +233,8 @@ def calcular_cantidades_alimentos(menu_semanal, alimentos_usuario, datos_usuario
                 cantidad_gramos = round((calorias_alimento / calorias_100g) * 100)
                 if cantidad_gramos > 250:
                     cantidad_gramos = 253
+                if cantidad_gramos < 30:    
+                    cantidad_gramos = 30
                 #st.write(f"Calorías asignadas al ingrediente {alimento}: {calorias_alimento} kcal, Cantidad calculada: {cantidad_gramos} g")
             else:
                 cantidad_gramos = 10000  # Valor por defecto si no se encuentra información nutricional, que no debería ocurrir
@@ -243,7 +246,7 @@ def calcular_cantidades_alimentos(menu_semanal, alimentos_usuario, datos_usuario
             
         # Guardamos la lista unida por saltos de línea (\n)
         if comida_nombre in matriz_menu:
-            matriz_menu[comida_nombre][dia_nombre] = "\n".join(alimentos_formateados)
+            matriz_menu[comida_nombre][dia_nombre] = "  \n".join(alimentos_formateados)
     
     df_menu = pd.DataFrame(matriz_menu, index=dias_ordenados).T
 
